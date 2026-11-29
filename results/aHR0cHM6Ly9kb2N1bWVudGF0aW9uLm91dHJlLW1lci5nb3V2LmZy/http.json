@@ -3,17 +3,17 @@
     "algorithmVersion": 4,
     "grade": "F",
     "error": null,
-    "score": 0,
+    "score": 20,
     "statusCode": 200,
-    "testsFailed": 6,
-    "testsPassed": 4,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 21 Aug 2026 02:57:40 GMT",
+      "date": "Sun, 29 Nov 2026 02:25:57 GMT",
       "cache-control": "private",
       "content-type": "text/html; charset=utf-8",
-      "expires": "Thu, 20 Aug 2026 22:00:00 GMT",
-      "last-modified": "Thu, 20 Aug 2026 22:00:00 GMT",
+      "expires": "Sat, 28 Nov 2026 23:00:00 GMT",
+      "last-modified": "Sat, 28 Nov 2026 23:00:00 GMT",
       "pragma": "no-cache",
       "x-ua-compatible": "IE=edge",
       "strict-transport-security": "max-age=2678400",
@@ -41,7 +41,7 @@
       "data": {
         "Kentika_ID_BADKRSV": {
           "domain": "documentation.outre-mer.gouv.fr",
-          "expires": "2026-09-19T22:00:00.000Z",
+          "expires": "2026-12-28T23:00:00.000Z",
           "httponly": true,
           "path": "/",
           "port": null
@@ -58,12 +58,16 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": false,
-      "result": "redirection-invalid-cert",
-      "scoreModifier": -20,
+      "pass": true,
+      "result": "redirection-to-https",
+      "scoreModifier": 0,
       "destination": "https://documentation.outre-mer.gouv.fr/Main.htm?confirm=on",
       "redirects": true,
-      "route": [],
+      "route": [
+        "http://documentation.outre-mer.gouv.fr/",
+        "https://documentation.outre-mer.gouv.fr/",
+        "https://documentation.outre-mer.gouv.fr/Main.htm?confirm=on"
+      ],
       "statusCode": 200
     },
     "referrer-policy": {
@@ -78,11 +82,11 @@
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
       "pass": false,
-      "result": "hsts-invalid-cert",
-      "scoreModifier": -20,
-      "data": null,
+      "result": "hsts-implemented-max-age-less-than-six-months",
+      "scoreModifier": -10,
+      "data": "max-age=2678400",
       "includeSubDomains": false,
-      "maxAge": null,
+      "maxAge": 2678400,
       "preload": false,
       "preloaded": false
     },
