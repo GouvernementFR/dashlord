@@ -1,15 +1,15 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "F",
     "error": null,
-    "score": 50,
+    "score": 5,
     "statusCode": 200,
     "testsFailed": 3,
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 07 Aug 2026 11:27:57 GMT",
+      "date": "Sun, 29 Nov 2026 02:18:57 GMT",
       "server": "Apache",
       "cache-control": "max-age=600, public",
       "x-drupal-dynamic-cache": "MISS",
@@ -18,18 +18,18 @@
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
       "vary": "Cookie,Accept-Encoding",
-      "x-generator": "Drupal 10 (https://www.drupal.org)",
+      "x-generator": "Drupal 11 (https://www.drupal.org)",
       "x-drupal-cache": "HIT",
-      "last-modified": "Fri, 07 Aug 2026 11:27:56 GMT",
-      "etag": "\"1786102076-gzip\"",
-      "content-type": "text/html; charset=UTF-8",
-      "x-varnish": "6859613",
-      "age": "0",
-      "via": "1.1 prd-s1-front-varnish-01 (Varnish/7.2)",
+      "last-modified": "Sun, 29 Nov 2026 02:18:57 GMT",
+      "etag": "\"1795918737-gzip\"",
+      "content-type": "text/html; charset=utf-8",
+      "x-varnish": "43483495 76087412",
+      "age": "250",
+      "via": "1.1 prd-s1-front-varnish-02 (Varnish/7.2)",
       "accept-ranges": "bytes",
-      "transfer-encoding": "chunked",
-      "x-iplb-request-id": "ACB30FC3:4800_91EFC1BA:01BB_6A851AE7_B9CF2:CF81A",
-      "x-iplb-instance": "65763",
+      "content-length": "90761",
+      "x-iplb-request-id": "0496B699:2F40_91EFC1BA:01BB_6B0B8D24_86ED9D:124FC0",
+      "x-iplb-instance": "65773",
       "connection": "close"
     }
   },
@@ -96,14 +96,18 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": false,
-      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
-      "scoreModifier": -5,
+      "result": "sri-not-implemented-and-external-scripts-not-loaded-securely",
+      "scoreModifier": -50,
       "data": {
         "https://tarteaucitron.io/load.js?domain=fr-alert.gouv.fr&uuid=bf83258dd5f3bc0f8040bc1a95eedc2ec3ca1a62": {
           "crossorigin": null,
           "integrity": null
         },
         "https://platform.twitter.com/widgets.js": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "//var/www/fralert-drupal/public_html/www/sites/default/files/languages/fr_MCiGs62l2C9kvwIKgsmMiFIjRzqkQN0XLmk_tgkqgKg.js?tp5kd6": {
           "crossorigin": null,
           "integrity": null
         }
