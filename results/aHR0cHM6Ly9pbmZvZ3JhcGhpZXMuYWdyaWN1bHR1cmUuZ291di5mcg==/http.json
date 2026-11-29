@@ -1,24 +1,34 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "C",
     "error": null,
-    "score": 10,
-    "statusCode": 403,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "score": 50,
+    "statusCode": 200,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Fri, 21 Aug 2026 02:58:06 GMT",
-      "content-type": "text/html",
+      "date": "Sun, 29 Nov 2026 02:26:29 GMT",
+      "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "vary": "Accept-Encoding",
-      "set-cookie": [
-        "_hcc=N2JlMjU3NzA4ZmFiOTUwZDY4OTg5MGVkZTBmMzE2M2QxNTk5Y2U2MThhM2I0Yzk5ODYyOTdlZDUwYzUwOGI2Ng==:MjAuNDkuMTMuMTc2fDE3ODcyODEwODZ8SlJqRntfamNOal1kSVh4XXhTTVhWWFJcekdjd0Nma298MQ==; Max-Age=30; Path=/"
-      ],
-      "x-nc": "MISS"
+      "vary": "Accept-Encoding, X-UA-Device, Accept",
+      "x-rid": "e8743b436e1428838067f50dce1eebc1",
+      "x-xss-protection": "1; mode=block",
+      "x-content-type-options": "nosniff",
+      "strict-transport-security": "max-age=15552001",
+      "x-tumblr-user": "minagri-infographies",
+      "x-tumblr-pixel-0": "https://px.srvcs.tumblr.com/impixu?T=1795919189&J=eyJ0eXBlIjoidXJsIiwidXJsIjoiaHR0cDovL2luZm9ncmFwaGllcy5hZ3JpY3VsdHVyZS5nb3V2LmZyLyIsInJlcXR5cGUiOjAsInJvdXRlIjoiLyJ9&U=HCPDGKMGBH&K=9a7c7a2cb3e3a718a082b40b5382f3e4eed145c4549b98f4a058ed2a2eed67c2--https://px.srvcs.tumblr.com/impixu?T=1795919189&J=eyJ0eXBlIjoicG9zdCIsInVybCI6Imh0dHA6Ly9pbmZvZ3JhcGhpZXMuYWdyaWN1bHR1cmUuZ291di5mci8iLCJyZXF0eXBlIjowLCJyb3V0ZSI6Ii8iLCJwb3N0cyI6W3sicG9zdGlkIjoiODMzNjE1MDMzNDQzNDUwODgwIiwiYmxvZ2lkIjoxODI3MDE1",
+      "x-tumblr-pixel-1": "NzMsInNvdXJjZSI6MzN9LHsicG9zdGlkIjoiMTY2NDU5ODE5NzA3IiwiYmxvZ2lkIjoxODI3MDE1NzMsInNvdXJjZSI6MzN9LHsicG9zdGlkIjoiMTUxNzU0MDkxMjgyIiwiYmxvZ2lkIjoxODI3MDE1NzMsInNvdXJjZSI6MzN9LHsicG9zdGlkIjoiMTEzODc2NDk4NTUyIiwiYmxvZ2lkIjoxODI3MDE1NzMsInNvdXJjZSI6MzN9LHsicG9zdGlkIjoiNjY0MzczMTc5MjM1NTY1NTY4IiwiYmxvZ2lkIjoxODI3MDE1NzMsInNvdXJjZSI6MzN9LHsicG9zdGlkIjoiOTk1NTcwNzQ1MjIiLCJibG9naWQiOjE4MjcwMTU3Mywic291cmNlIjozM30seyJwb3N0aWQiOiI3MzAzNDk3NTUxNjg4NDk5MjAiLCJibG9naWQiOjE4MjcwMTU3Mywic291cmNlIjozM3",
+      "x-tumblr-pixel-2": "0seyJwb3N0aWQiOiI2NDUwODcyNzEwNzc0MjkyNDgiLCJibG9naWQiOjE4MjcwMTU3Mywic291cmNlIjozM30seyJwb3N0aWQiOiIxNzU1NzY5MjMwMzciLCJibG9naWQiOjE4MjcwMTU3Mywic291cmNlIjozM30seyJwb3N0aWQiOiIxMTIxMzQ5OTIzMzciLCJibG9naWQiOjE4MjcwMTU3Mywic291cmNlIjozM31dfQ==&U=LCCEFAFCFK&K=521a7c0126ba715a94e68bf57d1cc9a1bee2e07b24e70bdc92454d548e8b9799",
+      "x-tumblr-pixel": "3",
+      "link": "<https://64.media.tumblr.com/3e9d7c41c4d84f29e25aeebd5de1d177/2d36a582e6750d80-a7/s128x128u_c1/8f97b21df5cb000a6c5b71cfe56a6c52709a2d0c.pnj>; rel=icon",
+      "x-ua-compatible": "IE=Edge,chrome=1",
+      "x-ua-device": "desktop",
+      "x-nc": "MISS",
+      "x-remembering": "Eric Binnion <https://friendsofericbinnion.wordpress.com/>"
     }
   },
   "tests": {
@@ -35,25 +45,18 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": false,
-      "result": "cookies-without-secure-flag",
-      "scoreModifier": -20,
-      "data": {
-        "_hcc": {
-          "domain": "infographies.agriculture.gouv.fr",
-          "max-age": 30,
-          "path": "/",
-          "port": null
-        }
-      },
+      "pass": true,
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-not-implemented",
+      "result": "cross-origin-resource-sharing-implemented-with-restricted-access",
       "scoreModifier": 0,
-      "data": null
+      "data": "https://http-observatory.security.mozilla.org"
     },
     "redirection": {
       "expectation": "redirection-to-https",
@@ -66,7 +69,7 @@
         "http://infographies.agriculture.gouv.fr/",
         "https://infographies.agriculture.gouv.fr/"
       ],
-      "statusCode": 403
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
@@ -79,28 +82,61 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=15552001",
       "includeSubDomains": false,
-      "maxAge": null,
+      "maxAge": 15552001,
       "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "pass": false,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
+      "data": {
+        "https://assets.tumblr.com/assets/scripts/pre_tumblelog.js?_v=b9f848c06fcba7eaf305d4a7cb7a1b98": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://s0.wp.com/wp-content/js/bilmur.min.js?m=202648": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://assets.tumblr.com/assets/scripts/tumblelog_post_message_queue.js?_v=a8fadfa499d8cb7c3f8eefdf0b1adfdd": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://ajax.googleapis.com/ajax/libs/jquery/2.1.0/jquery.min.js": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://static.tumblr.com/e6lc7yi/aTlnbzy4q/headliner-plugins.js": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://static.tumblr.com/e6lc7yi/cyanbzy54/headliner-app.js": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://securepubads.g.doubleclick.net/tag/js/gpt.js": {
+          "crossorigin": "anonymous",
+          "integrity": null
+        },
+        "https://assets.tumblr.com/client/prod/standalone/tumblelog/index.build.js?_v=f5761126dea8c369b2b3f674d0ef3362": {
+          "crossorigin": null,
+          "integrity": null
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
