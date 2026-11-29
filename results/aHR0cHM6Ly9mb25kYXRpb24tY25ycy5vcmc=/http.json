@@ -1,53 +1,44 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "D",
     "error": null,
-    "score": 55,
+    "score": 30,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Wed, 19 Aug 2026 02:51:53 GMT",
-      "server": "Apache",
-      "link": "<https://fondation-cnrs.org/wp-json/>; rel=\"https://api.w.org/\", <https://fondation-cnrs.org/wp-json/wp/v2/pages/12305>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://fondation-cnrs.org/>; rel=shortlink",
-      "content-security-policy": "frame-ancestors 'self'",
-      "last-modified": "Wed, 19 Aug 2026 02:51:55 GMT",
-      "vary": "Accept-Encoding",
-      "x-xss-protection": "0",
-      "connection": "close",
+      "date": "Sun, 29 Nov 2026 02:24:41 GMT",
+      "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
-      "content-type": "text/html; charset=UTF-8"
+      "connection": "close",
+      "server": "cloudflare",
+      "vary": "Accept-Encoding",
+      "permissions-policy": "private-state-token-redemption=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\"), private-state-token-issuance=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\")",
+      "link": "<https://fondation-cnrs.org/wp-json/>; rel=\"https://api.w.org/\", <https://fondation-cnrs.org/wp-json/wp/v2/pages/12305>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://fondation-cnrs.org/>; rel=shortlink",
+      "last-modified": "Sun, 29 Nov 2026 02:24:41 GMT",
+      "platform": "hostinger",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-processing-time": "1.982",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=51,cfOrigin;dur=2248",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vZjyyUretW%2F1UKwWIjZqX2n3nETD4yAU5Apk10cSr%2FGQwugH965PHmj768dBZCRLeVrbNKpi6S5GpdJxgJmAcQ8ReAICo87flVsRxqwuWP6hfKL%2Bk95LvYsRDoHaBz9bAcQHhvc%3D\"}]}",
+      "cf-ray": "a61e2843ef040dd9-IAD"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-implemented-with-unsafe-inline",
-      "scoreModifier": -20,
-      "data": {
-        "frame-ancestors": [
-          "'self'"
-        ]
-      },
-      "http": true,
+      "result": "csp-not-implemented",
+      "scoreModifier": -25,
+      "data": null,
+      "http": false,
       "meta": false,
-      "policy": {
-        "antiClickjacking": true,
-        "defaultNone": false,
-        "insecureBaseUri": true,
-        "insecureFormAction": true,
-        "insecureSchemeActive": false,
-        "insecureSchemePassive": false,
-        "strictDynamic": false,
-        "unsafeEval": false,
-        "unsafeInline": true,
-        "unsafeInlineStyle": true,
-        "unsafeObjects": true
-      },
-      "numPolicies": 1
+      "policy": null,
+      "numPolicies": 0
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -60,9 +51,9 @@
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-not-implemented",
+      "result": "cross-origin-resource-sharing-implemented-with-public-access",
       "scoreModifier": 0,
-      "data": null
+      "data": "*"
     },
     "redirection": {
       "expectation": "redirection-to-https",
@@ -100,9 +91,14 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "result": "sri-implemented-and-external-scripts-loaded-securely",
+      "scoreModifier": 5,
+      "data": {
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+          "crossorigin": "anonymous",
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
@@ -113,9 +109,9 @@
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": true,
-      "result": "x-frame-options-implemented-via-csp",
-      "scoreModifier": 5,
+      "pass": false,
+      "result": "x-frame-options-not-implemented",
+      "scoreModifier": -20,
       "data": null
     },
     "cross-origin-resource-policy": {
