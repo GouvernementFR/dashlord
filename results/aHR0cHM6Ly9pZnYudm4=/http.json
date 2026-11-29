@@ -1,20 +1,20 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D-",
+    "grade": "B",
     "error": null,
-    "score": 25,
+    "score": 70,
     "statusCode": 200,
     "testsFailed": 2,
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Wed, 19 Aug 2026 02:51:53 GMT",
+      "date": "Sun, 29 Nov 2026 02:25:40 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "link": "<https://ifv.vn/wp-json/>; rel=\"https://api.w.org/\", <https://ifv.vn/wp-json/wp/v2/pages/714>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://ifv.vn/>; rel=shortlink",
+      "link": "<https://ifv.vn/wp-json/>; rel=\"https://api.w.org/\", <https://ifv.vn/wp-json/wp/v2/pages/26325>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\"",
       "x-f-cache": "BYPASS",
       "x-signature": "KUSANAGI",
       "x-xss-protection": "1; mode=block",
@@ -86,22 +86,14 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": false,
-      "result": "sri-not-implemented-and-external-scripts-not-loaded-securely",
-      "scoreModifier": -50,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
       "data": {
         "https://www.googletagmanager.com/gtag/js?id=UA-121076098-1": {
           "crossorigin": null,
           "integrity": null
         },
-        "//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
         "https://vietnam.extranet-aec.com/js/aec-webapp.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://www.google.com/recaptcha/api.js?render=6LfI7TQgAAAAAK_BW0D5uLcUEQqyV38FlvTuSW_P&ver=3.0": {
           "crossorigin": null,
           "integrity": null
         }
