@@ -3,26 +3,26 @@
     "algorithmVersion": 4,
     "grade": "B",
     "error": null,
-    "score": 70,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Wed, 19 Aug 2026 02:53:25 GMT",
+      "date": "Sun, 29 Nov 2026 02:25:19 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "cf-ray": "a2d5de258fa4f0c1-DFW",
+      "cf-ray": "a61e2940cc6bf6d0-ATL",
       "cf-cache-status": "DYNAMIC",
-      "age": "48317",
+      "age": "8711",
       "cache-control": "public, max-age=0, must-revalidate",
-      "etag": "W/\"x5bnu0sq71dmnv\"",
+      "etag": "W/\"lnxwqorx9td9pp\"",
       "server": "cloudflare",
       "strict-transport-security": "max-age=31536000",
       "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, accept-encoding",
-      "content-security-policy": "default-src 'self' *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; style-src 'self' 'unsafe-inline' blob: *; img-src * 'self' blob: data:; connect-src *; font-src *; frame-src *; object-src 'none'; base-uri 'self' https://static-2v.gitbook.com; form-action 'self' https://static-2v.gitbook.com *; frame-ancestors https: ;",
-      "referrer-policy": "no-referrer-when-downgrade",
+      "content-security-policy": "default-src 'self' *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; style-src 'self' 'unsafe-inline' blob: *; img-src * 'self' blob: data:; connect-src *; font-src *; frame-src *; object-src 'none'; base-uri 'self' https://static-2v.gitbook.com; form-action 'self' https://static-2v.gitbook.com *; frame-ancestors https: ionic: capacitor: ;",
+      "referrer-policy": "strict-origin-when-cross-origin",
       "x-content-type-options": "nosniff",
       "x-gitbook-route-site": "guides.data.gouv.fr/",
       "x-gitbook-route-type": "static",
@@ -31,7 +31,7 @@
       "x-nextjs-prerender": "1",
       "x-nextjs-stale-time": "300",
       "x-vercel-cache": "HIT",
-      "x-vercel-id": "cle1::iad1::vwhps-1787108004778-687b030c0530",
+      "x-vercel-id": "iad1::cle1::xl58f-1795919119511-da041f3f2f46",
       "alt-svc": "h3=\":443\"; ma=86400"
     }
   },
@@ -86,7 +86,9 @@
           "https://static-2v.gitbook.com"
         ],
         "frame-ancestors": [
-          "https:"
+          "capacitor:",
+          "https:",
+          "ionic:"
         ]
       },
       "http": true,
@@ -136,10 +138,10 @@
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
-      "pass": false,
-      "result": "referrer-policy-unsafe",
-      "scoreModifier": -5,
-      "data": "no-referrer-when-downgrade",
+      "pass": true,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
       "http": true,
       "meta": false
     },
@@ -160,99 +162,83 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://static-2v.gitbook.com/_next/static/chunks/87c73c54-e11922cda838f8cc.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/87c73c54-2973455fcdb73c08.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/1968-1092914512f589d2.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/1968-3dae78f244059c7d.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/main-app-ee8cc6c3a8f135ed.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/main-app-91564d502fa56e7b.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/app/global-error-e277b906d472a109.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/app/global-error-c2e8c669ce47dddd.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/f5718501-04c7ca3dc7b60983.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/f5718501-517dfa0bdb4bc002.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9071f66d-65831af376c95d36.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/9246-7bca9d6dd8ba9e7e.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/1427-6b5a1bdbd3b7d131.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/6882-0f8b2bf188dfacbd.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/8460-4956ee7b29f11da0.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/8291-4a1e25b2062b667a.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/1956-cff1ad0407825556.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/9935-065eb8e1d5f6d90b.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9194-6ceecdf95c46cf3b.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/2335-5753b5abb8ad0924.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/7434-9d0c6102d355dd78.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/7348-627c8b1580f52ddb.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/8925-7e93e25376956d5a.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/560-35965345d9b6ff2c.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9935-3392ad9df3c597f5.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/769-c5b77cbd5f835f2a.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/2335-6828adccfe923710.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/%5BpagePath%5D/page-25178245fc5976d7.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/7849-f700d2940cdc1568.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/2316-d97d6443c130d0f2.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/1717-149e50d92f216c63.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/5319-1b43201b8ef1ab1b.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/6435-8af33aef252538a2.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/8573-dd6d242520d880c3.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/%5BpagePath%5D/page-908a82f4aedc3f74.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/layout-e826386808bc4049.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9226-cafb09b9da4f5de3.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/2646-63bab1dc35a2d58a.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://static-2v.gitbook.com/_next/static/chunks/1735-6b381656fabde85f.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/layout-2b48a996978551a0.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://static-2v.gitbook.com/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://static-2v.gitbook.com/_next/static/chunks/webpack-8a3d195d302b0ccb.js?dpl=p-d33e570bc763d9aaf98d7dd297a96b": {
+        "https://static-2v.gitbook.com/_next/static/chunks/webpack-40d65618ee1decc1.js?dpl=p-d51605fed81a3ddbf985a98dcca525": {
           "crossorigin": null,
           "integrity": null
         }
