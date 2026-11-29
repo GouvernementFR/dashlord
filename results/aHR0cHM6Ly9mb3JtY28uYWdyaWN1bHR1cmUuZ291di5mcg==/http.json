@@ -1,30 +1,25 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B",
+    "grade": "D+",
     "error": null,
-    "score": 75,
+    "score": 40,
     "statusCode": 200,
-    "testsFailed": 2,
-    "testsPassed": 8,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "server": "nginx",
-      "date": "Wed, 19 Aug 2026 02:53:08 GMT",
-      "content-type": "text/html; charset=utf-8",
-      "content-length": "7395",
+      "server": "openresty/1.31.1.1",
+      "date": "Sun, 29 Nov 2026 02:25:33 GMT",
+      "content-length": "12171",
       "connection": "close",
-      "x-powered-by": "PHP/8.3.33",
-      "content-language": "fr-FR",
-      "cache-control": "private, no-store",
-      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-KPQBVgHTshugUhbFkIpOOJ-8XfF9uIBPM0f8llqhZxPrv8chSAP6vg' data: 'report-sample' https://api-web.educagri.fr *.google-analytics.com https://www.googletagmanager.com https://ajax.googleapis.com/ https://analytics-sc.institut-agro.fr/ https://analytics-sc.institut-agro.fr https://d3js.org https://cdn.jsdelivr.net https://use.fontawesome.com; style-src-attr 'unsafe-inline' 'self' 'report-sample' data: https://api-web.educagri.fr https://use.fontawesome.com *.ckeditor.com; img-src 'self' data: *.ytimg.com *.vimeocdn.com https://www.youtube-nocookie.com/ https://www.youtube.com/ https://api-web.educagri.fr https://www.googletagmanager.com; base-uri 'self'; frame-src 'self' *.youtube-nocookie.com *.youtube.com *.vimeo.com; font-src 'self' data: https://use.fontawesome.com https://api-web.educagri.fr https://fonts.gstatic.com; connect-src 'self' data: https://api-web.educagri.fr *.google-analytics.com https://analytics-sc.institut-agro.fr/ https://analytics-sc.institut-agro.fr; style-src 'self' 'report-sample' data: https://api-web.educagri.fr https://use.fontawesome.com https://fonts.googleapis.com 'nonce-KPQBVgHTshugUhbFkIpOOJ-8XfF9uIBPM0f8llqhZxPrv8chSAP6vg'; style-src-elem 'self' 'report-sample' data: https://api-web.educagri.fr https://use.fontawesome.com https://fonts.googleapis.com; report-uri https://cem.educagri.fr/api/csp/0/FE",
-      "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'nonce-KPQBVgHTshugUhbFkIpOOJ-8XfF9uIBPM0f8llqhZxPrv8chSAP6vg' data: 'report-sample' https://api-web.educagri.fr *.google-analytics.com https://www.googletagmanager.com https://ajax.googleapis.com/ https://analytics-sc.institut-agro.fr/ https://analytics-sc.institut-agro.fr https://d3js.org https://cdn.jsdelivr.net https://use.fontawesome.com; style-src-attr 'unsafe-inline' 'self' 'report-sample' data: https://api-web.educagri.fr https://use.fontawesome.com *.ckeditor.com; img-src 'self' data: *.ytimg.com *.vimeocdn.com https://www.youtube-nocookie.com/ https://www.youtube.com/ https://api-web.educagri.fr https://www.googletagmanager.com; base-uri 'self'; frame-src 'self' *.youtube-nocookie.com *.youtube.com *.vimeo.com; font-src 'self' data: https://use.fontawesome.com https://api-web.educagri.fr https://fonts.gstatic.com; connect-src 'self' data: https://api-web.educagri.fr *.google-analytics.com https://analytics-sc.institut-agro.fr/ https://analytics-sc.institut-agro.fr; style-src 'self' 'report-sample' data: https://api-web.educagri.fr https://use.fontawesome.com https://fonts.googleapis.com 'nonce-KPQBVgHTshugUhbFkIpOOJ-8XfF9uIBPM0f8llqhZxPrv8chSAP6vg'; style-src-elem 'self' 'report-sample' data: https://api-web.educagri.fr https://use.fontawesome.com https://fonts.googleapis.com; report-uri https://cem.educagri.fr/api/csp/0/FE",
-      "vary": "Accept-Encoding",
-      "x-ua-compatible": "IE=edge",
+      "content-type": "text/html",
       "x-content-type-options": "nosniff",
-      "strict-transport-security": "max-age=63072000",
+      "referrer-policy": "strict-origin-when-cross-origin",
       "x-frame-options": "SAMEORIGIN",
-      "servertokens": "Prod"
+      "content-security-policy": "script-src 'nonce-QptqqUz7Wi5c9Lf8ol6qAA=='; style-src 'nonce-QptqqUz7Wi5c9Lf8ol6qAA=='; frame-ancestors 'self'",
+      "cache-control": "private, no-cache, no-store, must-revalidate, max-age=0",
+      "cf-edge-cache": "no-cache"
     }
   },
   "tests": {
@@ -34,100 +29,30 @@
       "result": "csp-implemented-with-unsafe-inline",
       "scoreModifier": -20,
       "data": {
-        "default-src": [
-          "'self'"
-        ],
         "script-src": [
-          "'nonce-kpqbvghtshuguhbfkipooj-8xff9uibpm0f8llqhzxprv8chsap6vg'",
-          "'report-sample'",
-          "'self'",
-          "*.google-analytics.com",
-          "data:",
-          "https://ajax.googleapis.com/",
-          "https://analytics-sc.institut-agro.fr",
-          "https://api-web.educagri.fr",
-          "https://cdn.jsdelivr.net",
-          "https://d3js.org",
-          "https://use.fontawesome.com",
-          "https://www.googletagmanager.com"
-        ],
-        "style-src-attr": [
-          "'report-sample'",
-          "'self'",
-          "'unsafe-inline'",
-          "*.ckeditor.com",
-          "data:",
-          "https://api-web.educagri.fr",
-          "https://use.fontawesome.com"
-        ],
-        "img-src": [
-          "'self'",
-          "*.vimeocdn.com",
-          "*.ytimg.com",
-          "data:",
-          "https://api-web.educagri.fr",
-          "https://www.googletagmanager.com",
-          "https://www.youtube-nocookie.com/",
-          "https://www.youtube.com/"
-        ],
-        "base-uri": [
-          "'self'"
-        ],
-        "frame-src": [
-          "'self'",
-          "*.vimeo.com",
-          "*.youtube-nocookie.com",
-          "*.youtube.com"
-        ],
-        "font-src": [
-          "'self'",
-          "data:",
-          "https://api-web.educagri.fr",
-          "https://fonts.gstatic.com",
-          "https://use.fontawesome.com"
-        ],
-        "connect-src": [
-          "'self'",
-          "*.google-analytics.com",
-          "data:",
-          "https://analytics-sc.institut-agro.fr",
-          "https://api-web.educagri.fr"
+          "'nonce-qptqquz7wi5c9lf8ol6qaa=='"
         ],
         "style-src": [
-          "'nonce-kpqbvghtshuguhbfkipooj-8xff9uibpm0f8llqhzxprv8chsap6vg'",
-          "'report-sample'",
-          "'self'",
-          "data:",
-          "https://api-web.educagri.fr",
-          "https://fonts.googleapis.com",
-          "https://use.fontawesome.com"
+          "'nonce-qptqquz7wi5c9lf8ol6qaa=='"
         ],
-        "style-src-elem": [
-          "'report-sample'",
-          "'self'",
-          "data:",
-          "https://api-web.educagri.fr",
-          "https://fonts.googleapis.com",
-          "https://use.fontawesome.com"
-        ],
-        "report-uri": [
-          "https://cem.educagri.fr/api/csp/0/fe"
+        "frame-ancestors": [
+          "'self'"
         ]
       },
       "http": true,
       "meta": false,
       "policy": {
-        "antiClickjacking": false,
+        "antiClickjacking": true,
         "defaultNone": false,
-        "insecureBaseUri": false,
+        "insecureBaseUri": true,
         "insecureFormAction": true,
         "insecureSchemeActive": false,
         "insecureSchemePassive": false,
         "strictDynamic": false,
         "unsafeEval": false,
         "unsafeInline": true,
-        "unsafeInlineStyle": true,
-        "unsafeObjects": false
+        "unsafeInlineStyle": false,
+        "unsafeObjects": true
       },
       "numPolicies": 1
     },
@@ -148,48 +73,42 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
-      "destination": "https://formco.agriculture.gouv.fr/",
-      "redirects": true,
+      "pass": false,
+      "result": "redirection-missing",
+      "scoreModifier": -20,
+      "destination": "http://formco.agriculture.gouv.fr/",
+      "redirects": false,
       "route": [
-        "http://formco.agriculture.gouv.fr/",
-        "https://formco.agriculture.gouv.fr/"
+        "http://formco.agriculture.gouv.fr/"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": true,
-      "result": "hsts-implemented-max-age-at-least-six-months",
-      "scoreModifier": 0,
-      "data": "max-age=63072000",
+      "pass": false,
+      "result": "hsts-not-implemented",
+      "scoreModifier": -20,
+      "data": null,
       "includeSubDomains": false,
-      "maxAge": 63072000,
+      "maxAge": null,
       "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
-      "scoreModifier": -5,
-      "data": {
-        "https://api-web.educagri.fr/logo/?imgSelector=ministere&name=agriculture2_couleur_svg&addLink=true&version=2|imgSelector=ministere2&name=agriculture2_couleur_cartouche_svg&addLink=true&version=2": {
-          "crossorigin": null,
-          "integrity": null
-        }
-      }
+      "pass": true,
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "scoreModifier": 0,
+      "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
@@ -201,8 +120,8 @@
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
       "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
       "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
