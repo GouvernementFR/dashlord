@@ -3,17 +3,22 @@
     "algorithmVersion": 4,
     "grade": "C",
     "error": null,
-    "score": 50,
-    "statusCode": 403,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "score": 55,
+    "statusCode": 200,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Fri, 21 Aug 2026 02:59:51 GMT",
-      "content-type": "text/html",
-      "content-length": "162",
+      "date": "Sun, 29 Nov 2026 02:26:36 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "transfer-encoding": "chunked",
       "connection": "close",
+      "cache-control": "no-store",
+      "set-cookie": [
+        "techaro.lol-anubis-cookie-verification=01a22520-31b3-7d75-8e9e-94c02ea1d02e; Path=/; Expires=Sun, 29 Nov 2026 02:56:36 GMT; Secure; SameSite=None"
+      ],
+      "x-content-type-options": "nosniff",
       "strict-transport-security": "max-age=63072000; includeSubDomains"
     }
   },
@@ -32,10 +37,19 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
-      "sameSite": false
+      "result": "cookies-secure-with-httponly-sessions-and-samesite",
+      "scoreModifier": 5,
+      "data": {
+        "techaro.lol-anubis-cookie-verification": {
+          "domain": "koha.documentation.pm.gouv.fr",
+          "expires": "2026-11-29T02:56:36.000Z",
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        }
+      },
+      "sameSite": true
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
@@ -55,7 +69,7 @@
         "http://koha.documentation.pm.gouv.fr/",
         "https://koha.documentation.pm.gouv.fr/"
       ],
-      "statusCode": 403
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
@@ -80,16 +94,16 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-no-scripts-loaded",
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
       "scoreModifier": 0,
       "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
