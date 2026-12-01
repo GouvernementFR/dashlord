@@ -10,12 +10,12 @@
     "testsQuantity": 10,
     "responseHeaders": {
       "set-cookie": [
-        "TSa1d3e6c3029=087dc22938ab2800e749fb979105657598083810b78329839da30f00ff35dc520b73f83a94a01631c4f90a0051ccf9da; Secure; Max-Age=30; Path=/",
-        "TSc4ff0492027=087dc22938ab2000f5b012d7dfb9d96dceb820979746d5e723888c6c41362b904c008b10fcc7701b082c9eb4b0113000cd4233fdd38b5b7c2c35bd211f3db8c573e14968f49b8d67d7dfa40fd9cbeaab7a64f4c63941f2f461cb013f5d9db20b; Secure; Path=/"
+        "TSa1d3e6c3029=087dc22938ab2800f44ea17f5aa7be3cd946f2ad1637ca54160603437deab331b9fa34cd0424f83fda07ea1b9bf0dcf9; Secure; Max-Age=30; Path=/",
+        "TSc4ff0492027=087dc22938ab2000f87b45b5023970ce4859cab082b3a6480bb992537e8c3beeef8a733b9137422408b58461e0113000279dfbc8bb54b32437d6a3f6be82cc62774fecd30a2f6a5a9fe2fb1bcbc630149ab55a7bebde3ef54be139512a15238e; Secure; Path=/"
       ],
       "cache-control": "no-store, must-revalidate, no-cache, max-age=0",
       "content-type": "text/html",
-      "content-length": "6733",
+      "content-length": "6744",
       "x-frame-options": "SAMEORIGIN",
       "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff"
@@ -48,6 +48,20 @@
         },
         "TSc4ff0492027": {
           "domain": "info-familles.gouv.fr",
+          "path": "/",
+          "port": null,
+          "secure": true
+        },
+        "BIGipServerpool-dicom-portail-dares.cegedim.cloud-http": {
+          "domain": "info-familles.gouv.fr",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "secure": true
+        },
+        "TS012f5dd4": {
+          "domain": "info-familles.gouv.fr",
+          "httponly": true,
           "path": "/",
           "port": null,
           "secure": true
