@@ -3,22 +3,22 @@
     "algorithmVersion": 4,
     "grade": "F",
     "error": null,
-    "score": 5,
+    "score": 0,
     "statusCode": 200,
-    "testsFailed": 6,
-    "testsPassed": 4,
+    "testsFailed": 7,
+    "testsPassed": 3,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 21 Aug 2026 02:58:21 GMT",
+      "date": "Tue, 01 Dec 2026 02:27:14 GMT",
       "server": "Apache",
       "set-cookie": [
-        "first_ses=414089; path=/",
-        "sew=414089; path=/",
-        "kew=171981; path=/"
+        "sew=2569913; path=/",
+        "kew=151981; path=/"
       ],
+      "upgrade": "h2,h2c",
+      "connection": "Upgrade, close",
       "vary": "Accept-Encoding",
-      "content-length": "8939",
-      "connection": "close",
+      "content-length": "8776",
       "content-type": "text/html; charset=UTF-8"
     }
   },
@@ -67,15 +67,15 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
-      "destination": "https://www.ifp.cz/",
+      "pass": false,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
+      "destination": "https://www.ifp.cz/cz/",
       "redirects": true,
       "route": [
         "http://ifp.cz/",
-        "https://ifp.cz/",
-        "https://www.ifp.cz/"
+        "https://www.ifp.cz/",
+        "https://www.ifp.cz/cz/"
       ],
       "statusCode": 200
     },
@@ -109,7 +109,7 @@
           "crossorigin": null,
           "integrity": null
         },
-        "https://prague.extranet-aec.com/js/aec-webapp.js": {
+        "https://prague.extranet-aec.com/js/kiosque-aec.js": {
           "crossorigin": null,
           "integrity": null
         }
