@@ -3,23 +3,27 @@
     "algorithmVersion": 4,
     "grade": "F",
     "error": null,
-    "score": 20,
+    "score": 0,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 6,
+    "testsPassed": 4,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 23 Aug 2026 02:50:51 GMT",
-      "server": "",
+      "date": "Tue, 01 Dec 2026 02:28:15 GMT",
+      "server": "nginx",
       "strict-transport-security": "max-age=63072000; includeSubDomains",
-      "upgrade": "h2,h2c",
-      "connection": "Upgrade, close",
-      "last-modified": "Thu, 20 Aug 2026 16:53:56 GMT",
-      "etag": "\"8ec1-6597d5d9d7917-gzip\"",
-      "vary": "Accept-Encoding",
-      "content-length": "6214",
-      "content-type": "text/html",
-      "content-language": "fr"
+      "content-type": "text/html; charset=utf-8",
+      "composed-by": "SPIP @ www.spip.net",
+      "link": "<https://www.hctisn.fr/local/cache-css/cfb2394500c8648e9a16f9494573f88d.css?1796043584>;rel=\"preload\";as=\"style\"",
+      "x-spip-cache": "86400",
+      "last-modified": "Tue, 01 Dec 2026 02:28:15 GMT",
+      "set-cookie": [
+        "SRV=7f64a9b6-8860-44a4-98a6-214afad74fca; path=/"
+      ],
+      "vary": "Cookie,Accept-Encoding",
+      "cache-control": "private",
+      "connection": "close",
+      "transfer-encoding": "chunked"
     }
   },
   "tests": {
@@ -36,10 +40,16 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
+      "pass": false,
+      "result": "cookies-without-secure-flag",
+      "scoreModifier": -20,
+      "data": {
+        "SRV": {
+          "domain": "www.hctisn.fr",
+          "path": "/",
+          "port": null
+        }
+      },
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -86,7 +96,7 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-no-scripts-loaded",
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
       "scoreModifier": 0,
       "data": {}
     },
