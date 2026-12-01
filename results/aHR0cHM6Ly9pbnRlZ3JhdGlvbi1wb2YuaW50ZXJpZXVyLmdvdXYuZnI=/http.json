@@ -1,27 +1,22 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B",
+    "grade": "C-",
     "error": null,
-    "score": 75,
+    "score": 45,
     "statusCode": 200,
-    "testsFailed": 2,
-    "testsPassed": 8,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 23 Aug 2026 02:50:55 GMT",
+      "date": "Tue, 01 Dec 2026 02:28:13 GMT",
       "set-cookie": [
-        "bZA_=v1GvDOgw__TUe; Expires=Sun, 23-Aug-2026 04:50:55 GMT; Path=/"
+        "bZA_=v1GvDOgw__TUe; Expires=Tue, 01-Dec-2026 04:28:13 GMT; Path=/"
       ],
-      "content-type": "text/html;charset=UTF-8",
-      "x-frame-options": "SAMEORIGIN",
-      "referrer-policy": "strict-origin-when-cross-origin",
-      "cache-control": "no-store, max-age=0, no-cache, no-transform",
-      "x-content-type-options": "nosniff",
-      "x-xss-protection": "0",
-      "last-modified": "Sun, 23 Aug 2026 02:50:55 GMT",
+      "last-modified": "Tue, 01 Dec 2026 02:28:13 GMT",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
-      "content-security-policy": "default-src 'self' datanova.laposte.fr; img-src 'self' data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data",
+      "cache-control": "no-store, max-age=0, no-cache, no-transform",
+      "content-type": "text/html;charset=UTF-8",
       "strict-transport-security": "max-age=31536000",
       "connection": "close",
       "transfer-encoding": "chunked"
@@ -31,48 +26,13 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-implemented-with-unsafe-inline",
-      "scoreModifier": -20,
-      "data": {
-        "default-src": [
-          "'self'",
-          "datanova.laposte.fr"
-        ],
-        "img-src": [
-          "'self'",
-          "data:"
-        ],
-        "script-src": [
-          "'self'",
-          "'unsafe-eval'",
-          "'unsafe-inline'",
-          "blob:"
-        ],
-        "style-src": [
-          "'self'",
-          "'unsafe-inline'"
-        ],
-        "font-src": [
-          "'self'",
-          "data"
-        ]
-      },
-      "http": true,
+      "result": "csp-not-implemented",
+      "scoreModifier": -25,
+      "data": null,
+      "http": false,
       "meta": false,
-      "policy": {
-        "antiClickjacking": false,
-        "defaultNone": false,
-        "insecureBaseUri": true,
-        "insecureFormAction": true,
-        "insecureSchemeActive": false,
-        "insecureSchemePassive": false,
-        "strictDynamic": false,
-        "unsafeEval": true,
-        "unsafeInline": true,
-        "unsafeInlineStyle": true,
-        "unsafeObjects": false
-      },
-      "numPolicies": 1
+      "policy": null,
+      "numPolicies": 0
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -82,7 +42,7 @@
       "data": {
         "bZA_": {
           "domain": "integration-pof.interieur.gouv.fr",
-          "expires": "2026-08-23T04:50:55.000Z",
+          "expires": "2026-12-01T04:28:13.000Z",
           "path": "/",
           "port": null
         }
@@ -109,10 +69,10 @@
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-private",
-      "scoreModifier": 5,
-      "data": "strict-origin-when-cross-origin",
-      "http": true,
+      "result": "referrer-policy-not-implemented",
+      "scoreModifier": 0,
+      "data": null,
+      "http": false,
       "meta": false
     },
     "strict-transport-security": {
@@ -135,17 +95,17 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": true,
-      "result": "x-content-type-options-nosniff",
-      "scoreModifier": 0,
-      "data": "nosniff"
+      "pass": false,
+      "result": "x-content-type-options-not-implemented",
+      "scoreModifier": -5,
+      "data": null
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
-      "data": "SAMEORIGIN"
+      "pass": false,
+      "result": "x-frame-options-not-implemented",
+      "scoreModifier": -20,
+      "data": null
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
