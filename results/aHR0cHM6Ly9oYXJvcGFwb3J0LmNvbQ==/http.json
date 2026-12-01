@@ -1,12 +1,12 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B-",
+    "grade": "D",
     "error": null,
-    "score": 65,
+    "score": 30,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
       "content-type": "text/html; charset=UTF-8",
@@ -14,14 +14,14 @@
       "connection": "close",
       "vary": "Accept-Encoding",
       "cache-control": "must-revalidate, no-cache, private",
-      "date": "Fri, 21 Aug 2026 01:31:27 GMT",
+      "date": "Mon, 30 Nov 2026 16:27:41 GMT",
       "x-drupal-dynamic-cache": "HIT",
       "content-language": "fr",
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "x-search-cache": "BYPASS",
       "x-cdn": "Imperva",
-      "x-iinfo": "51-224155844-224155846 NNNY CT(141 146 0) RT(1787281057120 2) q(0 0 0 -1) r(4 4) U12"
+      "x-iinfo": "53-125111857-125111861 NNNY CT(92 95 0) RT(1796092057157 6) q(0 0 0 -1) r(2 2) U12"
     }
   },
   "tests": {
@@ -39,22 +39,22 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": false,
-      "result": "cookies-without-secure-flag-but-protected-by-hsts",
-      "scoreModifier": -5,
+      "result": "cookies-without-secure-flag",
+      "scoreModifier": -20,
       "data": {
         "visid_incap_3093458": {
           "domain": "haropaport.com",
-          "expires": "2027-08-21T02:23:00.000Z",
+          "expires": "2027-11-30T08:17:47.000Z",
           "httponly": true,
           "path": "/",
           "port": null
         },
-        "incap_ses_576_3093458": {
+        "incap_ses_187_3093458": {
           "domain": "haropaport.com",
           "path": "/",
           "port": null
         },
-        "incap_ses_414_3093458": {
+        "incap_ses_2214_3093458": {
           "domain": "haropaport.com",
           "path": "/",
           "port": null
@@ -95,13 +95,13 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": true,
-      "result": "hsts-implemented-max-age-at-least-six-months",
-      "scoreModifier": 0,
-      "data": "max-age=31536000; includeSubDomains; preload",
-      "includeSubDomains": true,
-      "maxAge": 31536000,
-      "preload": true,
+      "pass": false,
+      "result": "hsts-not-implemented",
+      "scoreModifier": -20,
+      "data": null,
+      "includeSubDomains": false,
+      "maxAge": null,
+      "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
