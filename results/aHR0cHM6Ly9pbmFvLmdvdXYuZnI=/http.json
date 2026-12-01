@@ -9,7 +9,7 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 21 Aug 2026 02:57:36 GMT",
+      "date": "Tue, 01 Dec 2026 02:00:22 GMT",
       "server": "Apache",
       "cache-control": "max-age=300, public, no-transform",
       "x-drupal-dynamic-cache": "MISS",
@@ -18,12 +18,12 @@
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
       "vary": "Cookie,Accept-Encoding",
-      "x-generator": "Drupal 10 (https://www.drupal.org)",
-      "x-drupal-cache": "MISS",
+      "x-generator": "Drupal 11 (https://www.drupal.org)",
+      "x-drupal-cache": "HIT",
       "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"IDC DSP COR ADM DEVi TAIi PSA PSD IVAi IVDi CONi HIS OUR IND CNT\"",
       "x-ua-compatible": "IE=edge",
       "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
-      "last-modified": "Fri, 21 Aug 2026 02:57:31 GMT",
+      "last-modified": "Tue, 01 Dec 2026 02:00:18 GMT",
       "referrer-policy": "strict-origin-when-cross-origin",
       "access-control-allow-origin": "*",
       "x-permitted-cross-domain-policies": "master-only",
@@ -39,7 +39,7 @@
       "x-powered-by": "https://www.rdmc.fr",
       "connection": "close",
       "transfer-encoding": "chunked",
-      "content-type": "text/html; charset=UTF-8"
+      "content-type": "text/html; charset=utf-8"
     }
   },
   "tests": {
@@ -129,7 +129,7 @@
       "pass": false,
       "result": "redirection-invalid-cert",
       "scoreModifier": -20,
-      "destination": "https://inao.gouv.fr/",
+      "destination": "https://www.inao.gouv.fr/",
       "redirects": true,
       "route": [],
       "statusCode": 200
