@@ -1,26 +1,25 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D",
+    "grade": "D-",
     "error": null,
-    "score": 30,
+    "score": 25,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
       "connection": "close",
-      "x-powered-by": "PHP/8.3.33",
-      "x-dns-prefetch-control": "on",
+      "x-powered-by": "PHP/8.3.37",
       "content-type": "text/html; charset=UTF-8",
-      "link": "<https://ifsuede.com/wp-json/>; rel=\"https://api.w.org/\", <https://ifsuede.com/wp-json/wp/v2/pages/21643>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://ifsuede.com/>; rel=shortlink",
-      "etag": "\"628979-1787237618;br\"",
+      "link": "<https://ifsuede.com/.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", <https://ifsuede.com/.well-known/auth.md>; rel=\"service-doc\"; type=\"text/markdown\", <https://ifsuede.com/.well-known/ard.json>; rel=\"ard\"; type=\"application/json\", <https://ifsuede.com/openapi.json>; rel=\"service-desc\"; type=\"application/json\", <https://ifsuede.com/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://ifsuede.com/wp-json/>; rel=\"https://api.w.org/\", <https://ifsuede.com/wp-json/wp/v2/pages/21643>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://ifsuede.com/>; rel=shortlink",
+      "etag": "\"128886-1796044990;br\"",
       "x-litespeed-cache": "hit",
       "vary": "Accept-Encoding",
-      "content-length": "87030",
-      "date": "Fri, 21 Aug 2026 03:02:36 GMT",
+      "content-length": "93497",
+      "date": "Tue, 01 Dec 2026 02:27:49 GMT",
       "server": "LiteSpeed",
-      "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\""
+      "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000"
     }
   },
   "tests": {
@@ -85,10 +84,15 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "pass": false,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
+      "data": {
+        "https://www.google.com/recaptcha/api.js?render=explicit&ver=4.4.2&hl=fr": {
+          "crossorigin": null,
+          "integrity": null
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
