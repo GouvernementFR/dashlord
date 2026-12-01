@@ -1,15 +1,15 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D+",
+    "grade": "C",
     "error": null,
-    "score": 40,
+    "score": 50,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 21 Aug 2026 03:12:12 GMT",
+      "date": "Tue, 01 Dec 2026 02:27:07 GMT",
       "server": "Apache",
       "x-drupal-cache": "HIT",
       "content-language": "fr",
@@ -18,9 +18,10 @@
       "cache-control": "public, max-age=21600",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
       "vary": "Cookie,Accept-Encoding",
-      "etag": "\"1787274022-1\"",
-      "last-modified": "Fri, 21 Aug 2026 01:00:22 GMT",
-      "connection": "close",
+      "upgrade": "h2,h2c",
+      "connection": "Upgrade, close",
+      "etag": "\"1796085509-1\"",
+      "last-modified": "Tue, 01 Dec 2026 00:38:29 GMT",
       "transfer-encoding": "chunked",
       "content-type": "text/html; charset=utf-8"
     }
@@ -54,14 +55,14 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": false,
-      "result": "redirection-not-to-https-on-initial-redirection",
-      "scoreModifier": -10,
+      "pass": true,
+      "result": "redirection-to-https",
+      "scoreModifier": 0,
       "destination": "https://www.inc-conso.fr/",
       "redirects": true,
       "route": [
         "http://inc-conso.fr/",
-        "http://www.inc-conso.fr/",
+        "https://inc-conso.fr/",
         "https://www.inc-conso.fr/"
       ],
       "statusCode": 200
