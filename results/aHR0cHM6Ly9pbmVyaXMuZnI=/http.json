@@ -1,24 +1,25 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D",
+    "grade": "C",
     "error": null,
-    "score": 35,
+    "score": 55,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
       "access-control-allow-origin": "*",
       "cache-control": "must-revalidate, no-cache, private",
       "content-language": "fr",
-      "content-length": "154234",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Fri, 21 Aug 2026 02:58:36 GMT",
+      "content-length": "157746",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Tue, 01 Dec 2026 02:28:03 GMT",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "traceresponse": "00-18cdb2b48afb7b2e9ce9577db1257ae3-5b518722897c3b24-01",
+      "traceresponse": "00-18ed003ba2300a31bc1362f43dc82b66-f287d10010853b71-01",
       "x-content-type-options": "nosniff",
       "x-debug-info": "eyJyZXRyaWVzIjowfQ==",
+      "x-frame-options": "SAMEORIGIN",
       "x-platform-cache": "MISS",
       "x-platform-cluster": "ntd4d5kf3cz7u-main-bvxea6i",
       "x-platform-processor": "vxxww2zynmy5kylqmm225vj2ce",
@@ -104,10 +105,10 @@
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
-      "data": null
+      "pass": true,
+      "result": "x-frame-options-sameorigin-or-deny",
+      "scoreModifier": 0,
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
