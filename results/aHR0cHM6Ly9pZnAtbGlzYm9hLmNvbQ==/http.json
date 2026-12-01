@@ -9,31 +9,27 @@
     "testsPassed": 3,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 21 Aug 2026 02:59:04 GMT",
+      "date": "Tue, 01 Dec 2026 02:28:14 GMT",
       "content-type": "text/html; charset=utf-8",
-      "content-length": "17797",
+      "content-length": "15138",
       "connection": "close",
       "server": "Apache",
       "x-powered-by": "PHP/8.3",
       "cache-provider": "CLOUDWAYS-CACHE-DE",
-      "last-modified": "Fri, 21 Aug 2026 00:04:45 GMT",
-      "content-security-policy": "upgrade-insecure-requests;, upgrade-insecure-requests;",
+      "last-modified": "Tue, 01 Dec 2026 00:01:44 GMT",
+      "content-security-policy": "upgrade-insecure-requests;",
       "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
       "referrer-policy": "strict-origin-when-cross-origin, strict-origin-when-cross-origin",
-      "strict-transport-security": "max-age=31536000, max-age=63072000; preload",
+      "strict-transport-security": "max-age=63072000; preload, max-age=63072000; preload",
       "x-content-type-options": "nosniff, nosniff",
       "cross-origin-opener-policy": "unsafe-none, unsafe-none",
-      "cross-origin-embedder-policy": "unsafe-none; report-to='default', unsafe-none; report-to='default'",
       "cross-origin-resource-policy": "cross-origin, cross-origin",
       "permissions-policy": "accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(self), encrypted-media=(), fullscreen=*, geolocation=(self), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=*, picture-in-picture=*, publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=*, usb=(), xr-spatial-tracking=(), gamepad=(), serial=(), accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(self), encrypted-media=(), fullscreen=*, geolocation=(self), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=*, picture-in-picture=*, publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=*, usb=(), xr-spatial-tracking=(), gamepad=(), serial=()",
       "x-xss-protection": "1; mode=block",
       "vary": "Accept-Encoding",
+      "x-permitted-cross-domain-policies": "none",
       "access-control-allow-methods": "GET,POST",
-      "access-control-allow-headers": "Content-Type, Authorization",
-      "cross-origin-embedder-policy-report-only": "unsafe-none; report-to='default'",
-      "cross-origin-opener-policy-report-only": "unsafe-none; report-to='default'",
-      "x-content-security-policy": "default-src 'self'; img-src *; media-src * data:;",
-      "x-permitted-cross-domain-policies": "none"
+      "access-control-allow-headers": "Content-Type, Authorization"
     }
   },
   "tests": {
@@ -45,9 +41,6 @@
       "data": {
         "upgrade-insecure-requests": [
           "'none'"
-        ],
-        ",": [
-          "upgrade-insecure-requests"
         ]
       },
       "http": true,
@@ -109,7 +102,7 @@
       "pass": false,
       "result": "hsts-header-invalid",
       "scoreModifier": -20,
-      "data": "max-age=31536000, max-age=63072000; preload",
+      "data": "max-age=63072000; preload, max-age=63072000; preload",
       "includeSubDomains": false,
       "maxAge": null,
       "preload": false,
