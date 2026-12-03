@@ -10,12 +10,12 @@
     "testsQuantity": 10,
     "responseHeaders": {
       "set-cookie": [
-        "TSa1d3e6c3029=087dc22938ab280077506bf06d1d3defb43d26482fda72e0d9c930e761fc055f2ecc5354bda88faf9037d47060363b2d; Secure; Max-Age=30; Path=/",
-        "TSc4ff0492027=087dc22938ab200074df085fa7445f0cebbf75418fe515c930e50a352d46028ca64ece94ba18a8c708bb23fe2611300030b590c6b7cd98b768b5c735b3883cea0847df894f09fd7c9fec5e8baf5ee2a2f5859d8c0f92233d13ea6473438adc9e; Secure; Path=/"
+        "TSa1d3e6c3029=087dc22938ab2800064204cca98523a5672857def48de6610a0b070aa36accf87f2f172e5a3fd3cef077a8ec5aa65e3a; Secure; Max-Age=30; Path=/",
+        "TSc4ff0492027=087dc22938ab20009347e65a15956f77c859d65ceb55cfc9769bd25d6b40bdb13f3ae6913622ce8a08c57c67661130009c038160f7628563ccbedd0ca134d9aa63a54c0f12cdadab00a20465d6aaff76cb6fa97b94f9f80a3c6a2bc09ce01f16; Secure; Path=/"
       ],
       "cache-control": "no-store, must-revalidate, no-cache, max-age=0",
       "content-type": "text/html",
-      "content-length": "6225",
+      "content-length": "5186",
       "x-frame-options": "SAMEORIGIN",
       "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff"
@@ -48,6 +48,20 @@
         },
         "TSc4ff0492027": {
           "domain": "inspection-travail.gouv.fr",
+          "path": "/",
+          "port": null,
+          "secure": true
+        },
+        "BIGipServerpool-dicom-portail-dares.cegedim.cloud-http": {
+          "domain": "inspection-travail.gouv.fr",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "secure": true
+        },
+        "TS0140d471": {
+          "domain": "inspection-travail.gouv.fr",
+          "httponly": true,
           "path": "/",
           "port": null,
           "secure": true
