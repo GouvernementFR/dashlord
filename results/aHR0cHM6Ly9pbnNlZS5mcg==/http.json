@@ -12,22 +12,22 @@
       "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
       "content-language": "fr-FR",
       "content-type": "text/html;charset=UTF-8",
-      "date": "Sun, 23 Aug 2026 02:53:02 GMT",
+      "date": "Thu, 03 Dec 2026 02:27:52 GMT",
       "expires": "0",
       "permissions-policy": "interest-cohort=()",
       "pragma": "no-cache",
       "referrer-policy": "same-origin",
       "server": "unknown",
       "set-cookie": [
-        "JSESSIONID=0C34F85D36DB40EE398CDCAE38634A0E; Path=/; Secure; HttpOnly"
+        "JSESSIONID=0C33088957EA219A699668190F430380; Path=/; Secure; HttpOnly"
       ],
       "strict-transport-security": "max-age=63072000, max-age=31536000 ; includeSubDomains, max-age=100000; includeSubDomains, max-age=100000; includeSubDomains",
       "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers, Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding",
       "via": "1.1 www.insee.fr",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
-      "x-http2-stream-id": "477607",
-      "x-trace-id": "0e76bf57-28f7-421b-b337-bb2c7fc00c02",
+      "x-http2-stream-id": "2843",
+      "x-trace-id": "b9c47b83-3e97-4212-8d7f-51d87abf9dfc",
       "x-xss-protection": "1; mode=block",
       "transfer-encoding": "chunked",
       "connection": "close"
@@ -73,14 +73,15 @@
       "pass": true,
       "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://www.insee.fr//",
+      "destination": "https://www.insee.fr/fr/accueil",
       "redirects": true,
       "route": [
         "http://insee.fr/",
         "https://insee.fr//",
-        "https://www.insee.fr//"
+        "https://www.insee.fr//",
+        "https://www.insee.fr/fr/accueil"
       ],
-      "statusCode": 400
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
