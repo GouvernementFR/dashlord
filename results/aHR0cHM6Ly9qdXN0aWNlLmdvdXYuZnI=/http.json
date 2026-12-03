@@ -3,52 +3,134 @@
     "algorithmVersion": 4,
     "grade": "B",
     "error": null,
-    "score": 70,
+    "score": 75,
     "statusCode": 200,
     "testsFailed": 2,
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 22 Aug 2026 16:15:20 GMT",
+      "date": "Wed, 02 Dec 2026 13:12:05 GMT",
       "content-language": "fr",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+      "content-security-policy": "default-src 'self' 'unsafe-inline' *.youtube-nocookie.com gva.et-gv.fr bhog.justice.gouv.fr minjus.ent.et-gv.fr; script-src 'self' 'unsafe-inline' *.youtube-nocookie.com gva.et-gv.fr bhog.justice.gouv.fr minjus.ent.et-gv.fr; object-src 'none'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; img-src 'self' 'unsafe-inline' data: *.youtube.com *.ytimg.com *.tile.openstreetmap.fr gva.et-gv.fr *.gva.et-gv.fr bhog.justice.gouv.fr *.bhog.justice.gouv.fr minjus.ent.et-gv.fr; media-src 'self' *.youtube.com *.mediatheque.justice.gouv.fr; frame-src 'self' *.youtube.com *.youtube-nocookie.com *.dailymotion.com player.vimeo.com *.stats.justice.gouv.fr; font-src 'self' 'unsafe-inline' data: fonts.googleapis.com fonts.gstatic.com ; connect-src 'self' 'unsafe-inline' *.tile.openstreetmap.fr; report-uri /report-csp-violation; upgrade-insecure-requests",
       "strict-transport-security": "max-age=16070400; includeSubDomains",
-      "last-modified": "Sat, 22 Aug 2026 16:15:19 GMT",
-      "content-type": "text/html; charset=UTF-8",
+      "last-modified": "Wed, 02 Dec 2026 13:12:05 GMT",
+      "content-type": "text/html; charset=utf-8",
       "x-url": "/",
       "x-host": "www.justice.gouv.fr",
       "x-cacheable": "YES",
       "x-cache-ttl": "86400.000",
-      "etag": "W/\"1787415319\"",
+      "etag": "W/\"1796217125\"",
       "vary": "Cookie,Accept-Encoding",
       "x-cache": "HIT",
-      "x-cache-ttl-remaining": "48275.845",
-      "x-cache-age": "38124",
-      "x-cache-hits": "3491",
+      "x-cache-ttl-remaining": "39251.713",
+      "x-cache-age": "47148",
+      "x-cache-hits": "14236",
       "cache-control": "max-age=120, public",
       "accept-ranges": "bytes",
-      "content-length": "10577",
+      "content-length": "10471",
+      "connection": "close",
       "set-cookie": [
-        "ROUTEID=.route1; path=/; Domain=.jug.intranet.justice.gouv.fr; max-age=3600",
-        "mj_rsid=!nq1JhkCxNtdJdt6NxBo+zxOXx9LtGKuEmz6aK/XCF8ffKdmBgQ82pRZKjjerPp4aWcSwMG2hbiMFag==; path=/; Httponly; Secure",
-        "TS010468b1=01a6efdead60ef0447f83856e653246f2244ffb0041124f8d61649e29db519bfe95fb2c02afaa11e44adaa59cb14ae95fcca421df9b774fb5cc967983ade26d4fac1ca8c25c15f99d8274df8e14860a3503e417a53; Path=/; Domain=.www.justice.gouv.fr"
-      ],
-      "connection": "close"
+        "ROUTEID=.route1; path=/; max-age=3600",
+        "mj_rsid=!HwK2WFj9Eg7nBFNb+JFnzeFafYHWoYn3AZ5kdbRUYopixrx6i0f8m6pPO7M8oBNv9/NOEUh+S8xkmg==; path=/; Httponly; Secure",
+        "TS010468b1=01a6efdeadb41e50c81858a9ac2325b98923e6b5a7c734b2177289034825348742634f06edc43dd4396d5080ff88077479265042ac89533b7fe4416279d4a39ffef8eeb206437fc5a52aff06db814a049501c89474; Path=/; Domain=.www.justice.gouv.fr"
+      ]
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-inline",
+      "scoreModifier": -20,
+      "data": {
+        "default-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "*.youtube-nocookie.com",
+          "bhog.justice.gouv.fr",
+          "gva.et-gv.fr",
+          "minjus.ent.et-gv.fr"
+        ],
+        "script-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "*.youtube-nocookie.com",
+          "bhog.justice.gouv.fr",
+          "gva.et-gv.fr",
+          "minjus.ent.et-gv.fr"
+        ],
+        "object-src": [
+          "'none'"
+        ],
+        "style-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "fonts.googleapis.com"
+        ],
+        "img-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "*.bhog.justice.gouv.fr",
+          "*.gva.et-gv.fr",
+          "*.tile.openstreetmap.fr",
+          "*.youtube.com",
+          "*.ytimg.com",
+          "bhog.justice.gouv.fr",
+          "data:",
+          "gva.et-gv.fr",
+          "minjus.ent.et-gv.fr"
+        ],
+        "media-src": [
+          "'self'",
+          "*.mediatheque.justice.gouv.fr",
+          "*.youtube.com"
+        ],
+        "frame-src": [
+          "'self'",
+          "*.dailymotion.com",
+          "*.stats.justice.gouv.fr",
+          "*.youtube-nocookie.com",
+          "*.youtube.com",
+          "player.vimeo.com"
+        ],
+        "font-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "data:",
+          "fonts.googleapis.com",
+          "fonts.gstatic.com"
+        ],
+        "connect-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "*.tile.openstreetmap.fr"
+        ],
+        "report-uri": [
+          "/report-csp-violation"
+        ],
+        "upgrade-insecure-requests": [
+          "'none'"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": false,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": true,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -56,6 +138,12 @@
       "result": "cookies-without-secure-flag-but-protected-by-hsts",
       "scoreModifier": -5,
       "data": {
+        "ROUTEID": {
+          "domain": "www.justice.gouv.fr",
+          "max-age": 3600,
+          "path": "/",
+          "port": null
+        },
         "mj_rsid": {
           "domain": "www.justice.gouv.fr",
           "httponly": true,
