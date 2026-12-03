@@ -1,32 +1,45 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 70,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 23 Aug 2026 02:51:00 GMT",
-      "last-modified": "Mon, 01 Jun 2026 07:46:06 GMT",
-      "etag": "\"4b94-6532c63112b80\"",
-      "accept-ranges": "bytes",
-      "content-length": "19348",
-      "x-frame-options": "SAMEORIGIN",
-      "content-security-policy": "default-src 'self' blob:; connect-src 'self' *.asp-public.fr/ api-adresse.data.gouv.fr/ https://audience-sites.din.developpement-durable.gouv.fr/; frame-ancestors 'self' *.asp-public.fr/; frame-src 'self' blob: *.asp-public.fr/ https://3689183.fls.doubleclick.net/; worker-src 'self' blob: *.asp-public.fr/; object-src 'self' blob: *.asp-public.fr/; style-src 'self' 'unsafe-inline'; font-src 'self' 'unsafe-inline' data:; img-src 'self' data: *.asp-public.fr/ https://audience-sites.din.developpement-durable.gouv.fr/; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.asp-public.fr/ https://audience-sites.din.developpement-durable.gouv.fr/; media-src 'self' data: *.asp-public.fr/",
-      "x-content-security-policy": "allow 'self' *.asp-public.fr; options eval-script inline-script; connect-src 'self' *.asp-public.fr api-adresse.data.gouv.fr  https://audience-sites.din.developpement-durable.gouv.fr; frame-ancestors 'self' *.asp-public.fr; frame-src 'self' blob: *.asp-public.fr https://3689183.fls.doubleclick.net; object-src 'self' blob: *.asp-public.fr; style-src 'self' 'unsafe-inline'; font-src 'self' 'unsafe-inline' data:; img-src 'self' data: *.asp-public.fr https://audience-sites.din.developpement-durable.gouv.fr; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.asp-public.fr https://audience-sites.din.developpement-durable.gouv.fr; media-src 'self' data: *.asp-public.fr",
-      "x-content-type-options": "nosniff",
-      "x-xss-protection": "1; mode=block",
-      "content-type": "text/html",
-      "content-language": "fr",
+      "server": "nginx",
+      "date": "Thu, 03 Dec 2026 02:26:54 GMT",
+      "content-type": "text/html; charset=utf-8",
       "connection": "close",
+      "cache-control": "max-age=600",
+      "x-drupal-dynamic-cache": "HIT",
+      "content-language": "fr",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "expires": "Thu, 03 Dec 2026 02:36:54 GMT",
+      "last-modified": "Mon, 30 Nov 2026 09:54:40 GMT",
+      "etag": "\"1796032480\"",
+      "vary": "Cookie,Accept-Encoding",
+      "x-drupal-cache": "HIT",
+      "x-proxy-cache": "HIT",
+      "content-security-policy": "default-src https: 'unsafe-eval' 'unsafe-inline'; object-src https: ; child-src https: platform.twitter.com; img-src https: data:;",
+      "referrer-policy": "same-origin",
+      "allow": "GET, POST, HEAD",
+      "access-control-allow-methods": "GET, POST, OPTIONS",
+      "access-control-allow-origin": "*",
+      "access-control-allow-headers": "DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range",
+      "access-control-expose-headers": "Content-Length,Content-Range",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "upgrade-insecure-requests": "1",
       "set-cookie": [
-        "BIGipServerjechangemavoiture=1108483756.38683.0000; path=/; Httponly; Secure",
-        "TS01d51d48=01b74c0fddbd44436c37e1d3aea1b2c58aeed59053ce32887b28ef4d6dda94955ea84d4eedc744993f4c8685fe82ba0d5829b5d68d3cf58067de31c6d817cab71bb2080255; Path=/; Secure; HttpOnly"
+        "visid_incap_3339786=JVmf8LJwQQWkGFZRPWICC23TEGsAAAAAQUIPAAAAAABWPAQvg0kzzpXF8ttonoxy; expires=Thu, 02 Dec 2027 06:36:04 GMT; HttpOnly; path=/; Domain=.electrifions-la-france.gouv.fr",
+        "incap_ses_2105_3339786=ZBe+L02aUzQPsdkA53Y2HW7TEGsAAAAAX1mLmZr/essyHVuKl/Ti8g==; path=/; Domain=.electrifions-la-france.gouv.fr"
       ],
-      "strict-transport-security": "max-age=31536000; includeSubDomains"
+      "x-cdn": "Imperva",
+      "transfer-encoding": "chunked",
+      "x-iinfo": "11-37725163-37725165 NNYN CT(170 177 0) RT(1796264813596 11) q(0 0 4 0) r(7 7) U12"
     }
   },
   "tests": {
@@ -37,67 +50,26 @@
       "scoreModifier": -20,
       "data": {
         "default-src": [
-          "'self'",
-          "blob:"
-        ],
-        "connect-src": [
-          "'self'",
-          "*.asp-public.fr/",
-          "api-adresse.data.gouv.fr/",
-          "https://audience-sites.din.developpement-durable.gouv.fr/"
-        ],
-        "frame-ancestors": [
-          "'self'",
-          "*.asp-public.fr/"
-        ],
-        "frame-src": [
-          "'self'",
-          "*.asp-public.fr/",
-          "blob:",
-          "https://3689183.fls.doubleclick.net/"
-        ],
-        "worker-src": [
-          "'self'",
-          "*.asp-public.fr/",
-          "blob:"
-        ],
-        "object-src": [
-          "'self'",
-          "*.asp-public.fr/",
-          "blob:"
-        ],
-        "style-src": [
-          "'self'",
-          "'unsafe-inline'"
-        ],
-        "font-src": [
-          "'self'",
-          "'unsafe-inline'",
-          "data:"
-        ],
-        "img-src": [
-          "'self'",
-          "*.asp-public.fr/",
-          "data:",
-          "https://audience-sites.din.developpement-durable.gouv.fr/"
-        ],
-        "script-src": [
-          "'self'",
           "'unsafe-eval'",
           "'unsafe-inline'",
-          "*.asp-public.fr/",
-          "https://audience-sites.din.developpement-durable.gouv.fr/"
+          "https:"
         ],
-        "media-src": [
-          "'self'",
-          "*.asp-public.fr/",
-          "data:"
+        "object-src": [
+          "https:"
+        ],
+        "child-src": [
+          "https:",
+          "platform.twitter.com"
+        ],
+        "img-src": [
+          "data:",
+          "https:"
         ]
       },
       "http": true,
       "meta": false,
       "policy": {
-        "antiClickjacking": true,
+        "antiClickjacking": false,
         "defaultNone": false,
         "insecureBaseUri": true,
         "insecureFormAction": true,
@@ -107,29 +79,27 @@
         "unsafeEval": true,
         "unsafeInline": true,
         "unsafeInlineStyle": true,
-        "unsafeObjects": false
+        "unsafeObjects": true
       },
       "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
-        "BIGipServerjechangemavoiture": {
-          "domain": "jechangemavoiture.gouv.fr",
+        "visid_incap_3339786": {
+          "domain": "electrifions-la-france.gouv.fr",
+          "expires": "2027-12-02T06:36:04.000Z",
           "httponly": true,
           "path": "/",
-          "port": null,
-          "secure": true
+          "port": null
         },
-        "TS01d51d48": {
-          "domain": "jechangemavoiture.gouv.fr",
-          "httponly": true,
+        "incap_ses_2105_3339786": {
+          "domain": "electrifions-la-france.gouv.fr",
           "path": "/",
-          "port": null,
-          "secure": true
+          "port": null
         }
       },
       "sameSite": false
@@ -143,25 +113,24 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
-      "destination": "https://jechangemavoiture.gouv.fr/jcmv/",
+      "pass": false,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
+      "destination": "https://www.electrifions-la-france.gouv.fr/simulateur-daide-au-choix-dun-vehicule-electrique",
       "redirects": true,
       "route": [
         "http://jechangemavoiture.gouv.fr/",
-        "https://jechangemavoiture.gouv.fr/",
-        "https://jechangemavoiture.gouv.fr/jcmv/"
+        "https://www.electrifions-la-france.gouv.fr/simulateur-daide-au-choix-dun-vehicule-electrique"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "same-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
@@ -169,10 +138,10 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=31536000; includeSubDomains",
+      "data": "max-age=31536000; includeSubDomains; preload",
       "includeSubDomains": true,
       "maxAge": 31536000,
-      "preload": false,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
@@ -192,8 +161,8 @@
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
       "pass": true,
-      "result": "x-frame-options-implemented-via-csp",
-      "scoreModifier": 5,
+      "result": "x-frame-options-sameorigin-or-deny",
+      "scoreModifier": 0,
       "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
