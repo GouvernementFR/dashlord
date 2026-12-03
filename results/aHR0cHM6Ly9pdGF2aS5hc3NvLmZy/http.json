@@ -1,21 +1,21 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "D-",
     "error": null,
-    "score": 20,
+    "score": 25,
     "statusCode": 200,
     "testsFailed": 5,
     "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 23 Aug 2026 02:51:08 GMT",
+      "date": "Thu, 03 Dec 2026 02:26:48 GMT",
       "content-type": "text/html; charset=UTF-8",
-      "content-length": "7607",
+      "content-length": "7506",
       "connection": "close",
       "cache-control": "max-age=0, must-revalidate, private",
       "pragma": "no-cache",
-      "expires": "Sun, 23 Aug 2026 02:51:08 GMT",
+      "expires": "Thu, 03 Dec 2026 02:26:48 GMT",
       "vary": "Accept-Encoding"
     }
   },
@@ -49,13 +49,12 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": false,
-      "result": "redirection-not-to-https-on-initial-redirection",
-      "scoreModifier": -10,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
       "destination": "https://www.itavi.fr/",
       "redirects": true,
       "route": [
         "http://itavi.asso.fr/",
-        "http://www.itavi.fr/",
         "https://www.itavi.fr/"
       ],
       "statusCode": 200
