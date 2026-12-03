@@ -9,11 +9,11 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 23 Aug 2026 02:51:00 GMT",
+      "date": "Thu, 03 Dec 2026 02:26:51 GMT",
       "server": "Apache",
       "set-cookie": [
-        "SessionStatId=3f1c3f70.659adf097f732; path=/; expires=Wed, 20-Aug-36 02:51:00 GMT; domain=.telepac.agriculture.gouv.fr; HttpOnly; secure",
-        "JSESSIONID=fb4719ca211e90b9~14CEDC2870979BABF9A0A551C2A30093.jvm-tomp054; Path=/telepac; Secure; HttpOnly"
+        "SessionStatId=e1cb1898.661b17e017849; path=/; expires=Sun, 30-Nov-36 02:26:51 GMT; domain=.telepac.agriculture.gouv.fr; HttpOnly; secure",
+        "JSESSIONID=fb4719ca211e90b9~B74287EFF2BC0868FF28CE88941235A5.jvm-tomp153; Path=/telepac; Secure; HttpOnly"
       ],
       "cache-control": "private",
       "vary": "Accept-Encoding,User-Agent",
@@ -21,7 +21,7 @@
       "content-type": "text/html;charset=ISO-8859-15",
       "strict-transport-security": "max-age=15552000",
       "x-frame-options": "SAMEORIGIN",
-      "content-length": "12851"
+      "content-length": "12806"
     }
   },
   "tests": {
@@ -44,7 +44,7 @@
       "data": {
         "cookiesession1": {
           "domain": "isis.telepac.agriculture.gouv.fr",
-          "expires": "2027-08-23T02:51:00.000Z",
+          "expires": "2027-12-03T02:26:51.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
@@ -52,7 +52,7 @@
         },
         "SessionStatId": {
           "domain": "telepac.agriculture.gouv.fr",
-          "expires": "2036-08-20T02:51:00.000Z",
+          "expires": "2036-11-30T02:26:51.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
@@ -78,12 +78,16 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": true,
-      "result": "redirection-not-needed-no-http",
+      "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://isis.telepac.agriculture.gouv.fr/",
+      "destination": "https://isis.telepac.agriculture.gouv.fr/telepac/auth/accueil.action",
       "redirects": true,
-      "route": [],
-      "statusCode": null
+      "route": [
+        "http://isis.telepac.agriculture.gouv.fr/",
+        "https://isis.telepac.agriculture.gouv.fr/",
+        "https://isis.telepac.agriculture.gouv.fr/telepac/auth/accueil.action"
+      ],
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
