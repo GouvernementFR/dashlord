@@ -1,23 +1,29 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "C-",
     "error": null,
-    "score": 50,
+    "score": 45,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 23 Aug 2026 02:51:48 GMT",
+      "server": "nginx/1.30.8",
+      "date": "Thu, 03 Dec 2026 02:26:57 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "3e088d97-d9e5-403a-8cdb-73111d68c13b",
-      "last-modified": "Tue, 30 Jun 2026 08:18:49 GMT",
-      "vary": "Accept-Encoding",
-      "etag": "W/\"6a437be9-2a8\"",
-      "strict-transport-security": "max-age=31536000"
+      "x-request-id": "98c0f97c-da8d-4d76-8c97-f9657f10b4bf",
+      "x-next-i18n-router-locale": "fr",
+      "x-middleware-rewrite": "/fr",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "x-nextjs-stale-time": "300",
+      "x-nextjs-postponed": "1",
+      "x-powered-by": "Next.js",
+      "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "strict-transport-security": "max-age=63072000; includeSubDomains",
+      "x-cache-status": "HIT"
     }
   },
   "tests": {
@@ -49,14 +55,14 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
-      "destination": "https://jagis.beta.gouv.fr/",
+      "pass": false,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
+      "destination": "https://nosgestesclimat.fr/",
       "redirects": true,
       "route": [
         "http://jagis.beta.gouv.fr/",
-        "https://jagis.beta.gouv.fr/"
+        "https://nosgestesclimat.fr/"
       ],
       "statusCode": 200
     },
@@ -74,9 +80,9 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=31536000",
-      "includeSubDomains": false,
-      "maxAge": 31536000,
+      "data": "max-age=63072000; includeSubDomains",
+      "includeSubDomains": true,
+      "maxAge": 63072000,
       "preload": false,
       "preloaded": false
     },
