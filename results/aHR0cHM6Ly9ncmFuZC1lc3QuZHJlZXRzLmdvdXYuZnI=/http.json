@@ -1,29 +1,30 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B",
+    "grade": "C",
     "error": null,
-    "score": 75,
+    "score": 55,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 23 Aug 2026 02:50:55 GMT",
-      "x-spip-cache": "86400",
-      "x-frame-options": "DENY",
-      "last-modified": "Sun, 23 Aug 2026 02:50:55 GMT",
-      "vary": "Accept-Encoding",
+      "date": "Wed, 02 Dec 2026 16:15:03 GMT",
+      "cache-control": "max-age=10800, public",
+      "content-language": "fr",
       "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN, DENY",
+      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+      "vary": "Cookie,Accept-Encoding",
+      "last-modified": "Wed, 02 Dec 2026 16:15:02 GMT",
+      "content-length": "11832",
       "content-type": "text/html; charset=utf-8",
+      "age": "2475",
+      "accept-ranges": "bytes",
+      "x-cache": "HIT",
+      "x-cache-hits": "11",
       "connection": "close",
-      "set-cookie": [
-        "BIGipServerpool-dreets2.cegedim.cloud-http=!nbYPpW/eAIhcnLGIuV0oqLPgQB/HDGtMIx3vOGX2UiNLX84FraMdd2epawn42QIHtr+ngP2M+3BsRJ777l9iw/QuLOg=; path=/; Httponly; Secure",
-        "TS086c66aa029=087dc22938ab2800c4fc7a3b92bdd9acfac035bb9f3ea6a4b8cc3b073c13920b36a721b6fa56d2810457c69ba975beef; Secure; Max-Age=30; Path=/",
-        "TS82bbd089027=087dc22938ab2000e6cc90180b314b81938b27ab71adc9cbf0c71713c56f0a71fd9bc8c67d066eb60809cc8cd31130008d7dc5a31fd0b041c2d70183790c7d4952318bdebda48fdb4dab64b06048e704db6813940c5c7d0ce917ccf2e66ef722; Secure; Path=/"
-      ],
-      "strict-transport-security": "max-age=31536000; includeSubDomains",
-      "transfer-encoding": "chunked"
+      "strict-transport-security": "max-age=31536000; includeSubDomains"
     }
   },
   "tests": {
@@ -41,30 +42,9 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
+      "result": "cookies-not-found",
       "scoreModifier": 0,
-      "data": {
-        "BIGipServerpool-dreets2.cegedim.cloud-http": {
-          "domain": "grand-est.dreets.gouv.fr",
-          "httponly": true,
-          "path": "/",
-          "port": null,
-          "secure": true
-        },
-        "TS086c66aa029": {
-          "domain": "grand-est.dreets.gouv.fr",
-          "max-age": 30,
-          "path": "/",
-          "port": null,
-          "secure": true
-        },
-        "TS82bbd089027": {
-          "domain": "grand-est.dreets.gouv.fr",
-          "path": "/",
-          "port": null,
-          "secure": true
-        }
-      },
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -123,10 +103,10 @@
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
-      "data": "DENY"
+      "pass": false,
+      "result": "x-frame-options-header-invalid",
+      "scoreModifier": -20,
+      "data": "SAMEORIGIN, DENY"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
