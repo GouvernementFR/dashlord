@@ -9,21 +9,17 @@
     "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 25 Aug 2026 02:51:15 GMT",
+      "date": "Sat, 05 Dec 2026 02:27:46 GMT",
       "server": "Apache",
-      "x-ua-compatible": "IE=edge",
-      "link": "<https://www.imt-bs.eu/wp-json/>; rel=\"https://api.w.org/\", <https://www.imt-bs.eu/wp-json/wp/v2/pages/80323>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.imt-bs.eu/>; rel=shortlink",
-      "server-timing": "wp-before-template;dur=761.85",
       "vary": "Accept-Encoding,X-FORWARDED-PROTO",
       "strict-transport-security": "max-age=16000000",
-      "upgrade": "h2",
-      "connection": "Upgrade",
-      "last-modified": "Tue, 25 Aug 2026 02:51:16 GMT",
+      "last-modified": "Sat, 05 Dec 2026 02:18:53 GMT",
       "cache-control": "max-age=0",
-      "expires": "Tue, 25 Aug 2026 02:51:15 GMT",
+      "expires": "Sat, 05 Dec 2026 02:27:46 GMT",
       "access-control-allow-origin": "*",
       "transfer-encoding": "chunked",
-      "content-type": "text/html; charset=UTF-8"
+      "content-type": "text/html; charset=UTF-8",
+      "connection": "close"
     }
   },
   "tests": {
@@ -94,6 +90,10 @@
       "scoreModifier": -5,
       "data": {
         "https://cdn.priv.center/pc/truendo_cmp.pid.js": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://player.ausha.co/ausha-player.js": {
           "crossorigin": null,
           "integrity": null
         }
