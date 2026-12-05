@@ -9,13 +9,13 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 25 Aug 2026 02:50:47 GMT",
+      "date": "Sat, 05 Dec 2026 02:27:43 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "close",
       "accept-ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
       "cf-mitigated": "challenge",
-      "content-security-policy": "default-src 'none'; script-src 'nonce-GuMt7npmzKj7B4zAgBKMTK' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
+      "content-security-policy": "default-src 'none'; script-src 'nonce-uP5RHTxGGdSzBWVJiPgELF' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
       "server": "cloudflare",
       "critical-ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
       "cross-origin-embedder-policy": "require-corp",
@@ -24,14 +24,14 @@
       "origin-agent-cluster": "?1",
       "permissions-policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
       "referrer-policy": "same-origin",
-      "server-timing": "chlray;desc=\"a3074a91ee2d90be\"",
+      "server-timing": "chlray;desc=\"a64f9d01f9cc77f7\"",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "vary": "accept-encoding",
       "set-cookie": [
-        "__cf_bm=ikuzEnJZocOa1bTPWdE7QEm9ipQr61weOwENRo3laOc-1787626247.9831462-1.0.1.1-Q9vm1gcvg3qUoiZQl6xwitz2TIqc51H94Lw5LQ8iu.c9_eDpvEFclpCB96RBh43zNqeM8C5USqiZRRMObgItWKkDE.Yzt41vBX9tLltKIQ8W2cplgNkbUx4AqafDqbcE; HttpOnly; SameSite=None; Secure; Path=/; Domain=mnhn.fr; Expires=Tue, 25 Aug 2026 03:20:47 GMT"
+        "__cf_bm=Ajn1.Jj2Ojw4wS0i0cxSmxeshHHlPQct7wJiwghP8bU-1796437663.0344508-1.0.1.1-29_LXnfvuXpB1kRhx32xFByqaMaP2EaYq48rXkRuwuBtfIVE53Pe5jTuRTfYl24.qQjVGJIelBphep9fedATqNCHeQI1jABbKGzthyCgS59F_8Lpny5cP48BRI966U.w; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=mnhn.fr; Expires=Sat, 05 Dec 2026 02:57:43 GMT"
       ],
-      "cf-ray": "a3074a91ee2d90be-IAD"
+      "cf-ray": "a64f9d01f9cc77f7-LAX"
     }
   },
   "tests": {
@@ -45,7 +45,7 @@
           "'none'"
         ],
         "script-src": [
-          "'nonce-gumt7npmzkj7b4zagbkmtk'",
+          "'nonce-up5rhtxggdszbwvjipgelf'",
           "'unsafe-eval'",
           "https://challenges.cloudflare.com"
         ],
@@ -109,7 +109,7 @@
       "data": {
         "__cf_bm": {
           "domain": "mnhn.fr",
-          "expires": "2026-08-25T03:20:47.000Z",
+          "expires": "2026-12-05T02:57:43.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
