@@ -1,34 +1,33 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "B",
     "error": null,
-    "score": 50,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 25 Aug 2026 02:52:10 GMT",
-      "content-type": "text/html; charset=utf-8",
-      "content-length": "24151",
-      "connection": "close",
-      "x-frz-bot-verified": "false",
-      "access-control-allow-origin": "https://pw-matomo.igesa.fr",
-      "cache-control": "private, no-cache, must-revalidate",
-      "content-security-policy": "frame-ancestors 'self'",
-      "etag": "W/\"1e0ec-taE1Zmp19OQc09OPg3I3He29Ua0-frz-sc\"",
-      "last-modified": "Tue, 25 Aug 2026 02:26:24 GMT",
-      "x-content-type-options": "nosniff",
-      "x-fstrz": "o,sc,c",
+      "date": "Mon, 07 Dec 2026 01:39:34 GMT",
+      "content-language": "fr-FR",
+      "expires": "Mon, 07 Dec 2026 14:31:27 GMT",
+      "cache-control": "max-age=46313",
+      "pragma": "public",
+      "content-security-policy": "frame-ancestors 'self';",
+      "vary": "Accept-Encoding",
       "x-xss-protection": "0",
-      "x-gen-id": "a30726d37f02ff34-CDG",
-      "server": "cloudflare",
-      "x-unique-id": "a3074c920b9c22fa-ORD",
-      "cf-cache-status": "DYNAMIC",
-      "vary": "accept-encoding",
-      "server-timing": "cdnEdge;dur=13, cdnWorker;dur=0, cdnOrigin;dur=393",
-      "cf-ray": "a3074c920b9c22fa-ORD"
+      "x-content-type-options": "nosniff",
+      "x-ua-compatible": "IE=edge",
+      "content-type": "text/html; charset=utf-8",
+      "x-vinyl": "57600234 61091888",
+      "age": "2631",
+      "accept-ranges": "bytes",
+      "x-cache": "HIT",
+      "x-cache-hits": "127",
+      "content-length": "79180",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload;",
+      "connection": "close"
     }
   },
   "tests": {
@@ -70,21 +69,21 @@
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-implemented-with-restricted-access",
+      "result": "cross-origin-resource-sharing-not-implemented",
       "scoreModifier": 0,
-      "data": "https://pw-matomo.igesa.fr"
+      "data": null
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": false,
-      "result": "redirection-off-host-from-http",
-      "scoreModifier": -5,
-      "destination": "https://www.igesa.fr/accueil",
+      "pass": true,
+      "result": "redirection-to-https",
+      "scoreModifier": 0,
+      "destination": "https://www.igesa.fr/",
       "redirects": true,
       "route": [
         "http://igesa.fr/",
-        "https://www.igesa.fr/",
-        "https://www.igesa.fr/accueil"
+        "https://igesa.fr/",
+        "https://www.igesa.fr/"
       ],
       "statusCode": 200
     },
@@ -99,13 +98,13 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
-      "preload": false,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=63072000; includeSubDomains; preload;",
+      "includeSubDomains": true,
+      "maxAge": 63072000,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
@@ -114,8 +113,12 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://kit.fontawesome.com/8549a9073c.js": {
-          "crossorigin": "anonymous",
+        "https://unpkg.com/leaflet@1.9.3/dist/leaflet.js": {
+          "crossorigin": "",
+          "integrity": "sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM="
+        },
+        "https://static.axept.io/sdk.js": {
+          "crossorigin": null,
           "integrity": null
         },
         "https://widget.taggbox.com/embed.min.js": {
