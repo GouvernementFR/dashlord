@@ -9,17 +9,16 @@
     "testsPassed": 4,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 27 Aug 2026 04:05:01 GMT",
-      "server": "Apache",
+      "date": "Mon, 07 Dec 2026 02:23:39 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "12741",
+      "connection": "close",
       "vary": "User-Agent,Accept-Encoding",
-      "last-modified": "Wed, 26 Aug 2026 14:59:39 GMT",
+      "last-modified": "Sun, 06 Dec 2026 20:06:10 GMT",
       "accept-ranges": "bytes",
       "cache-control": "max-age=0, no-cache, no-store, must-revalidate",
       "pragma": "no-cache",
-      "expires": "Mon, 29 Oct 1923 20:30:00 GMT",
-      "content-length": "11286",
-      "connection": "close",
-      "content-type": "text/html; charset=UTF-8"
+      "expires": "Mon, 29 Oct 1923 20:30:00 GMT"
     }
   },
   "tests": {
@@ -52,13 +51,14 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": false,
-      "result": "redirection-not-to-https",
-      "scoreModifier": -20,
-      "destination": "http://www.jurytitreprofessionnel.fr/",
+      "result": "redirection-not-to-https-on-initial-redirection",
+      "scoreModifier": -10,
+      "destination": "https://www.jurytitreprofessionnel.fr/",
       "redirects": true,
       "route": [
         "http://jurytitreprofessionnel.fr/",
-        "http://www.jurytitreprofessionnel.fr/"
+        "http://www.jurytitreprofessionnel.fr/",
+        "https://www.jurytitreprofessionnel.fr/"
       ],
       "statusCode": 200
     },
@@ -92,11 +92,11 @@
           "crossorigin": null,
           "integrity": null
         },
-        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/dj08dwjj/44vn9.js": {
+        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/q93o6p37/40qlw.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/fcva38u3/44vn9.js": {
+        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/fcva38u3/40qlw.js": {
           "crossorigin": null,
           "integrity": null
         },
@@ -112,11 +112,11 @@
           "crossorigin": null,
           "integrity": null
         },
-        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/drswhv7o/44vn9.js": {
+        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/qkzde8s2/40qlw.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/djpodwdh/44vn9.js": {
+        "//www.jurytitreprofessionnel.fr/wp-content/cache/wpfc-minified/djpodwdh/40qlw.js": {
           "crossorigin": null,
           "integrity": null
         },
