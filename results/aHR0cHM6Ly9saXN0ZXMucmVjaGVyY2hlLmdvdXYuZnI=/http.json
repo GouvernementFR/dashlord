@@ -1,15 +1,15 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B",
+    "grade": "D",
     "error": null,
-    "score": 75,
+    "score": 35,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 27 Aug 2026 04:05:55 GMT",
+      "date": "Mon, 07 Dec 2026 02:23:51 GMT",
       "cache-control": "max-age=0",
       "x-ua-compatible": "IE=100",
       "strict-transport-security": "max-age=31536000; includeSubDomains",
@@ -17,10 +17,10 @@
       "x-content-type-options": "nosniff",
       "x-frame-options": "sameorigin",
       "x-xss-protection": "1; mode=block",
-      "content-length": "2989",
+      "content-length": "2990",
       "content-type": "text/html; charset=utf-8",
       "set-cookie": [
-        "sympa_session=31303315103489; domain=listes.recherche.gouv.fr; path=/; secure; HttpOnly"
+        "sympa_session=94801808830817; domain=listes.recherche.gouv.fr; path=/; secure; HttpOnly"
       ],
       "connection": "close"
     }
@@ -62,16 +62,12 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "redirection-invalid-cert",
+      "scoreModifier": -20,
       "destination": "https://listes.recherche.gouv.fr/sympa",
       "redirects": true,
-      "route": [
-        "http://listes.recherche.gouv.fr/",
-        "https://listes.recherche.gouv.fr/",
-        "https://listes.recherche.gouv.fr/sympa"
-      ],
+      "route": [],
       "statusCode": 200
     },
     "referrer-policy": {
@@ -85,12 +81,12 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": true,
-      "result": "hsts-implemented-max-age-at-least-six-months",
-      "scoreModifier": 0,
-      "data": "max-age=31536000; includeSubDomains",
-      "includeSubDomains": true,
-      "maxAge": 31536000,
+      "pass": false,
+      "result": "hsts-invalid-cert",
+      "scoreModifier": -20,
+      "data": null,
+      "includeSubDomains": false,
+      "maxAge": null,
       "preload": false,
       "preloaded": false
     },
