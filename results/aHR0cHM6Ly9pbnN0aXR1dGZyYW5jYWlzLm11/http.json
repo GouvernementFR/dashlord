@@ -1,20 +1,20 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "D",
     "error": null,
-    "score": 50,
+    "score": 30,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Thu, 27 Aug 2026 04:05:44 GMT",
+      "date": "Mon, 07 Dec 2026 02:23:49 GMT",
       "content-type": "text/html; charset=UTF-8",
-      "content-length": "0",
+      "transfer-encoding": "chunked",
       "connection": "close",
-      "x-powered-by": "PHP/8.4.22, PleskLin",
+      "x-powered-by": "PHP/8.4.28, PleskLin",
       "permissions-policy": "private-state-token-redemption=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\"), private-state-token-issuance=(self \"https://www.google.com\" \"https://www.gstatic.com\" \"https://recaptcha.net\" \"https://challenges.cloudflare.com\" \"https://hcaptcha.com\")",
       "link": "<https://www.institutfrancais.mu/wp-json/>; rel=\"https://api.w.org/\", <https://www.institutfrancais.mu/wp-json/wp/v2/pages/3280>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.institutfrancais.mu/>; rel=shortlink",
       "vary": "Accept-Encoding,User-Agent",
@@ -69,14 +69,11 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": false,
-      "result": "redirection-off-host-from-http",
-      "scoreModifier": -5,
+      "result": "redirection-invalid-cert",
+      "scoreModifier": -20,
       "destination": "https://www.institutfrancais.mu/",
       "redirects": true,
-      "route": [
-        "http://institutfrancais.mu/",
-        "https://www.institutfrancais.mu/"
-      ],
+      "route": [],
       "statusCode": 200
     },
     "referrer-policy": {
@@ -91,7 +88,7 @@
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
       "pass": false,
-      "result": "hsts-not-implemented",
+      "result": "hsts-invalid-cert",
       "scoreModifier": -20,
       "data": null,
       "includeSubDomains": false,
@@ -101,10 +98,19 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": true,
-      "result": "sri-not-implemented-but-no-scripts-loaded",
-      "scoreModifier": 0,
-      "data": {}
+      "pass": false,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
+      "data": {
+        "https://www.googletagmanager.com/gtag/js?id=GT-KDBHWQB": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://ifmaurice.extranet-aec.com/js/kiosque-aec.js?ver=1.2.2": {
+          "crossorigin": null,
+          "integrity": null
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
