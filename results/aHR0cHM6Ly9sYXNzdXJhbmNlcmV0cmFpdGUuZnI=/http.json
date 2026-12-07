@@ -1,17 +1,17 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 27 Aug 2026 04:05:52 GMT",
+      "date": "Mon, 07 Dec 2026 02:22:29 GMT",
       "set-cookie": [
-        "JSESSIONID=D47A433A7ECF7FD477E08E86CAB28FDB; Path=/; Secure; HttpOnly"
+        "JSESSIONID=FB1C7CD953B30D04C3A36CB06914B94F; Path=/; Secure; HttpOnly"
       ],
       "pragma": "no-cache",
       "vary": "accept-encoding",
@@ -219,10 +219,15 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "pass": false,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
+      "data": {
+        "https://tag.aticdn.net/js-sdk/piano-analytics-6.17.0.js": {
+          "crossorigin": null,
+          "integrity": null
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
