@@ -3,19 +3,19 @@
     "algorithmVersion": 4,
     "grade": "F",
     "error": null,
-    "score": 10,
+    "score": 5,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 6,
+    "testsPassed": 4,
     "testsQuantity": 10,
     "responseHeaders": {
       "cache-control": "max-age=7200, public",
       "content-language": "fr",
-      "content-type": "text/html; charset=UTF-8",
-      "date": "Thu, 27 Aug 2026 04:05:38 GMT",
-      "etag": "\"1787756212-gzip\"",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Mon, 07 Dec 2026 02:23:12 GMT",
+      "etag": "\"1796558671-gzip\"",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "last-modified": "Wed, 26 Aug 2026 14:56:52 GMT",
+      "last-modified": "Sun, 06 Dec 2026 12:04:31 GMT",
       "vary": "Cookie,Accept-Encoding",
       "x-content-type-options": "nosniff",
       "x-drupal-cache": "HIT",
@@ -23,8 +23,8 @@
       "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
       "x-generator": "Drupal 11 (https://www.drupal.org)",
       "set-cookie": [
-        "BNI_persistence=G04JxTJTe7yneV0eOvtz45wohJ8B1FcHGZQR8pHtCoOug5_2bfJDWxIG4Rg2Vd01E5dBrpIL2sZAHQVUpoj8_w==; Path=/; Domain=ird.fr; Max-age=3600; Expires=Thu, 27 Aug 2026 05:05:38 GMT",
-        "BNIS_x-bni-jas=Ujlo9SoZf7/YAbbcL1lTxva9fQVm1infbGh+WX05kaB/oHKAXXbvWGY8IyhsyeSez/9zrO8CC4h12vRWuFEozpYq3Rb8BamE+s75E+7E/4bYfiZEmGTnNA==; Path=/"
+        "BNI_persistence=G04JxTJTe7yneV0eOvtz45wohJ8B1FcHGZQR8pHtCoOug5_2bfJDWxIG4Rg2Vd01E5dBrpIL2sZAHQVUpoj8_w==; Path=/; Domain=ird.fr; Max-age=3600; Expires=Mon, 07 Dec 2026 03:23:12 GMT",
+        "BNIS_x-bni-jas=L7wbrPPWwsVZr0yiXoX7a8RIPTCDPxuQUoUw2MDasvQ1QeBbaM80N72PIAcyKqgbQmuB8Gl75R+VelBprwUOiYgglWSxeapVtF8lq7cYJtWVXOqgRr6Qzg==; Path=/"
       ],
       "connection": "close"
     }
@@ -49,7 +49,7 @@
       "data": {
         "BNI_persistence": {
           "domain": "ird.fr",
-          "expires": "2026-08-27T05:05:38.000Z",
+          "expires": "2026-12-07T03:23:12.000Z",
           "max-age": 3600,
           "path": "/",
           "port": null
@@ -71,14 +71,13 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
       "destination": "https://www.ird.fr/",
       "redirects": true,
       "route": [
         "http://ird.fr/",
-        "https://ird.fr/",
         "https://www.ird.fr/"
       ],
       "statusCode": 200
