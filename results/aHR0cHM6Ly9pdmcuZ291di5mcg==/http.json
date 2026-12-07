@@ -9,27 +9,17 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Wed, 26 Aug 2026 22:08:05 GMT",
-      "cache-control": "max-age=10800, public",
-      "content-language": "fr",
-      "x-content-type-options": "nosniff",
-      "x-frame-options": "SAMEORIGIN",
-      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "vary": "Cookie,Accept-Encoding",
-      "last-modified": "Thu, 27 Aug 2026 02:29:04 GMT",
-      "content-type": "text/html; charset=utf-8",
-      "age": "341",
-      "etag": "W/\"1787797744-gzip\"",
-      "accept-ranges": "bytes",
-      "x-cache": "HIT",
-      "x-cache-hits": "2",
-      "connection": "close",
       "set-cookie": [
-        "BIGipServerpool-handicap-v2.cegedim.cloud-http=3485751562.20480.0000; path=/; Httponly; Secure",
-        "TS24c133e9029=087dc22938ab2800e323e1885c8430fe3c88cb5cddeb0095f9e2b66167440b65fea575de615c2dbdc03260111d1cc98e; Secure; Max-Age=30; Path=/",
-        "TSe7b29e8c027=087dc22938ab200094a71e50a877248019f83e74858bdb60c034f28bc266413553991343f632ea930877eaf211113000759931e38e5c6c55b305c12e52b6923bb393bbda141a2e2bd57de4ce0735ab181f40e4461d74a05b64866f9492583d83; Secure; Path=/"
+        "TS24c133e9029=087dc22938ab280017b8eedde46ec1a16d27932b8f01aa5fc87c26b825f023e1ae2a0ff47f7205de1b0d1b84143cf6ac; Secure; Max-Age=30; Path=/",
+        "TS24c133e9078=087dc22938ab20007a6090a0f3117f1b04160be3a8d936a99c20d94b923aead7adf7890c41d5b98f08f46e0a76184001227dd68add882a361fd8fa19ab8e7e067c6ad28eab61040fdc6f56b71adcde45ae1767fe5775a0c0998f4854e5004668a8596615142ee1ba3673bad08cf51993f02882e2dcdb0f254f2958f5aae8d1157227430a8ab583c2b8c8a92f9ee4edc66fb7c0b38a4f899b822a482f9bc5071589d7bedd1ba1900cf748dffbf11b511e70c5e632c0e7b96c31c59cc825bc35d814ba0e49e8aba2ed49b82099e90e4e4cf7fbd4f20d3de4affa97f9e83830a72883ced696c3b44a8a987cff491a89cbf3de2dee5184f02f24e2ab6d1e28ab4bea76ff796145b42124ee812f26aee934d9d5ca3476fa53a2f0c16ffa47dc3d5b1ee8e14d8934334538d372ebcd46747467b07749dac34aa28fd7a32d85d97380ef5d946b417714b3dd798ae75854a16bb953198d9594562c9ff689d47ec2a04c6070c262aa1adb178ea10d836a81900206; Secure; Max-Age=30; Path=/",
+        "TSe7b29e8c027=087dc22938ab2000014dcef26b6183a33379eb64e3ce7338690f7fb3c95105b5d5216331e34ad1a30857bfd4b01130005e357d7730874504113e073cb84086d9ace4ba1691b1f208ff993f7c15238868da7e8f622b1c202932083fd468fc499d; Secure; Path=/"
       ],
-      "transfer-encoding": "chunked"
+      "cache-control": "no-store, must-revalidate, no-cache, max-age=0",
+      "content-type": "text/html",
+      "content-length": "6070",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "1; mode=block",
+      "x-content-type-options": "nosniff"
     }
   },
   "tests": {
@@ -50,14 +40,14 @@
       "result": "cookies-secure-with-httponly-sessions",
       "scoreModifier": 0,
       "data": {
-        "BIGipServerpool-handicap-v2.cegedim.cloud-http": {
+        "TS24c133e9029": {
           "domain": "ivg.gouv.fr",
-          "httponly": true,
+          "max-age": 30,
           "path": "/",
           "port": null,
           "secure": true
         },
-        "TS24c133e9029": {
+        "TS24c133e9078": {
           "domain": "ivg.gouv.fr",
           "max-age": 30,
           "path": "/",
