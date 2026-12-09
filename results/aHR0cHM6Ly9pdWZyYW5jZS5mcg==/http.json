@@ -1,29 +1,34 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "B",
     "error": null,
-    "score": 0,
+    "score": 70,
     "statusCode": 200,
-    "testsFailed": 6,
-    "testsPassed": 4,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 27 Aug 2026 04:05:46 GMT",
+      "date": "Wed, 09 Dec 2026 02:29:03 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "8473",
+      "connection": "close",
       "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
       "pragma": "no-cache",
       "expires": "Fri, 06 Jun 1975 15:10:00 GMT",
       "vary": "User-Agent,Accept-Encoding",
       "set-cookie": [
-        "PHPSESSID=a3de3d3ano19dqjhl3j6c3j390; path=/; HttpOnly",
-        "BE_USER_AUTH=884a340a9988344e44e76e00d28a2b12e358cdb4; expires=Wed, 26-Aug-2026 04:05:46 GMT; Max-Age=-86400; path=/; httponly",
-        "FE_USER_AUTH=80a427e24a2e9ff49882999e19767de807a59bcb; expires=Wed, 26-Aug-2026 04:05:46 GMT; Max-Age=-86400; path=/; httponly"
+        "PHPSESSID=50e8vofb47jr2v12pdakiv2qk2; path=/; secure; HttpOnly; SameSite=Lax",
+        "BE_USER_AUTH=a78d5c3fec39d01031779b0108d1e1bfefd523f5; expires=Tue, 08-Dec-2026 02:29:03 GMT; Max-Age=-86400; path=/; httponly; Secure; SameSite=Lax",
+        "FE_USER_AUTH=86c1020b246b02f08c881dc11a9af0d78fc2c8f4; expires=Tue, 08-Dec-2026 02:29:03 GMT; Max-Age=-86400; path=/; httponly; Secure; SameSite=Lax"
       ],
-      "upgrade": "h2",
-      "connection": "Upgrade",
-      "last-modified": "Thu, 27 Aug 2026 04:05:46 GMT",
-      "content-length": "15250",
-      "content-type": "text/html; charset=utf-8"
+      "last-modified": "Wed, 09 Dec 2026 02:29:03 GMT",
+      "x-content-type-options": "nosniff",
+      "x-dns-prefetch-control": "off",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "SAMEORIGIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
     }
   },
   "tests": {
@@ -40,51 +45,58 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": false,
-      "result": "cookies-session-without-secure-flag",
-      "scoreModifier": -40,
+      "pass": true,
+      "result": "cookies-secure-with-httponly-sessions-and-samesite",
+      "scoreModifier": 5,
       "data": {
         "PHPSESSID": {
           "domain": "www.iufrance.fr",
           "httponly": true,
           "path": "/",
-          "port": null
+          "port": null,
+          "samesite": "lax",
+          "secure": true
         },
         "BE_USER_AUTH": {
           "domain": "www.iufrance.fr",
-          "expires": "2026-08-26T04:05:46.000Z",
+          "expires": "2026-12-08T02:29:03.000Z",
           "httponly": true,
           "max-age": -86400,
           "path": "/",
-          "port": null
+          "port": null,
+          "samesite": "lax",
+          "secure": true
         },
         "FE_USER_AUTH": {
           "domain": "www.iufrance.fr",
-          "expires": "2026-08-26T04:05:46.000Z",
+          "expires": "2026-12-08T02:29:03.000Z",
           "httponly": true,
           "max-age": -86400,
           "path": "/",
-          "port": null
+          "port": null,
+          "samesite": "lax",
+          "secure": true
         }
       },
-      "sameSite": false
+      "sameSite": true
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-not-implemented",
+      "result": "cross-origin-resource-sharing-implemented-with-public-access",
       "scoreModifier": 0,
-      "data": null
+      "data": "*"
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": false,
-      "result": "redirection-not-to-https-on-initial-redirection",
-      "scoreModifier": -10,
+      "pass": true,
+      "result": "redirection-to-https",
+      "scoreModifier": 0,
       "destination": "https://www.iufrance.fr/",
       "redirects": true,
       "route": [
         "http://iufrance.fr/",
+        "https://iufrance.fr/",
         "http://www.iufrance.fr/",
         "https://www.iufrance.fr/"
       ],
@@ -92,22 +104,22 @@
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
-      "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "pass": false,
+      "result": "referrer-policy-unsafe",
+      "scoreModifier": -5,
+      "data": "no-referrer-when-downgrade",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
-      "preload": false,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=63072000; includeSubDomains; preload",
+      "includeSubDomains": true,
+      "maxAge": 63072000,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
@@ -119,17 +131,17 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
-      "data": null
+      "pass": true,
+      "result": "x-frame-options-sameorigin-or-deny",
+      "scoreModifier": 0,
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
