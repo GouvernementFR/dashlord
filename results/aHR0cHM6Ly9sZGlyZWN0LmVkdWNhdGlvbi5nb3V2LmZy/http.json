@@ -1,26 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 29 Aug 2026 02:32:45 GMT",
+      "date": "Wed, 09 Dec 2026 02:30:27 GMT",
       "server": "",
       "cache-control": "no-store, max-age=0",
       "content-type": "text/html; charset=utf-8",
       "x-frame-options": "DENY",
-      "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff",
       "strict-transport-security": "max-age=63072000",
       "content-security-policy": "default-src 'self' data: 'unsafe-inline' 'unsafe-eval'",
       "set-cookie": [
-        "sympa_session=05482510653966; path=/; HttpOnly;Secure",
-        "BALANCER_ROUTE_ID_lb-sympa-ldirect-pr=.1; path=/; SameSite=Lax; Secure"
+        "sympa_session=54627123480597; path=/; HttpOnly;Secure",
+        "BALANCER_ROUTE_ID_lb-sympa-ldirect-pr=.1; path=/; SameSite=Lax; Secure",
+        "TS9878370d027=08309107dfab2000c521a1d8dc389109573829e45130e85c81db5b08c6caeabd52a7d04c4456db7308461b1dce11300059732c60009b66fe995e4dfde9ca1c46082a7859b4962d57ed058cca0616bd341acd27ae87dc0152bdb276360d4eefb1; Path=/"
       ],
       "connection": "close",
       "transfer-encoding": "chunked"
@@ -59,9 +59,9 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
         "BIGipServeryvJ0PyFD+yM3ST1nJO0mZQ": {
           "domain": "ldirect.education.gouv.fr",
@@ -69,6 +69,11 @@
           "path": "/",
           "port": null,
           "secure": true
+        },
+        "TS9878370d027": {
+          "domain": "ldirect.education.gouv.fr",
+          "path": "/",
+          "port": null
         },
         "sympa_session": {
           "domain": "ldirect.education.gouv.fr",
