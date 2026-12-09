@@ -9,27 +9,26 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 29 Aug 2026 02:33:47 GMT",
+      "date": "Wed, 09 Dec 2026 02:30:16 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "server": "cloudflare",
-      "last-modified": "Fri, 28 Aug 2026 10:47:59 GMT",
-      "vary": "Accept-Encoding,User-Agent",
-      "set-cookie": [
-        "__cf_bm=MjVGBqrM81dxBt9m.FKFLSy6JrE.hK.brSv4tXHcD_I-1787970827.1113045-1.0.1.1-NZfyyLYwlqNRLiO1JjYzAcrfQNHOUOOigt671FAWrk32wUGXnHRhyuNxpxJm.cUpKPWvhfXzaAqO6mlH.OC.XFx2BNLxPApAVcPt_4uqZTYV3sZP1sgGL2mvywFl3ka1; HttpOnly; SameSite=None; Secure; Path=/; Domain=epargnonsnosressources.gouv.fr; Expires=Sat, 29 Aug 2026 03:03:47 GMT"
-      ],
-      "x-front": "TEMPLATEDEBIAN11",
-      "access-control-allow-origin": "https://epargnonsnosressources.gouv.fr",
-      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "link": "<https://epargnonsnosressources.gouv.fr/>; rel=shortlink",
       "x-frame-options": "SAMEORIGIN",
       "x-content-type-options": "nosniff",
       "x-xss-protection": "1; mode=block",
       "referrer-policy": "strict-origin-when-cross-origin",
       "permissions-policy": "accelerometer=(), camera=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()",
-      "content-security-policy": "upgrade-insecure-requests",
-      "cf-cache-status": "DYNAMIC",
-      "cf-ray": "a32827256dbef81c-DFW"
+      "content-security-policy": "upgrade-insecure-requests; frame-ancestors 'self'; object-src 'none'; base-uri 'self'",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "age": "71092",
+      "last-modified": "Tue, 08 Dec 2026 06:45:23 GMT",
+      "cf-cache-status": "HIT",
+      "vary": "accept-encoding",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6uNeN8HKQLImoj61IKXQKyP2yApimhfrVSLRQqAs29qb0KIYuEEEHSGRYXQRCeXpGnhPZzyzKoen%2BJ7%2BX7NSfg2%2F5HWYiXMpHhuVL%2FcLWs%2Fpx%2B%2FlGBPHH451O1REjFMeqblEW8Aa71NNqgDyTUvUZA%3D%3D\"}]}",
+      "server": "cloudflare",
+      "cf-ray": "a670963f8fb10d7b-ORD"
     }
   },
   "tests": {
@@ -41,14 +40,23 @@
       "data": {
         "upgrade-insecure-requests": [
           "'none'"
+        ],
+        "frame-ancestors": [
+          "'self'"
+        ],
+        "object-src": [
+          "'none'"
+        ],
+        "base-uri": [
+          "'self'"
         ]
       },
       "http": true,
       "meta": false,
       "policy": {
-        "antiClickjacking": false,
+        "antiClickjacking": true,
         "defaultNone": false,
-        "insecureBaseUri": true,
+        "insecureBaseUri": false,
         "insecureFormAction": true,
         "insecureSchemeActive": false,
         "insecureSchemePassive": false,
@@ -56,7 +64,7 @@
         "unsafeEval": false,
         "unsafeInline": true,
         "unsafeInlineStyle": true,
-        "unsafeObjects": true
+        "unsafeObjects": false
       },
       "numPolicies": 1
     },
@@ -67,8 +75,8 @@
       "scoreModifier": 5,
       "data": {
         "__cf_bm": {
-          "domain": "epargnonsnosressources.gouv.fr",
-          "expires": "2026-08-29T03:03:47.000Z",
+          "domain": "longuevieauxobjets.gouv.fr",
+          "expires": "2026-12-09T03:00:16.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
@@ -81,9 +89,9 @@
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-implemented-with-restricted-access",
+      "result": "cross-origin-resource-sharing-not-implemented",
       "scoreModifier": 0,
-      "data": "https://epargnonsnosressources.gouv.fr"
+      "data": null
     },
     "redirection": {
       "expectation": "redirection-to-https",
@@ -124,19 +132,15 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://tarteaucitron.io/load.js?domain=epargnonsnosressources.gouv.fr&uuid=2df1000bf385655312abede8e30421664e7d594e": {
+        "https://epargnonsnosressources.gouv.fr/wp-content/themes/ademe/dist/tarteaucitron/tarteaucitron.min.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://epargnonsnosressources.gouv.fr/wp-content/cache/min/1/ajax/libs/iframe-resizer/4.3.6/iframeResizer.min.js?ver=1786694553": {
+        "https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.6/iframeResizer.min.js": {
           "crossorigin": "anonymous",
-          "integrity": null
+          "integrity": "sha512-f0wd6UIvZbsjPNebGx+uMzHmg6KXr1jWvumJDYSEDmwYJYOptZ0dTka/wBJu7Tj80tnCYMKoKicqvZiIc9GJgw=="
         },
-        "https://epargnonsnosressources.gouv.fr/wp-content/cache/min/1/wp-content/themes/ademe/dist/app.78cddb74.js?ver=1786694553": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://epargnonsnosressources.gouv.fr/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js": {
+        "https://epargnonsnosressources.gouv.fr/wp-content/themes/ademe/dist/app.1ab73aeb.js?id=5404afd14f01cee1ecfb2cc1acde70de": {
           "crossorigin": null,
           "integrity": null
         }
@@ -152,8 +156,8 @@
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
       "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
       "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
