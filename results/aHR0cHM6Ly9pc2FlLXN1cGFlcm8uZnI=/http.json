@@ -9,14 +9,12 @@
     "testsPassed": 4,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 27 Aug 2026 04:05:46 GMT",
-      "server": "Apache/2.4.57 (Debian)",
-      "link": "<https://www.isae-supaero.fr/wp-json/>; rel=\"https://api.w.org/\", <https://www.isae-supaero.fr/wp-json/wp/v2/pages/5>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.isae-supaero.fr/>; rel=shortlink",
-      "set-cookie": [
-        "pll_language=fr; expires=Fri, 27 Aug 2027 04:05:47 GMT; Max-Age=31536000; path=/; secure; SameSite=Lax"
-      ],
+      "date": "Wed, 09 Dec 2026 02:29:26 GMT",
+      "server": "Apache/2.4.71 (Debian)",
+      "cache-control": "max-age=3600, must-revalidate",
+      "hummingbird-cache": "Served",
       "vary": "Accept-Encoding",
-      "content-length": "34565",
+      "content-length": "35238",
       "connection": "close",
       "content-type": "text/html; charset=UTF-8"
     }
@@ -36,20 +34,10 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-secure-with-httponly-sessions-and-samesite",
-      "scoreModifier": 5,
-      "data": {
-        "pll_language": {
-          "domain": "www.isae-supaero.fr",
-          "expires": "2027-08-27T04:05:47.000Z",
-          "max-age": 31536000,
-          "path": "/",
-          "port": null,
-          "samesite": "lax",
-          "secure": true
-        }
-      },
-      "sameSite": true
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
+      "sameSite": false
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
@@ -94,11 +82,7 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js?ver=6.9.7": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://tracker.quadran.eu/qa-combined.js": {
+        "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js?ver=7.1.5": {
           "crossorigin": null,
           "integrity": null
         }
