@@ -1,37 +1,23 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D",
+    "grade": "F",
     "error": null,
-    "score": 35,
+    "score": 5,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 6,
+    "testsPassed": 4,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 28 Aug 2026 07:52:08 GMT",
-      "cache-control": "max-age=604800, public",
-      "content-language": "fr",
-      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "access-control-allow-origin": "*",
-      "last-modified": "Fri, 28 Aug 2026 07:52:08 GMT",
-      "content-type": "text/html; charset=UTF-8",
-      "x-url": "/legion-etrangere",
-      "x-host": "www.terre.defense.gouv.fr",
-      "x-cacheable": "YES",
-      "x-cache-ttl": "604800.000",
-      "etag": "W/\"1787903528\"",
-      "vary": "Cookie,Accept-Encoding",
-      "x-cache": "HIT",
-      "x-cache-ttl-remaining": "537758.713",
-      "x-cache-age": "67041",
-      "x-cache-hits": "785",
-      "accept-ranges": "bytes",
-      "content-length": "11450",
-      "referrer-policy": "strict-origin-when-cross-origin",
-      "x-content-type-options": "nosniff",
-      "x-frame-options": "DENY",
-      "connection": "close"
+      "server": "nginx",
+      "date": "Wed, 09 Dec 2026 02:30:10 GMT",
+      "content-type": "text/html",
+      "content-length": "295",
+      "connection": "close",
+      "vary": "User-Agent,Accept-Encoding",
+      "last-modified": "Tue, 20 Oct 2026 11:00:54 GMT",
+      "etag": "\"241-65e438b5dae70-gzip\"",
+      "accept-ranges": "bytes"
     }
   },
   "tests": {
@@ -48,62 +34,44 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": false,
-      "result": "cookies-without-secure-flag",
-      "scoreModifier": -20,
-      "data": {
-        "cookiedef": {
-          "domain": "www.terre.defense.gouv.fr",
-          "httponly": true,
-          "path": "/",
-          "port": null
-        },
-        "SESSIONID": {
-          "domain": "www.terre.defense.gouv.fr",
-          "httponly": true,
-          "path": "/",
-          "port": null,
-          "secure": true
-        }
-      },
+      "pass": true,
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-implemented-with-public-access",
+      "result": "cross-origin-resource-sharing-not-implemented",
       "scoreModifier": 0,
-      "data": "*"
+      "data": null
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
-      "destination": "https://www.terre.defense.gouv.fr/legion-etrangere",
-      "redirects": true,
+      "pass": false,
+      "result": "redirection-missing",
+      "scoreModifier": -20,
+      "destination": "http://legion-etrangere.fr/",
+      "redirects": false,
       "route": [
-        "http://legion-etrangere.fr/",
-        "https://legion-etrangere.fr/",
-        "https://www.terre.defense.gouv.fr/legion-etrangere/",
-        "http://www.terre.defense.gouv.fr/legion-etrangere",
-        "https://www.terre.defense.gouv.fr/legion-etrangere"
+        "http://legion-etrangere.fr/"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-private",
-      "scoreModifier": 5,
-      "data": "strict-origin-when-cross-origin",
-      "http": true,
+      "result": "referrer-policy-not-implemented",
+      "scoreModifier": 0,
+      "data": null,
+      "http": false,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
       "pass": false,
-      "result": "hsts-not-implemented",
+      "result": "hsts-invalid-cert",
       "scoreModifier": -20,
       "data": null,
       "includeSubDomains": false,
@@ -113,24 +81,29 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "pass": false,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
+      "data": {
+        "https://media.haisoft.fr/defaultpage_files/default-server-index.js": {
+          "crossorigin": null,
+          "integrity": null
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": true,
-      "result": "x-content-type-options-nosniff",
-      "scoreModifier": 0,
-      "data": "nosniff"
+      "pass": false,
+      "result": "x-content-type-options-not-implemented",
+      "scoreModifier": -5,
+      "data": null
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
-      "data": "DENY"
+      "pass": false,
+      "result": "x-frame-options-not-implemented",
+      "scoreModifier": -20,
+      "data": null
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
