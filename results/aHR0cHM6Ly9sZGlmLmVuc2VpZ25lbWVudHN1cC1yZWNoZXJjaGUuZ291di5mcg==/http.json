@@ -1,26 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 29 Aug 2026 02:32:42 GMT",
+      "date": "Wed, 09 Dec 2026 02:29:12 GMT",
       "server": "",
       "cache-control": "no-store, max-age=0",
       "content-type": "text/html; charset=utf-8",
       "x-frame-options": "DENY",
-      "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff",
       "strict-transport-security": "max-age=63072000",
       "content-security-policy": "default-src 'self' data: 'unsafe-inline' 'unsafe-eval'",
       "set-cookie": [
-        "sympa_session=42247183314582; path=/; HttpOnly;Secure",
-        "BALANCER_ROUTE_ID_lb-sympa-ldif-esr-pr=.1; path=/; SameSite=Lax; Secure"
+        "sympa_session=88292237834333; path=/; HttpOnly;Secure",
+        "BALANCER_ROUTE_ID_lb-sympa-ldif-esr-pr=.1; path=/; SameSite=Lax; Secure",
+        "TSf570ed40027=08309107dfab2000a87170491b9e3f744dcd2b495728b2230a7fb743e09058a5a04d1433099080f80814ef52a211300020f28c4b34fe73d89f7cf3759d7339ef01b2af7254f26234eeaaa861945be0729c7ffb36b931ea6aea1e3d4bb41aa3ee; Path=/"
       ],
       "connection": "close",
       "transfer-encoding": "chunked"
@@ -59,10 +59,15 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
+        "TSf570ed40027": {
+          "domain": "ldif.enseignementsup-recherche.gouv.fr",
+          "path": "/",
+          "port": null
+        },
         "sympa_session": {
           "domain": "ldif.enseignementsup-recherche.gouv.fr",
           "httponly": true,
