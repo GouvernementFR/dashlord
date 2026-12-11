@@ -5,54 +5,56 @@
     "error": null,
     "score": 35,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "set-cookie": [
-        "TSa1d3e6c3029=087dc22938ab28006b3b525f82372645dfd93e5efe9979feff058e35985d3685d01f067282438fec341fb0c8d595d40d; Secure; Max-Age=30; Path=/",
-        "TSc4ff0492027=087dc22938ab2000db77192df1678be11be7c02b2c2bfbba14999aacb57bd6aa3f158c2faa7aac8408352848d5113000942bf2aa281bcdfc3bf49b83039475824b0b72470d4fcd7a52ca7e11e32f6a5dbea5de5c55be85a4b471803276fabd44; Secure; Path=/"
-      ],
-      "cache-control": "no-store, must-revalidate, no-cache, max-age=0",
+      "server": "nginx",
+      "date": "Fri, 11 Dec 2026 02:26:27 GMT",
       "content-type": "text/html",
-      "content-length": "6768",
-      "x-frame-options": "SAMEORIGIN",
-      "x-xss-protection": "1; mode=block",
-      "x-content-type-options": "nosniff"
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "vary": "Accept-Encoding, Accept-Language",
+      "content-security-policy": "default-src 'self'; script-src 'nonce-d427e3cfd3444dc9a4e68d255a75d18e';"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
-      "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
-      "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "pass": true,
+      "result": "csp-implemented-with-no-unsafe",
+      "scoreModifier": 5,
+      "data": {
+        "default-src": [
+          "'self'"
+        ],
+        "script-src": [
+          "'nonce-d427e3cfd3444dc9a4e68d255a75d18e'"
+        ]
+      },
+      "http": true,
+      "meta": true,
+      "policy": {
+        "antiClickjacking": false,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": false,
+        "unsafeInlineStyle": false,
+        "unsafeObjects": false
+      },
+      "numPolicies": 2
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
+      "result": "cookies-not-found",
       "scoreModifier": 0,
-      "data": {
-        "TSa1d3e6c3029": {
-          "domain": "lecontratdegeneration.gouv.fr",
-          "max-age": 30,
-          "path": "/",
-          "port": null,
-          "secure": true
-        },
-        "TSc4ff0492027": {
-          "domain": "lecontratdegeneration.gouv.fr",
-          "path": "/",
-          "port": null,
-          "secure": true
-        }
-      },
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -65,11 +67,13 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": false,
-      "result": "redirection-invalid-cert",
+      "result": "redirection-missing",
       "scoreModifier": -20,
-      "destination": "https://lecontratdegeneration.gouv.fr/",
-      "redirects": true,
-      "route": [],
+      "destination": "http://lecontratdegeneration.gouv.fr/",
+      "redirects": false,
+      "route": [
+        "http://lecontratdegeneration.gouv.fr/"
+      ],
       "statusCode": 200
     },
     "referrer-policy": {
@@ -84,7 +88,7 @@
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
       "pass": false,
-      "result": "hsts-invalid-cert",
+      "result": "hsts-not-implemented-no-https",
       "scoreModifier": -20,
       "data": null,
       "includeSubDomains": false,
@@ -101,17 +105,17 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": true,
-      "result": "x-content-type-options-nosniff",
-      "scoreModifier": 0,
-      "data": "nosniff"
+      "pass": false,
+      "result": "x-content-type-options-not-implemented",
+      "scoreModifier": -5,
+      "data": null
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
-      "data": "SAMEORIGIN"
+      "pass": false,
+      "result": "x-frame-options-not-implemented",
+      "scoreModifier": -20,
+      "data": null
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
