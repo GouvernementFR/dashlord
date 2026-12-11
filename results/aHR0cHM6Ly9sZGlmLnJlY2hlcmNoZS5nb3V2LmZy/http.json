@@ -1,26 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 29 Aug 2026 02:33:37 GMT",
+      "date": "Fri, 11 Dec 2026 02:26:46 GMT",
       "server": "",
       "cache-control": "no-store, max-age=0",
       "content-type": "text/html; charset=utf-8",
       "x-frame-options": "DENY",
-      "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff",
       "strict-transport-security": "max-age=63072000",
       "content-security-policy": "default-src 'self' data: 'unsafe-inline' 'unsafe-eval'",
       "set-cookie": [
-        "sympa_session=35321350311504; path=/; HttpOnly;Secure",
-        "BALANCER_ROUTE_ID_lb-sympa-ldif-recherche-pr=.1; path=/; SameSite=Lax; Secure"
+        "sympa_session=97285355197219; path=/; HttpOnly;Secure",
+        "BALANCER_ROUTE_ID_lb-sympa-ldif-recherche-pr=.1; path=/; SameSite=Lax; Secure",
+        "TSf570ed40027=08309107dfab2000f6923111d64bd62b29c4171155bd121891edabbbee122bbc1266b664a6fc14ea085667f97e11300062781ac8ca60a976c82050b5803cc6c448149f06ba0b7a8aeba908f7b6a6ca786e48b5f0f72fcfea1fe6ddc188a67327; Path=/"
       ],
       "connection": "close",
       "transfer-encoding": "chunked"
@@ -59,10 +59,15 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
+        "TSf570ed40027": {
+          "domain": "ldif.recherche.gouv.fr",
+          "path": "/",
+          "port": null
+        },
         "sympa_session": {
           "domain": "ldif.recherche.gouv.fr",
           "httponly": true,
