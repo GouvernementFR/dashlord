@@ -1,26 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D-",
+    "grade": "D",
     "error": null,
-    "score": 25,
+    "score": 30,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Sat, 29 Aug 2026 02:32:36 GMT",
+      "date": "Fri, 11 Dec 2026 02:26:32 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "close",
       "vary": "Accept-Encoding",
-      "x-powered-by": "PHP/8.3.31",
+      "x-powered-by": "PHP/8.3.37",
       "x-pingback": "https://www.institutfrancais.rs/xmlrpc.php",
       "link": "<https://www.institutfrancais.rs/wp-json/>; rel=\"https://api.w.org/\", <https://www.institutfrancais.rs/wp-json/wp/v2/pages/1409>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.institutfrancais.rs/>; rel=shortlink",
       "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff",
-      "x-nginx-upstream-cache-status": "EXPIRED",
+      "x-nginx-upstream-cache-status": "HIT",
       "x-server-powered-by": "Engintron"
     }
   },
@@ -86,15 +86,10 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
-      "scoreModifier": -5,
-      "data": {
-        "https://www.googletagmanager.com/gtag/js?id=UA-47177734-1": {
-          "crossorigin": null,
-          "integrity": null
-        }
-      }
+      "pass": true,
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "scoreModifier": 0,
+      "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
