@@ -1,26 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 31 Aug 2026 02:34:35 GMT",
+      "date": "Fri, 11 Dec 2026 02:27:37 GMT",
       "server": "",
       "cache-control": "no-store, max-age=0",
       "content-type": "text/html; charset=utf-8",
       "x-frame-options": "DENY",
-      "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff",
       "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
       "content-security-policy": "default-src 'self' data: 'unsafe-inline' 'unsafe-eval'",
       "set-cookie": [
-        "sympa_session=55177185633620; path=/; HttpOnly;Secure",
-        "BALANCER_ROUTE_ID_lb-sympa-listes-sup-num-pr=.1; path=/; SameSite=Lax; Secure"
+        "sympa_session=41721179729177; path=/; HttpOnly;Secure",
+        "BALANCER_ROUTE_ID_lb-sympa-listes-sup-num-pr=.1; path=/; SameSite=Lax; Secure",
+        "TS1b3b9031027=08309107dfab20001e91f5dfee886c1e5314c8bd52be787ddab4bdd4b5221616502375148cd01c06088946734011300072b386e41aff3ddac734037dad455ddb06ee401db72be70a4e42754252c2ad4880430add0816b1ba33e69c5819452cbf; Path=/"
       ],
       "connection": "close",
       "transfer-encoding": "chunked"
@@ -59,9 +59,9 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
         "BIGipServerEnGFOi7A1Sm7p9FPa8BEkA": {
           "domain": "listes.sup-numerique.gouv.fr",
@@ -69,6 +69,11 @@
           "path": "/",
           "port": null,
           "secure": true
+        },
+        "TS1b3b9031027": {
+          "domain": "listes.sup-numerique.gouv.fr",
+          "path": "/",
+          "port": null
         },
         "sympa_session": {
           "domain": "listes.sup-numerique.gouv.fr",
