@@ -1,63 +1,42 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C+",
+    "grade": "C",
     "error": null,
-    "score": 60,
+    "score": 55,
     "statusCode": 200,
     "testsFailed": 4,
     "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Mon, 31 Aug 2026 02:34:30 GMT",
+      "date": "Sun, 13 Dec 2026 02:26:49 GMT",
       "content-type": "text/html; charset=utf-8",
-      "content-length": "100225",
+      "content-length": "99936",
       "connection": "close",
       "set-cookie": [
-        "frontend_lang=fr_FR; Expires=Tue, 31 Aug 2027 02:09:55 GMT; Path=/",
-        "session_id=dm45gg3ftt6XihagFPfs-sflGwfPOpCjug2_7ak4-lJj-W5P7Nmj5ktNpb2a3X8TqMVkSidYwW_N6onrFap9; Expires=Tue, 31 Aug 2027 02:09:55 GMT; Max-Age=604800; HttpOnly; Path=/",
-        "frontend_lang=fr_FR; Expires=Tue, 31 Aug 2027 02:34:30 GMT; Path=/",
-        "session_id=eGHiEXwFzRNtw7byMTjEvUzm4G5HfDVPjgTD0tuFY2FgiZ5jXBojYLrXcKHuChRsc-825gN8SG_mRfhKH2VV; Expires=Tue, 31 Aug 2027 02:34:30 GMT; Max-Age=604800; HttpOnly; Path=/"
+        "frontend_lang=fr_FR; Expires=Mon, 13 Dec 2027 01:30:53 GMT; Path=/",
+        "session_id=YrxlLf1-Rb1jMPtRIVQzZC79zRdmwJRgh3bdRPCHgB5Zo5bAz0q-PiIqf_dnxWqp_rECpU85UY_wsJLAk1d8; Expires=Mon, 13 Dec 2027 01:30:53 GMT; Max-Age=604800; HttpOnly; Path=/",
+        "frontend_lang=fr_FR; Expires=Mon, 13 Dec 2027 02:26:49 GMT; Path=/",
+        "session_id=cTe05Hc5Bo_xubTGrSmP1GE7KiPDSL7HGhfNTGCznLGfbtRUm87qNKRSWxB6VZKYjNSC26PfgcjYCqhg1NmQ; Expires=Mon, 13 Dec 2027 02:26:49 GMT; Max-Age=604800; HttpOnly; Path=/"
       ],
       "x-content-type-options": "nosniff, nosniff",
       "x-powered-by": "PleskLin",
       "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
-      "x-frame-options": "SAMEORIGIN",
-      "content-security-policy": "default-src 'self' http: https: data: blob:;"
+      "x-frame-options": "SAMEORIGIN"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-implemented-with-unsafe-inline",
-      "scoreModifier": -20,
-      "data": {
-        "default-src": [
-          "'self'",
-          "blob:",
-          "data:",
-          "http:",
-          "https:"
-        ]
-      },
-      "http": true,
+      "result": "csp-not-implemented",
+      "scoreModifier": -25,
+      "data": null,
+      "http": false,
       "meta": false,
-      "policy": {
-        "antiClickjacking": false,
-        "defaultNone": false,
-        "insecureBaseUri": true,
-        "insecureFormAction": true,
-        "insecureSchemeActive": true,
-        "insecureSchemePassive": true,
-        "strictDynamic": false,
-        "unsafeEval": false,
-        "unsafeInline": true,
-        "unsafeInlineStyle": true,
-        "unsafeObjects": true
-      },
-      "numPolicies": 1
+      "policy": null,
+      "numPolicies": 0
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -67,13 +46,13 @@
       "data": {
         "frontend_lang": {
           "domain": "it2.fr",
-          "expires": "2027-08-31T02:34:30.000Z",
+          "expires": "2027-12-13T02:26:49.000Z",
           "path": "/",
           "port": null
         },
         "session_id": {
           "domain": "it2.fr",
-          "expires": "2027-08-31T02:34:30.000Z",
+          "expires": "2027-12-13T02:26:49.000Z",
           "httponly": true,
           "max-age": 604800,
           "path": "/",
