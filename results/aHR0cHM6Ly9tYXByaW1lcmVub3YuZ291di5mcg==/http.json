@@ -1,30 +1,44 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "B-",
     "error": null,
-    "score": 10,
+    "score": 65,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 31 Aug 2026 02:34:51 GMT",
-      "content-type": "text/html;charset=UTF-8",
+      "server": "nginx",
+      "date": "Sun, 13 Dec 2026 02:27:15 GMT",
+      "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
-      "connection": "close",
-      "content-security-policy": "base-uri 'self' https://wa.anah.fr https://tag.aticdn.net; form-action 'self' https://auth.anah.fr/ https://authentification.france-renov.gouv.fr https://ytvz.maprimerenov.gouv.fr https://*.infoblox.com https://js-cdn.dynatrace.com https://bf81456ixi.bf.dynatrace.com https://anah-cite-prod1.pegacloud.net https://www.maprimerenov.gouv.fr; frame-ancestors 'self' https://wa.anah.fr https://tag.aticdn.net https://auth.anah.fr https://authentification.france-renov.gouv.fr; connect-src data: blob: filesystem: mediastream: 'self' https://tag.aticdn.net https://logs1409.xiti.com wss://www.maprimerenov.gouv.fr https://js-cdn.dynatrace.com https://bf81456ixi.bf.dynatrace.com; font-src data: blob: filesystem: mediastream: 'self' https://tag.aticdn.net https://fonts.googleapis.com https://fonts.gstatic.com; frame-src data: mailto: tel: blob: filesystem: mediastream: 'self' https://wa.anah.fr https://tag.aticdn.net; img-src data: blob: filesystem: mediastream: 'self' https://wa.anah.fr https://tag.aticdn.net http://www.google-analytics.com https://ssl.google-analytics.com data: https://logs1409.xiti.com https://xiti.com https://ytvz.maprimerenov.gouv.fr https://*.infoblox.com https://js-cdn.dynatrace.com https://bf81456ixi.bf.dynatrace.com; media-src data: blob: filesystem: mediastream: 'self' https://wa.anah.fr https://tag.aticdn.net; object-src 'self' https://wa.anah.fr https://tag.aticdn.net; script-src 'unsafe-inline' 'unsafe-eval' data: blob: filesystem: mediastream: 'self' https://wa.anah.fr https://tag.aticdn.net http://www.google-analytics.com https://ssl.google-analytics.com https://ytvz.maprimerenov.gouv.fr https://*.infoblox.com https://js-cdn.dynatrace.com https://bf81456ixi.bf.dynatrace.com; style-src 'unsafe-inline' 'unsafe-eval' data: blob: filesystem: mediastream: 'self' https://wa.anah.fr https://tag.aticdn.net https://fonts.gstatic.com https://fonts.googleapis.com; default-src 'self'; child-src data: blob: filesystem: mediastream: 'self' https://wa.anah.fr https://tag.aticdn.net;  report-uri https://www.maprimerenov.gouv.fr/prweb/PRAuth/app/default/BPNVwCpLW8TKW49zoQZpAw*/!STANDARD",
+      "x-dt-tracestate": "f91d7514-c11c5b27@dt",
+      "traceresponse": "00-894364cae62b5777a653761075eab8ec-ecc23b6d62d267bf-01",
+      "cache-control": "max-age=86400, public",
+      "x-drupal-dynamic-cache": "HIT",
+      "content-language": "fr",
+      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+      "last-modified": "Sat, 12 Dec 2026 19:00:19 GMT",
+      "etag": "\"1797102021-gzip:dtagent10349261020121938kcxq:dtagent10349261020121938kcxq\"",
+      "vary": "Cookie,Accept-Encoding",
+      "content-security-policy": "connect-src 'self' https://geo.api.gouv.fr https://data.ademe.fr https://data.geopf.fr https://ekr.zdassets.com https://*.zendesk.com https://sc-static.net https://secure.adnxs.com https://*.tracker.adotmob.com https://pixels.omnitagjs.com https://connect.facebook.net https://www.facebook.com https://*.doubleclick.net https://ads-engagement.presage.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://google.com https://*.google.com https://*.google.fr https://tr.snapchat.com https://tr6.snapchat.com https://measurement-api.criteo.com https://ct.pinterest.com https://people.api.eu.zetaglobal.net https://onsiterecs.api.eu.ztaglobal.net https://events.api.eu.zetaglobal.net https://insight.adsrvr.org wss://widget-mediator.zopim.com https://authentification.france-renov.gouv.fr https://sentry.anah.fr/api/32/envelope/; font-src 'self' themes.googleusercontent.com data:; frame-src 'self' https://player.vimeo.com https://www.dailymotion.com https://youtu.be https://www.youtube.com https://geo.dailymotion.com https://c1.adform.net https://www.googletagmanager.com https://*.doubleclick.net https://tr.snapchat.com https://*.criteo.com https://static.criteo.net https://anahfr.solution.weborama.fr https://ct.pinterest.com https://9917377.fls.doubleclick.net; img-src 'self'  data: https://logs1412.xiti.com https://vocalcom01.teleperformance.fr https://cvst.france-renov.gouv.fr https://server.seadform.net https://www.facebook.com https://cdnjs.cloudflare.com https://*.doubleclick.net https://www.google.com https://google.com https://*.google.fr https://v2assets.zopim.io https://secure.adnxs.com https://*.tracker.adotmob.com https://p1.zemanta.com https://www.googletagmanager.com https://www.googleadservices.com https://ads-engagement.presage.io https://x.bidswitch.net https://ib.adnxs.com https://rtb-csync.smartadserver.com https://sync-t1.taboola.com https://visitor.omnitagjs.com https://r.casalemedia.com https://*.criteo.com https://id5-sync.com https://ad.360yield.com https://matching.ivitrack.com https://contextual.media.net https://exchange.mediavine.com https://jadserve.postrelease.com https://sync.outbrain.com https://simage2.pubmatic.com https://pixel.rubiconproject.com https://match.sharethrough.com https://criteo-sync.teads.tv https://criteo-partners.tremorhub.com https://eb2.3lift.com https://ad.yieldlab.net https://sync-criteo.ads.yieldmo.com https://e1.emxdgt.com https://sync.1rx.io https://dpm.demdex.net https://sync.targeting.unrulymedia.com https://insight.adsrvr.org https://ct.pinterest.com https://s.pinimg.com https://*.dmxleo.com; manifest-src 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://player.vimeo.com/api/ wss://widget-mediator.zopim.com https://static.zdassets.com cdnjs.cloudflare.com; script-src-attr 'self' 'unsafe-inline'; script-src-elem 'self' 'unsafe-inline' https://static.zdassets.com https://cvst.france-renov.gouv.fr http://et.eulerian.net https://server.adform.net https://s2.adform.net https://www.facebook.com https://connect.facebook.net https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://sc-static.net https://pixels.omnitagjs.com https://tr.snapchat.com https://ads-engagement.presage.io https://dynamic.criteo.com https://sslwidget.criteo.com https://widget.eu.criteo.com https://js-tag.zemanta.com https://s.pinimg.com https://cstatic.weborama.fr https://euhosted.live.rezync.com https://cdn.eu.zetaglobal.net https://ct.pinterest.com https://js.adsrvr.org cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://vocalcom01.teleperformance.fr  cdnjs.cloudflare.com; style-src-attr 'self' 'unsafe-inline'; webrtc 'allow'",
+      "x-drupal-cache": "HIT",
+      "x-oneagent-js-injection": "true",
+      "x-ruxit-js-agent": "true",
+      "server-timing": "dtTrId;desc=\"894364cae62b5777a653761075eab8ec\", dtSInfo;desc=\"0\", dtRpid;desc=\"-1865674317\"",
       "set-cookie": [
-        "Pega-RULES=%09%7Bpd%7DAAAAHV2od3lyrqTLC8HOtaeCVqktGDdK59wodUq%2Bbt6yRIQRiRsnoNffnKj9EwuYKsv7nA%3D%3DA%7Bapp%7D; Path=/prweb/PRAuth/app/AIDES/; Secure; HttpOnly; SameSite=None;",
-        "Pega-AAT=eyJraWQiOiIwODU5RkJDNzIzOUJCMzE0NkQ3NEY2OTg0N0I2MjE0NiIsInR5cCI6IkpXVCIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJBVTMwMTUxNzg4MTQzNjkwMTEwIiwiYXBwX3ZlcnNpb24iOiIwNy4xMCIsImlzcyI6InVybjp3d3cubWFwcmltZXJlbm92LmdvdXYuZnIiLCJwc3luY19pZCI6IkhXSllXNFJFM09IQkVRWTJLV0dINVRBQkhOVFpYWTAzRkEiLCJjc3JmIjoiZjZkOWMzMmYxZTViZTc1YTg3NzI2MTliNTViNTM1ZGUiLCJvcGVyYXRvcl9hY2Nlc3MiOiJBSURFUzpBbm9uVXNlcnMiLCJhdWQiOiJ1cm46MTAwODc1MDMyOTE3ODk5NDc2NDEiLCJhcHBfbmFtZSI6IkFJREVTIiwibmJmIjoxNzg4MTQzNjkwLCJleHAiOjE3ODgxNDQ1OTAsImlhdCI6MTc4ODE0MzY5MCwianRpIjoiNEM2RjUyM0NEMkE5M0Q1MjhGRDlGMEQzNEQ2QUIwM0EifQ.NkxsathhLrv_LtjF6quyRNqMu9c_OOiRFZms-8UjmnMelPqEptfw219CemVp6kB_01sXJZrZ7WNcMi7_hDZtnU6BFfNJ7VtxagAB6Gt85_QBxv3pWOVWZy8FydYFNCIqpXmabiVZ3GxGDoal2RSIkiPh5QAauC6xsvtsZ3q30tr3wWusWMwqJNUFNOFjZuQSWhukursjumWy7BbSqL9qrhEz5W_hvAfg07EN71nFQkW1spbEPyNT124-tJFkVZSlpLTRud9tcExeDsF4XVDDaq-V6qRPgnYWfNwDo0d9h_gcXTxpdg9uSelp5a1aAgMecjZfSoFucdhqVkl_0eByei408_kz-AGaTvm6UF7rWQFi8kOnVvaMt-nJ33JXG_CY_F7_eZel1fUszvsHjRtjfeYXZDfpJpD60uFLsjM_lPWBGJ7rxmpdWHi3FYNOAGADrMQHDaGVdaw2MuPvzpkMNrWZ8NN5yMbx-3bJfY5dk1XJc3VpUPkxgy_L2hvlj_shrgXDU03KBFEkawEkgwYe5oZULM4_Fuj3WQkI5gcwtBrlAYT7WAvQpiqwWaH4Pcc4L-C6CDxfTqu76t7FTJM_zrJsrki__VWzto80wP2ZdJndv5VtbskIS5tJZTQjyvLK03NmiItNsGnZGO8QCtj4ZirahaFA6jYCeyE4_IxGtlA%7Bapp%7D; Path=/prweb/PRAuth/app/AIDES/; Secure; Secure; HttpOnly; SameSite=None;",
-        "Pega-RULES=%09%7Bpd%7DAAAAHV2od3lyrqTLC8HOtaeCVqktGDdK59wodUq%2Bbt6yRIQRiRsnoNffnKj9EwuYKsv7nA%3D%3DA%7Bapp%7D; Path=/prweb/PRPushServlet/app/AIDES/; Secure; HttpOnly; SameSite=None;",
-        "PEGA-SESSION-COOKIE=L4aThRBO5KApDNDm; HttpOnly; Path=/; Expires=Mon, 31 Aug 2026 02:51:51 GMT",
-        "PEGA-SESSION-COOKIE-CORS=L4aThRBO5KApDNDm; HttpOnly; SameSite=None; Secure; Path=/; Expires=Mon, 31 Aug 2026 02:51:51 GMT"
+        "dtCookie=v_4_srv_7_sn_1F03299F9EEA6E359BF6527C99DB14EE_perc_100000_ol_0_mul_1_app-3Ac075be163c8a95e7_1_rcs-3Acss_0; Path=/; Domain=.france-renov.gouv.fr",
+        "PASS=1; Path=/;Max-Age=1800; HttpOnly; SameSite=Lax"
       ],
-      "cache-control": "no-cache, no-store, must-revalidate",
-      "pragma": "no-cache",
-      "expires": "0",
-      "server": "webserver"
+      "x-anah-processed-by": "node-1",
+      "x-debug": "bk=France-Renov Nbtotal=112/1600 give_pass=1 ip=4.242.195.241",
+      "strict-transport-security": "max-age=16000000;includeSubDomains;",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "x-xss-protection": "1 ;mode=block",
+      "connection": "close"
     }
   },
   "tests": {
@@ -34,148 +48,184 @@
       "result": "csp-implemented-with-unsafe-inline",
       "scoreModifier": -20,
       "data": {
-        "base-uri": [
-          "'self'",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr"
-        ],
-        "form-action": [
-          "'self'",
-          "https://*.infoblox.com",
-          "https://anah-cite-prod1.pegacloud.net",
-          "https://auth.anah.fr/",
-          "https://authentification.france-renov.gouv.fr",
-          "https://bf81456ixi.bf.dynatrace.com",
-          "https://js-cdn.dynatrace.com",
-          "https://www.maprimerenov.gouv.fr",
-          "https://ytvz.maprimerenov.gouv.fr"
-        ],
-        "frame-ancestors": [
-          "'self'",
-          "https://auth.anah.fr",
-          "https://authentification.france-renov.gouv.fr",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr"
-        ],
         "connect-src": [
           "'self'",
-          "blob:",
-          "data:",
-          "filesystem:",
-          "https://bf81456ixi.bf.dynatrace.com",
-          "https://js-cdn.dynatrace.com",
-          "https://logs1409.xiti.com",
-          "https://tag.aticdn.net",
-          "mediastream:",
-          "wss://www.maprimerenov.gouv.fr"
+          "https://*.analytics.google.com",
+          "https://*.doubleclick.net",
+          "https://*.google-analytics.com",
+          "https://*.google.com",
+          "https://*.google.fr",
+          "https://*.googletagmanager.com",
+          "https://*.tracker.adotmob.com",
+          "https://*.zendesk.com",
+          "https://ads-engagement.presage.io",
+          "https://authentification.france-renov.gouv.fr",
+          "https://connect.facebook.net",
+          "https://ct.pinterest.com",
+          "https://data.ademe.fr",
+          "https://data.geopf.fr",
+          "https://ekr.zdassets.com",
+          "https://events.api.eu.zetaglobal.net",
+          "https://geo.api.gouv.fr",
+          "https://google.com",
+          "https://insight.adsrvr.org",
+          "https://measurement-api.criteo.com",
+          "https://onsiterecs.api.eu.ztaglobal.net",
+          "https://people.api.eu.zetaglobal.net",
+          "https://pixels.omnitagjs.com",
+          "https://sc-static.net",
+          "https://secure.adnxs.com",
+          "https://sentry.anah.fr/api/32/envelope/",
+          "https://tr.snapchat.com",
+          "https://tr6.snapchat.com",
+          "https://www.facebook.com",
+          "wss://widget-mediator.zopim.com"
         ],
         "font-src": [
           "'self'",
-          "blob:",
           "data:",
-          "filesystem:",
-          "https://fonts.googleapis.com",
-          "https://fonts.gstatic.com",
-          "https://tag.aticdn.net",
-          "mediastream:"
+          "themes.googleusercontent.com"
         ],
         "frame-src": [
           "'self'",
-          "blob:",
-          "data:",
-          "filesystem:",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr",
-          "mailto:",
-          "mediastream:",
-          "tel:"
+          "https://*.criteo.com",
+          "https://*.doubleclick.net",
+          "https://9917377.fls.doubleclick.net",
+          "https://anahfr.solution.weborama.fr",
+          "https://c1.adform.net",
+          "https://ct.pinterest.com",
+          "https://geo.dailymotion.com",
+          "https://player.vimeo.com",
+          "https://static.criteo.net",
+          "https://tr.snapchat.com",
+          "https://www.dailymotion.com",
+          "https://www.googletagmanager.com",
+          "https://www.youtube.com",
+          "https://youtu.be"
         ],
         "img-src": [
           "'self'",
-          "blob:",
           "data:",
-          "filesystem:",
-          "http://www.google-analytics.com",
-          "https://*.infoblox.com",
-          "https://bf81456ixi.bf.dynatrace.com",
-          "https://js-cdn.dynatrace.com",
-          "https://logs1409.xiti.com",
-          "https://ssl.google-analytics.com",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr",
-          "https://xiti.com",
-          "https://ytvz.maprimerenov.gouv.fr",
-          "mediastream:"
+          "https://*.criteo.com",
+          "https://*.dmxleo.com",
+          "https://*.doubleclick.net",
+          "https://*.google.fr",
+          "https://*.tracker.adotmob.com",
+          "https://ad.360yield.com",
+          "https://ad.yieldlab.net",
+          "https://ads-engagement.presage.io",
+          "https://cdnjs.cloudflare.com",
+          "https://contextual.media.net",
+          "https://criteo-partners.tremorhub.com",
+          "https://criteo-sync.teads.tv",
+          "https://ct.pinterest.com",
+          "https://cvst.france-renov.gouv.fr",
+          "https://dpm.demdex.net",
+          "https://e1.emxdgt.com",
+          "https://eb2.3lift.com",
+          "https://exchange.mediavine.com",
+          "https://google.com",
+          "https://ib.adnxs.com",
+          "https://id5-sync.com",
+          "https://insight.adsrvr.org",
+          "https://jadserve.postrelease.com",
+          "https://logs1412.xiti.com",
+          "https://match.sharethrough.com",
+          "https://matching.ivitrack.com",
+          "https://p1.zemanta.com",
+          "https://pixel.rubiconproject.com",
+          "https://r.casalemedia.com",
+          "https://rtb-csync.smartadserver.com",
+          "https://s.pinimg.com",
+          "https://secure.adnxs.com",
+          "https://server.seadform.net",
+          "https://simage2.pubmatic.com",
+          "https://sync-criteo.ads.yieldmo.com",
+          "https://sync-t1.taboola.com",
+          "https://sync.1rx.io",
+          "https://sync.outbrain.com",
+          "https://sync.targeting.unrulymedia.com",
+          "https://v2assets.zopim.io",
+          "https://visitor.omnitagjs.com",
+          "https://vocalcom01.teleperformance.fr",
+          "https://www.facebook.com",
+          "https://www.google.com",
+          "https://www.googleadservices.com",
+          "https://www.googletagmanager.com",
+          "https://x.bidswitch.net"
         ],
-        "media-src": [
-          "'self'",
-          "blob:",
-          "data:",
-          "filesystem:",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr",
-          "mediastream:"
+        "manifest-src": [
+          "'self'"
         ],
         "object-src": [
-          "'self'",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr"
+          "'none'"
         ],
         "script-src": [
           "'self'",
           "'unsafe-eval'",
           "'unsafe-inline'",
-          "blob:",
-          "data:",
-          "filesystem:",
-          "http://www.google-analytics.com",
-          "https://*.infoblox.com",
-          "https://bf81456ixi.bf.dynatrace.com",
-          "https://js-cdn.dynatrace.com",
-          "https://ssl.google-analytics.com",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr",
-          "https://ytvz.maprimerenov.gouv.fr",
-          "mediastream:"
+          "cdnjs.cloudflare.com",
+          "https://player.vimeo.com/api/",
+          "https://static.zdassets.com",
+          "wss://widget-mediator.zopim.com"
+        ],
+        "script-src-attr": [
+          "'self'",
+          "'unsafe-inline'"
+        ],
+        "script-src-elem": [
+          "'self'",
+          "'unsafe-inline'",
+          "cdnjs.cloudflare.com",
+          "http://et.eulerian.net",
+          "https://*.googletagmanager.com",
+          "https://ads-engagement.presage.io",
+          "https://cdn.eu.zetaglobal.net",
+          "https://connect.facebook.net",
+          "https://cstatic.weborama.fr",
+          "https://ct.pinterest.com",
+          "https://cvst.france-renov.gouv.fr",
+          "https://dynamic.criteo.com",
+          "https://euhosted.live.rezync.com",
+          "https://googleads.g.doubleclick.net",
+          "https://js-tag.zemanta.com",
+          "https://js.adsrvr.org",
+          "https://pixels.omnitagjs.com",
+          "https://s.pinimg.com",
+          "https://s2.adform.net",
+          "https://sc-static.net",
+          "https://server.adform.net",
+          "https://sslwidget.criteo.com",
+          "https://static.zdassets.com",
+          "https://tr.snapchat.com",
+          "https://widget.eu.criteo.com",
+          "https://www.facebook.com",
+          "https://www.google.com",
+          "https://www.googleadservices.com"
         ],
         "style-src": [
           "'self'",
-          "'unsafe-eval'",
           "'unsafe-inline'",
-          "blob:",
-          "data:",
-          "filesystem:",
-          "https://fonts.googleapis.com",
-          "https://fonts.gstatic.com",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr",
-          "mediastream:"
+          "cdnjs.cloudflare.com",
+          "https://vocalcom01.teleperformance.fr"
         ],
-        "default-src": [
-          "'self'"
-        ],
-        "child-src": [
+        "style-src-attr": [
           "'self'",
-          "blob:",
-          "data:",
-          "filesystem:",
-          "https://tag.aticdn.net",
-          "https://wa.anah.fr",
-          "mediastream:"
+          "'unsafe-inline'"
         ],
-        "report-uri": [
-          "https://www.maprimerenov.gouv.fr/prweb/prauth/app/default/bpnvwcplw8tkw49zoqzpaw*/!standard"
+        "webrtc": [
+          "'allow'"
         ]
       },
       "http": true,
       "meta": false,
       "policy": {
-        "antiClickjacking": true,
+        "antiClickjacking": false,
         "defaultNone": false,
-        "insecureBaseUri": false,
-        "insecureFormAction": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
         "insecureSchemeActive": true,
-        "insecureSchemePassive": true,
+        "insecureSchemePassive": false,
         "strictDynamic": false,
         "unsafeEval": true,
         "unsafeInline": true,
@@ -187,19 +237,19 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": false,
-      "result": "cookies-session-without-secure-flag",
-      "scoreModifier": -40,
+      "result": "cookies-session-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -10,
       "data": {
         "PEGA-SESSION-COOKIE": {
           "domain": "www.maprimerenov.gouv.fr",
-          "expires": "2026-08-31T02:51:51.000Z",
+          "expires": "2026-12-13T02:44:14.000Z",
           "httponly": true,
           "path": "/",
           "port": null
         },
         "PEGA-SESSION-COOKIE-CORS": {
           "domain": "www.maprimerenov.gouv.fr",
-          "expires": "2026-08-31T02:51:51.000Z",
+          "expires": "2026-12-13T02:44:14.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
@@ -217,7 +267,8 @@
         "Pega-RULES": {
           "domain": "www.maprimerenov.gouv.fr",
           "httponly": true,
-          "path": "/prweb/PRPushServlet/app/AIDES/",
+          "max-age": 660,
+          "path": "/prweb/PRAuth/app/default/",
           "port": null,
           "samesite": "none",
           "secure": true
@@ -225,10 +276,24 @@
         "Pega-AAT": {
           "domain": "www.maprimerenov.gouv.fr",
           "httponly": true,
-          "path": "/prweb/PRAuth/app/AIDES/",
+          "max-age": 0,
+          "path": "/prweb/PRAuth/app/default/",
           "port": null,
           "samesite": "none",
           "secure": true
+        },
+        "dtCookie": {
+          "domain": "france-renov.gouv.fr",
+          "path": "/",
+          "port": null
+        },
+        "PASS": {
+          "domain": "france-renov.gouv.fr",
+          "httponly": true,
+          "max-age": 1800,
+          "path": "/",
+          "port": null,
+          "samesite": "lax"
         }
       },
       "sameSite": false
@@ -245,7 +310,7 @@
       "pass": true,
       "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://www.maprimerenov.gouv.fr/prweb/PRAuth/app/AIDES/BPNVwCpLW8TKW49zoQZpAw*/!STANDARD",
+      "destination": "https://france-renov.gouv.fr/landingpageMPR",
       "redirects": true,
       "route": [
         "http://maprimerenov.gouv.fr/",
@@ -254,56 +319,51 @@
         "https://www.maprimerenov.gouv.fr/prweb/PRAuth/Anonymous",
         "https://www.maprimerenov.gouv.fr/prweb/PRAuth/app/default/Anonymous",
         "https://www.maprimerenov.gouv.fr/prweb/PRAuth/app/default/H9DF1ufnPCNDOGG8PFgaaW3tLvvaZHE9*/!STANDARD",
-        "https://www.maprimerenov.gouv.fr/prweb/PRAuth/app/default/BPNVwCpLW8TKW49zoQZpAw*/!STANDARD",
-        "https://www.maprimerenov.gouv.fr/prweb/PRAuth/app/AIDES/BPNVwCpLW8TKW49zoQZpAw*/!STANDARD"
+        "https://www.maprimerenov.gouv.fr/prweb/PRAuth/app/default/H9DF1ufnPCNDOGG8PFgaaW3tLvvaZHE9*/!STANDARD?pzuiactionrrr=CXtpbn1CMEhYTnBBTUpHR29od3FsdlR3QTBzRlhJUWE0d2t6elBWK3c2UFcwVnhRWGJ1dVFlRllGblBBRG5sRDF6TmJUSEFLdUtrV0J4YStIWnpISDREWk51amY0UVp4L3hzcmZpM0k5WHhnc2JvTVR6KzRITmJFcEwyOU5SSzZRSU10K29pTzFYUXRrc1luUHo2MmhnbVZUcEE9PQ%3D%3D*",
+        "https://france-renov.gouv.fr/landingpageMPR"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
-      "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "pass": false,
+      "result": "referrer-policy-unsafe",
+      "scoreModifier": -5,
+      "data": "no-referrer-when-downgrade",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=16000000;includeSubDomains;",
+      "includeSubDomains": true,
+      "maxAge": 16000000,
       "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
-      "scoreModifier": -5,
-      "data": {
-        "https://js-cdn.dynatrace.com/jstag/16c6bc5bd3b/bf81456ixi/18a5b44496bd3fc3_complete.js": {
-          "crossorigin": "anonymous",
-          "integrity": null
-        }
-      }
+      "pass": true,
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "scoreModifier": 0,
+      "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
       "pass": true,
-      "result": "x-frame-options-implemented-via-csp",
-      "scoreModifier": 5,
-      "data": null
+      "result": "x-frame-options-sameorigin-or-deny",
+      "scoreModifier": 0,
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
