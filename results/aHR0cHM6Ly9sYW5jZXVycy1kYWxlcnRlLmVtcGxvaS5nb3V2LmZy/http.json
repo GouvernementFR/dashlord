@@ -10,20 +10,21 @@
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Mon, 31 Aug 2026 02:35:05 GMT",
+      "date": "Sun, 13 Dec 2026 02:27:39 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
+      "x-request-id": "6154823a-3c49-49d0-9de6-93121a6426c3",
       "content-language": "fr",
       "set-cookie": [
-        "lang=fr; Path=/; Expires=Tue, 31 Aug 2027 02:35:05 GMT; SameSite=Strict"
+        "lang=fr; Path=/; Expires=Mon, 13 Dec 2027 02:27:39 GMT; SameSite=Strict"
       ],
-      "content-security-policy": "script-src 'nonce-66802245-527a-4fa8-a496-9453cffc0701' 'strict-dynamic' 'unsafe-eval'; object-src 'none'; base-uri 'none';",
+      "content-security-policy": "script-src 'nonce-cb22a963-b9a7-4211-9e0c-461ba2d5ebbe' 'strict-dynamic' 'unsafe-eval'; object-src 'none'; base-uri 'none';",
       "x-content-type-options": "nosniff, nosniff",
       "referrer-policy": "strict-origin-when-cross-origin, strict-origin-when-cross-origin",
       "permissions-policy": "camera=(), microphone=(self), geolocation=(), payment=(), geolocation=(), camera=(), microphone=(self)",
       "strict-transport-security": "max-age=31536000, max-age=86400; includeSubDomains",
-      "etag": "W/\"50bf-m9ScJguLruRwWw4Ua7zqQdOleaA\"",
+      "etag": "W/\"5359-O0aiboD/Zq1wuD7x1KaYi1cfTFA\"",
       "vary": "Accept-Encoding",
       "x-frame-options": "SAMEORIGIN"
     }
@@ -36,7 +37,7 @@
       "scoreModifier": -10,
       "data": {
         "script-src": [
-          "'nonce-66802245-527a-4fa8-a496-9453cffc0701'",
+          "'nonce-cb22a963-b9a7-4211-9e0c-461ba2d5ebbe'",
           "'strict-dynamic'",
           "'unsafe-eval'"
         ],
@@ -72,14 +73,14 @@
       "data": {
         "lang": {
           "domain": "lanceurs-dalerte.emploi.gouv.fr",
-          "expires": "2027-08-31T02:35:05.000Z",
+          "expires": "2027-12-13T02:27:39.000Z",
           "path": "/",
           "port": null,
           "samesite": "strict"
         },
         "compaas": {
           "domain": "lanceurs-dalerte.emploi.gouv.fr",
-          "expires": "2026-08-31T14:35:04.000Z",
+          "expires": "2026-12-13T14:27:38.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
@@ -88,7 +89,7 @@
         },
         "compaas.sig": {
           "domain": "lanceurs-dalerte.emploi.gouv.fr",
-          "expires": "2026-08-31T14:35:04.000Z",
+          "expires": "2026-12-13T14:27:38.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
@@ -146,17 +147,13 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://captcha.liveidentity.com/captcha/public/antibot.min.v3.js": {
-          "crossorigin": null,
-          "integrity": null
+        "https://cdnjs.cloudflare.com/ajax/libs/d3/4.13.0/d3.min.js": {
+          "crossorigin": "anonymous",
+          "integrity": "sha384-1EOYqz4UgZkewWm70NbT1JBUXSQpOIS2AaJy6/evZH+lXOrt9ITSJbFctNeyBoIJ"
         },
-        "https://d3js.org/d3.v4.min.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://cdn.jsdelivr.net/gh/holtzy/D3-graph-gallery@master/LIB/sankey.js": {
-          "crossorigin": null,
-          "integrity": null
+        "https://cdn.jsdelivr.net/gh/holtzy/D3-graph-gallery@b5c548f47770304154a337ac13a0d01e162f4798/LIB/sankey.js": {
+          "crossorigin": "anonymous",
+          "integrity": "sha384-hVB+Wvk8pqWLKevcGLGi6lvGqHeuX2pIrTlAfu9hxIHcVn0dKsWFQfCdcO2MsA8Z"
         },
         "https://cdn.jsdelivr.net/npm/chart.js": {
           "crossorigin": null,
