@@ -1,63 +1,68 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "D+",
     "error": null,
-    "score": 0,
+    "score": 40,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 31 Aug 2026 02:35:42 GMT",
-      "server": "Apache",
-      "link": "<https://www.institutfrance.si/wp-json/>; rel=\"https://api.w.org/\", <https://www.institutfrance.si/wp-json/wp/v2/pages/44>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://www.institutfrance.si/>; rel=shortlink",
-      "set-cookie": [
-        "pll_language=sl; expires=Tue, 31 Aug 2027 02:35:44 GMT; Max-Age=31536000; path=/; secure; SameSite=Lax",
-        "PH_HPXY_CHECK=s1; path=/; HttpOnly; Secure; SameSite=Strict"
-      ],
-      "transfer-encoding": "chunked",
-      "content-type": "text/html; charset=UTF-8",
-      "connection": "close"
+      "server": "openresty/1.31.1.1",
+      "date": "Sun, 13 Dec 2026 02:27:08 GMT",
+      "content-length": "12022",
+      "connection": "close",
+      "content-type": "text/html",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "x-frame-options": "SAMEORIGIN",
+      "content-security-policy": "script-src 'nonce-ZonwtUjWcAN0gtjf9RpLmA=='; style-src 'nonce-ZonwtUjWcAN0gtjf9RpLmA=='; frame-ancestors 'self'",
+      "cache-control": "private, no-cache, no-store, must-revalidate, max-age=0",
+      "cf-edge-cache": "no-cache"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-inline",
+      "scoreModifier": -20,
+      "data": {
+        "script-src": [
+          "'nonce-zonwtujwcan0gtjf9rplma=='"
+        ],
+        "style-src": [
+          "'nonce-zonwtujwcan0gtjf9rplma=='"
+        ],
+        "frame-ancestors": [
+          "'self'"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": true,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": true,
+        "unsafeInlineStyle": false,
+        "unsafeObjects": true
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-secure-with-httponly-sessions-and-samesite",
-      "scoreModifier": 5,
-      "data": {
-        "pll_language": {
-          "domain": "www.institutfrance.si",
-          "expires": "2027-08-31T02:35:44.000Z",
-          "max-age": 31536000,
-          "path": "/",
-          "port": null,
-          "samesite": "lax",
-          "secure": true
-        },
-        "PH_HPXY_CHECK": {
-          "domain": "www.institutfrance.si",
-          "httponly": true,
-          "path": "/",
-          "port": null,
-          "samesite": "strict",
-          "secure": true
-        }
-      },
-      "sameSite": true
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
+      "sameSite": false
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
@@ -68,25 +73,23 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
-      "destination": "https://www.institutfrance.si/",
-      "redirects": true,
+      "pass": false,
+      "result": "redirection-missing",
+      "scoreModifier": -20,
+      "destination": "http://institutfrance.si/",
+      "redirects": false,
       "route": [
-        "http://institutfrance.si/",
-        "https://institutfrance.si/",
-        "https://www.institutfrance.si/"
+        "http://institutfrance.si/"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
@@ -102,33 +105,24 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-and-external-scripts-not-loaded-securely",
-      "scoreModifier": -50,
-      "data": {
-        "https://www.googletagmanager.com/gtag/js?id=AW-11468583245": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "//www.institutfrance.si/wp-content/uploads/pum/pum-site-scripts.js?defer&generated=1787321065&ver=1.24.0": {
-          "crossorigin": null,
-          "integrity": null
-        }
-      }
+      "pass": true,
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "scoreModifier": 0,
+      "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
-      "data": null
+      "pass": true,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
