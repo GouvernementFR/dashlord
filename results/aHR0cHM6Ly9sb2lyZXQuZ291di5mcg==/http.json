@@ -1,30 +1,35 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "B",
     "error": null,
-    "score": 0,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 6,
-    "testsPassed": 4,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 31 Aug 2026 02:35:25 GMT",
-      "cache-control": "must-revalidate, no-cache, private",
-      "pragma": "no-cache",
-      "expires": "Mon, 31 Aug 2026 00:35:25 GMT",
-      "last-modified": "Mon, 31 Aug 2026 02:35:25 GMT",
-      "served-by": "www.loiret.gouv.fr",
-      "content-language": "fr-FR",
-      "vary": "X-User-Hash,Accept-Encoding",
+      "date": "Sun, 13 Dec 2026 00:04:35 GMT",
+      "cache-control": "max-age=10800, public",
+      "content-language": "fr",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+      "vary": "Cookie,Accept-Encoding",
+      "permissions-policy": "accelerometer=(), autoplay=(), bluetooth=(), camera=(), fullscreen=self, geolocation=(), gyroscope=(), microphone=()",
+      "cache-tags": "c:bl c:bvg.bvg.bv bvg:bv c:e.s c:f.f.fh nv ttv tt:2666 c:dc.i.ss tt:2665 tt:1495 pv p:54 c:p.s p:146 p:147 p:53 tt:2670 tt:2671 tt:2757 tt:2657 tt:1491 tt:1494 c:v.v.n nl tt:2920 igct c:ig.s u:6 tt:2916 m:162578 m:162058 sat c:is.s mv c:i.s.606392 f:66288 u:0 c:s.s iab mck r hr c:u.r.a c:s.m.f c:s.m.sn c:s.m.m tt:2527 tt:1756 tt:1763 tt:1757 tt:1784 tt:1781 tt:1758 tt:1778 tt:1760 tt:1769 tt:1761 tt:1762 tt:1774 tt:1764 tt:1765 tt:1759 tt:1770 tt:1780 tt:1771 tt:1775 tt:1772 tt:1787 tt:1767 tt:1785 tt:1776 tt:1768 tt:1786 tt:1777 tt:1782 tt:1773 tt:1783 tt:1755 tt:2662 tt:2667 tt:2663 tt:2661 tt:2658 tt:2655 tt:2765 tt:2672 c:sa.i.ii sal:ii cachemissifuncacheablehttpmethod:f c:h.s c:s.m.mhar lt c:t.s c:p.s",
+      "content-security-policy": "default-src 'self'; script-src https://*.loiret.gouv.fr 'self' https://cdnjs.cloudflare.com https://snow.artifica.fr https://cdn.ckeditor.com https://*.interieur.gouv.fr 'sha256-5q4LN+Pb8O9R0pqtDNZU1N9Cdew/HwhcsRX4ou9xRK0=' 'sha256-1IrCP9b5qPENLpX0Oq9cMLk00pD6SczarJwuXqMGZS8=' 'sha256-CqIPL1QhzKPNIXZBSxSA7s3S3N4nqHCCKe5xdnA4T1o=' 'sha256-MguIPR6qNR8D3B+eAlK+bIRTZe8t3wkOY4B/56Me9FU=' 'sha256-vMed1meIy7R36iPOPy2jjJlqUwnxl+G5T9M86qL1D9U=' 'sha256-eNs2sVcJNkd/ZZushjLqX3m8LbOuPSjFmNgDAk4Z7GI=' 'unsafe-hashes' 'unsafe-eval' blob:; object-src 'none'; style-src 'self' 'unsafe-inline' https://snow.artifica.fr https://cdnjs.cloudflare.com; img-src 'self' data: https://snow.artifica.fr https://www.info.gouv.fr https://tile.openstreetmap.org https://cdnjs.cloudflare.com https://jedonnemonavis.numerique.gouv.fr; frame-src *; frame-ancestors 'self'; font-src 'self' https://snow.artifica.fr; connect-src 'self' https://snow.artifica.fr; report-uri /report-csp-violation",
+      "x-xss-protection": "1; mode=block",
+      "strict-transport-security": "max-age=1000; includeSubDomains",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "last-modified": "Sun, 13 Dec 2026 00:04:35 GMT",
+      "etag": "\"1797120275-gzip\"",
+      "content-length": "18902",
       "content-type": "text/html; charset=utf-8",
-      "age": "0",
-      "x-cache": "Miss",
+      "age": "8496",
       "accept-ranges": "bytes",
-      "set-cookie": [
-        "eZSESSID=25ssjgkt71o0adn57dtc9ells7; path=/"
-      ],
-      "transfer-encoding": "chunked",
+      "x-cache": "HIT",
+      "x-cache-hint": "2",
       "connection": "close"
     }
   },
@@ -32,45 +37,106 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-eval",
+      "scoreModifier": -10,
+      "data": {
+        "default-src": [
+          "'self'"
+        ],
+        "script-src": [
+          "'self'",
+          "'sha256-1ircp9b5qpenlpx0oq9cmlk00pd6sczarjwuxqmgzs8='",
+          "'sha256-5q4ln+pb8o9r0pqtdnzu1n9cdew/hwhcsrx4ou9xrk0='",
+          "'sha256-cqipl1qhzkpnixzbsxsa7s3s3n4nqhccke5xdna4t1o='",
+          "'sha256-ens2svcjnkd/zzushjlqx3m8lboupsjfmngdak4z7gi='",
+          "'sha256-mguipr6qnr8d3b+ealk+birtze8t3wkoy4b/56me9fu='",
+          "'sha256-vmed1meiy7r36ipopy2jjjlquwnxl+g5t9m86ql1d9u='",
+          "'unsafe-eval'",
+          "'unsafe-hashes'",
+          "blob:",
+          "https://*.interieur.gouv.fr",
+          "https://*.loiret.gouv.fr",
+          "https://cdn.ckeditor.com",
+          "https://cdnjs.cloudflare.com",
+          "https://snow.artifica.fr"
+        ],
+        "object-src": [
+          "'none'"
+        ],
+        "style-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "https://cdnjs.cloudflare.com",
+          "https://snow.artifica.fr"
+        ],
+        "img-src": [
+          "'self'",
+          "data:",
+          "https://cdnjs.cloudflare.com",
+          "https://jedonnemonavis.numerique.gouv.fr",
+          "https://snow.artifica.fr",
+          "https://tile.openstreetmap.org",
+          "https://www.info.gouv.fr"
+        ],
+        "frame-src": [
+          "*"
+        ],
+        "frame-ancestors": [
+          "'self'"
+        ],
+        "font-src": [
+          "'self'",
+          "https://snow.artifica.fr"
+        ],
+        "connect-src": [
+          "'self'",
+          "https://snow.artifica.fr"
+        ],
+        "report-uri": [
+          "/report-csp-violation"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": true,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": true,
+        "unsafeInline": false,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": false,
-      "result": "cookies-session-without-secure-flag",
-      "scoreModifier": -40,
-      "data": {
-        "eZSESSID": {
-          "domain": "www.loiret.gouv.fr",
-          "path": "/",
-          "port": null
-        }
-      },
+      "pass": true,
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-implemented-with-restricted-access",
+      "result": "cross-origin-resource-sharing-not-implemented",
       "scoreModifier": 0,
-      "data": "null"
+      "data": null
     },
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": false,
-      "result": "redirection-not-to-https-on-initial-redirection",
-      "scoreModifier": -10,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
       "destination": "https://www.loiret.gouv.fr/",
       "redirects": true,
       "route": [
         "http://loiret.gouv.fr/",
-        "http://www.loiret.gouv.fr/",
         "https://www.loiret.gouv.fr/"
       ],
       "statusCode": 200
@@ -78,20 +144,20 @@
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
       "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
+      "result": "hsts-implemented-max-age-less-than-six-months",
+      "scoreModifier": -10,
+      "data": "max-age=1000; includeSubDomains",
+      "includeSubDomains": true,
+      "maxAge": 1000,
       "preload": false,
       "preloaded": false
     },
@@ -104,17 +170,17 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
-      "data": null
+      "pass": true,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
