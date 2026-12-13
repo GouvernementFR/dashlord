@@ -1,32 +1,31 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "D-",
     "error": null,
-    "score": 55,
+    "score": 25,
     "statusCode": 200,
-    "testsFailed": 2,
-    "testsPassed": 8,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 31 Aug 2026 02:21:33 GMT",
-      "server": "Apache/2.4.68 (Debian)",
-      "cache-control": "must-revalidate, no-cache, private",
-      "x-drupal-dynamic-cache": "UNCACHEABLE (poor cacheability)",
-      "content-language": "fr",
-      "x-content-type-options": "nosniff",
-      "x-frame-options": "SAMEORIGIN",
-      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "x-generator": "Drupal 10 (https://www.drupal.org)",
-      "x-drupal-cache": "HIT",
-      "vary": "Accept-Encoding",
-      "content-length": "10847",
+      "date": "Sun, 13 Dec 2026 02:26:48 GMT",
       "content-type": "text/html; charset=UTF-8",
-      "x-varnish": "81314960",
-      "age": "0",
-      "via": "1.1 varnish (Varnish/7.1)",
-      "accept-ranges": "bytes",
-      "connection": "close"
+      "transfer-encoding": "chunked",
+      "connection": "close",
+      "link": "<https://itab.bio/wp-json/>; rel=\"https://api.w.org/\", <https://itab.bio/wp-json/wp/v2/pages/38>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://itab.bio/>; rel=shortlink",
+      "cache-control": "max-age=300",
+      "x-cacheable": "Cacheable",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "vary": "Authorization,Cookie, Accept-Encoding",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Y5uY%2F4v60fnasmABldqYVe1atVTCOjHYHKgYAttjvU5dFDcNziyDkgvPAp2r8oTyJ%2BUQwA0aXfTzTMSYxRcfklmjcaDPTdiydIWSnuG2LhHf4QDeI7mcdCKmvw%3D%3D\"}]}",
+      "x-cdn-pop": "bhs",
+      "x-cdn-pop-ip": "137.74.122.0/26",
+      "cf-cache-status": "DYNAMIC",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=16,cfOrigin;dur=1366",
+      "server": "cloudflare",
+      "cf-ray": "a69186a1fd7e52ff-SEA",
+      "alt-svc": "h3=\":443\"; ma=86400"
     }
   },
   "tests": {
@@ -59,12 +58,15 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": true,
-      "result": "redirection-not-needed-no-http",
+      "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": null,
+      "destination": "https://itab.bio/",
       "redirects": true,
-      "route": [],
-      "statusCode": null
+      "route": [
+        "http://itab.bio/",
+        "https://itab.bio/"
+      ],
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
@@ -88,24 +90,33 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "pass": false,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
+      "data": {
+        "https://cdn.elementor.com/a11y/widget.js?api_key=ea11y-d05b764d-dee3-45a3-b42f-aee044e62a30&ver=4.1.4": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+          "crossorigin": "anonymous",
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": true,
-      "result": "x-content-type-options-nosniff",
-      "scoreModifier": 0,
-      "data": "nosniff"
+      "pass": false,
+      "result": "x-content-type-options-not-implemented",
+      "scoreModifier": -5,
+      "data": null
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
-      "data": "SAMEORIGIN"
+      "pass": false,
+      "result": "x-frame-options-not-implemented",
+      "scoreModifier": -20,
+      "data": null
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
