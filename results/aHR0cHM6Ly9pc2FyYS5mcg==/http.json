@@ -9,11 +9,14 @@
     "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 31 Aug 2026 02:34:35 GMT",
-      "server": "Apache/2.4.41 (Ubuntu)",
+      "date": "Sun, 13 Dec 2026 02:27:44 GMT",
+      "server": "Apache/2.4.52 (Ubuntu)",
       "link": "<https://isara.fr/wp-json/>; rel=\"https://api.w.org/\", <https://isara.fr/wp-json/wp/v2/pages/55873>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://isara.fr/>; rel=shortlink",
+      "set-cookie": [
+        "_fbp=fb.1.1797128864816.1104106595.AQECAQIB; expires=Sat, 13 Mar 2027 02:27:44 GMT; Max-Age=7776000; path=/; domain=isara.fr; secure; SameSite=Lax"
+      ],
       "vary": "Accept-Encoding",
-      "content-length": "37363",
+      "content-length": "41003",
       "connection": "close",
       "content-type": "text/html; charset=UTF-8"
     }
@@ -33,10 +36,20 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
-      "sameSite": false
+      "result": "cookies-secure-with-httponly-sessions-and-samesite",
+      "scoreModifier": 5,
+      "data": {
+        "_fbp": {
+          "domain": "isara.fr",
+          "expires": "2027-03-13T02:27:44.000Z",
+          "max-age": 7776000,
+          "path": "/",
+          "port": null,
+          "samesite": "lax",
+          "secure": true
+        }
+      },
+      "sameSite": true
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
@@ -85,7 +98,7 @@
           "crossorigin": null,
           "integrity": null
         },
-        "https://webchat.studizz.fr/webchat.js?token=64f9ddf975549aa9427b23c7&ver=7.1": {
+        "https://webchat.studizz.fr/webchat.js?token=64f9ddf975549aa9427b23c7&ver=7.2": {
           "crossorigin": null,
           "integrity": null
         },
