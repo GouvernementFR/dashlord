@@ -1,26 +1,28 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C-",
+    "grade": "B",
     "error": null,
-    "score": 45,
+    "score": 70,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
       "content-type": "text/html; charset=UTF-8",
-      "content-length": "117313",
+      "content-length": "111876",
       "connection": "close",
       "cache-control": "max-age=600, public",
-      "date": "Mon, 31 Aug 2026 02:34:46 GMT",
+      "date": "Sun, 13 Dec 2026 02:27:00 GMT",
       "x-drupal-dynamic-cache": "MISS",
       "content-language": "fr",
       "x-content-type-options": "nosniff, nosniff",
       "x-frame-options": "SAMEORIGIN, SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "last-modified": "Mon, 31 Aug 2026 02:34:45 GMT",
+      "last-modified": "Sun, 13 Dec 2026 02:27:00 GMT",
       "vary": "Cookie",
+      "content-security-policy-report-only": "object-src 'none'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com 'unsafe-inline' https://stats-analytics.cegedim.cloud/; script-src-attr 'self'; script-src-elem 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com; style-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com; style-src-attr 'self'; frame-ancestors 'self'",
+      "content-security-policy": "object-src 'none'; frame-ancestors 'self'; report-uri http://intefp.travail-emploi.gouv.fr/fr/report-uri/enforce",
       "x-drupal-cache": "MISS",
       "referrer-policy": "strict-origin-when-cross-origin",
       "x-xss-protection": "0",
@@ -32,13 +34,35 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-inline",
+      "scoreModifier": -20,
+      "data": {
+        "object-src": [
+          "'none'"
+        ],
+        "frame-ancestors": [
+          "'self'"
+        ],
+        "report-uri": [
+          "http://intefp.travail-emploi.gouv.fr/fr/report-uri/enforce"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": true,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
+        "insecureSchemeActive": true,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": true,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -126,9 +150,9 @@
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-header-invalid",
-      "scoreModifier": -20,
+      "pass": true,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
       "data": "SAMEORIGIN, SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
