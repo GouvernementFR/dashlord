@@ -1,21 +1,25 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "F",
     "error": null,
-    "score": 50,
-    "statusCode": 401,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "score": 10,
+    "statusCode": 200,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "server": "nginx",
-      "date": "Tue, 01 Sep 2026 02:31:47 GMT",
+      "date": "Tue, 15 Dec 2026 02:30:03 GMT",
+      "set-cookie": [
+        "bot_mitigation_cookie=DN53DVMWUWRF6XZHC3OORWFS64QC5TILHDRFXYLTGCWTPBRSNXUO2Y3KUUJ6AFBKRWSMRPWUEJEDJ6GC3EVXF3AUKG5J2V2QET46OF4DT5USSDHFITWQ====; Path=/; SameSite=lax"
+      ],
       "content-type": "text/html",
-      "content-length": "172",
-      "connection": "close",
-      "www-authenticate": "Basic realm=\"Vous devez vous authentifier:\"",
-      "strict-transport-security": "max-age=63072000"
+      "cache-control": "no-store",
+      "x-robots-tag": "noindex",
+      "vary": "Accept-Encoding",
+      "content-length": "201",
+      "x-cp-via": "C3-cb75112f-ab2aa091",
+      "connection": "close"
     }
   },
   "tests": {
@@ -32,10 +36,17 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
+      "pass": false,
+      "result": "cookies-without-secure-flag",
+      "scoreModifier": -20,
+      "data": {
+        "bot_mitigation_cookie": {
+          "domain": "mediation.culture.gouv.fr",
+          "path": "/",
+          "port": null,
+          "samesite": "lax"
+        }
+      },
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -56,7 +67,7 @@
         "http://mediation.culture.gouv.fr/",
         "https://mediation.culture.gouv.fr/"
       ],
-      "statusCode": 401
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
@@ -69,19 +80,19 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": true,
-      "result": "hsts-implemented-max-age-at-least-six-months",
-      "scoreModifier": 0,
-      "data": "max-age=63072000",
+      "pass": false,
+      "result": "hsts-not-implemented",
+      "scoreModifier": -20,
+      "data": null,
       "includeSubDomains": false,
-      "maxAge": 63072000,
+      "maxAge": null,
       "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-no-scripts-loaded",
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
       "scoreModifier": 0,
       "data": {}
     },
