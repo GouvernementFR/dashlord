@@ -9,14 +9,12 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 03 Sep 2026 02:38:11 GMT",
+      "date": "Thu, 17 Dec 2026 02:24:50 GMT",
       "content-type": "text/html; charset=UTF-8",
       "connection": "close",
       "cache-control": "max-age=0, must-revalidate, private",
-      "expires": "Thu, 03 Sep 2026 02:38:11 GMT",
+      "expires": "Thu, 17 Dec 2026 02:24:50 GMT",
       "vary": "Accept-Encoding",
-      "via": "0.0 Caddy",
-      "x-debug-token": "f68c96",
       "strict-transport-security": "max-age=15724800; includeSubDomains",
       "x-frame-options": "DENY",
       "content-security-policy": "frame-ancestors 'self'",
@@ -26,10 +24,9 @@
       "access-control-allow-headers": "X-Forwarded-For",
       "access-control-max-age": "1728000",
       "set-cookie": [
-        "_bouncer_queue_portal-fo-queue=8fdc7b27-8842-4d97-b765-e4f288a6eef6; Path=/; SameSite=Lax; Secure;",
-        "portal_mse=7d6n7833u1ch87u2p346tmdc5f; path=/; secure; httponly; samesite=lax",
-        "TS01ee3456=011d635866350d00bd8ea0eafbce440d3013638f6fa40388cbba84cb8f4be4cba7374e052bce3ffbe1bc8116d37af964deadbe92b49c08b3408e34bd5eb6d4870fe88e639596e7bccf76659759d238d57801533b1d; Path=/; Domain=.messervices.etudiant.gouv.fr",
-        "TS2d4b5bbb027=0831e7cd73ab2000a95bbfc2d3592aaa85dd99ea3b08bf17eb29a47997eeafe5634a4dcda66f186308b8c34a2311300086b49e00ac17cb61174ceed1745903906692d29b65b5684e79da390ab47d0681defefea1b7ae218a5c8f2e9945809f88; Path=/"
+        "_bouncer_queue_portal-fo-queue=d1a5c91d-e0a0-4322-a9dd-a2bcf935b978; Path=/; SameSite=Lax; Secure;",
+        "portal_mse=ddac228fe511612bec92262c32004c57; path=/; secure; httponly; samesite=lax",
+        "TS01386637=011d6358661ecaa67becb49b510b49aa60d355d970449102f7d721254900c77eed62a54b013ec34dd7532a95c0238204881295573dd68c6090eb4745f2ea5492b76fc3e1560053f2e685d060865cb230394305e086; Path=/; Domain=.messervices.etudiant.gouv.fr"
       ],
       "transfer-encoding": "chunked"
     }
@@ -83,12 +80,7 @@
           "samesite": "lax",
           "secure": true
         },
-        "TS01ee3456": {
-          "domain": "messervices.etudiant.gouv.fr",
-          "path": "/",
-          "port": null
-        },
-        "TS2d4b5bbb027": {
+        "TS01386637": {
           "domain": "messervices.etudiant.gouv.fr",
           "path": "/",
           "port": null
