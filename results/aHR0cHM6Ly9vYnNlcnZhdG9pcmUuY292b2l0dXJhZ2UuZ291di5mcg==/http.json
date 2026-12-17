@@ -3,26 +3,23 @@
     "algorithmVersion": 4,
     "grade": "C",
     "error": null,
-    "score": 50,
+    "score": 55,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 03 Sep 2026 02:41:15 GMT",
+      "cache-control": "no-cache",
       "content-type": "text/html",
-      "content-length": "98305",
-      "connection": "close",
-      "etag": "\"8fc59a80b313eb1a83aa5b9d4a6793fc\"",
-      "last-modified": "Thu, 13 Aug 2026 14:04:53 GMT",
-      "x-amz-id-2": "txg6354b970beb14e3da527-006a98de4b",
-      "x-amz-request-id": "txg6354b970beb14e3da527-006a98de4b",
+      "date": "Thu, 17 Dec 2026 02:25:13 GMT",
+      "last-modified": "Wed, 16 Dec 2026 12:33:12 GMT",
+      "x-amz-version-id": "1797424392731626",
+      "vary": "Accept-Encoding",
       "strict-transport-security": "max-age=31536000; includeSubDomains",
-      "access-control-allow-origin": "*",
-      "access-control-allow-credentials": "true",
-      "access-control-allow-methods": "GET, PUT, POST, DELETE, PATCH, OPTIONS",
-      "access-control-allow-headers": "DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization",
-      "access-control-max-age": "1728000"
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "connection": "close",
+      "transfer-encoding": "chunked"
     }
   },
   "tests": {
@@ -48,9 +45,9 @@
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
       "pass": true,
-      "result": "cross-origin-resource-sharing-implemented-with-public-access",
+      "result": "cross-origin-resource-sharing-implemented-with-restricted-access",
       "scoreModifier": 0,
-      "data": "*"
+      "data": "https://http-observatory.security.mozilla.org"
     },
     "redirection": {
       "expectation": "redirection-to-https",
@@ -68,10 +65,10 @@
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
@@ -94,10 +91,10 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
