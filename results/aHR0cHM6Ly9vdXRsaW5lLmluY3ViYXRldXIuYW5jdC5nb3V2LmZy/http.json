@@ -1,44 +1,119 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B",
+    "grade": "A+",
     "error": null,
-    "score": 75,
+    "score": 110,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 0,
+    "testsPassed": 10,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 03 Sep 2026 02:38:21 GMT",
+      "cache-control": "max-age=0, must-revalidate, private",
+      "content-security-policy": "default-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/; base-uri 'self'; connect-src 'self' https://data.geopf.fr/ *.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ *.sentry.io https://recherche-entreprises.api.gouv.fr/ https://nominatim.openstreetmap.org; font-src 'self' data:; frame-src 'self' https://metabase.agentsenintervention.anct.gouv.fr/ https://cdn.by.wonderpush.com; img-src 'self' https://cdn.by.wonderpush.com https://agents-intervention-prod-uploads.s3.fr-par.scw.cloud/ https://agents-intervention-preprod-uploads.s3.fr-par.scw.cloud https://agents-intervention-dev-uploads.s3.fr-par.scw.cloud/ *.jawg.io data: blob:; media-src 'self'; script-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ https://browser.sentry-cdn.com https://sentry.anct.cloud-ed.fr https://cdn.jsdelivr.net 'unsafe-inline' 'sha512-PCzxJx41FYPbeoSjBNxfsI0z3aCKkJM8hSTc7uq/Eu+CbjVItgz1fu2P/j9cK8RqUWti11F0gvf3n1W2icGUxA==' 'sha512-z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==' 'sha512-eSaY/d7tBOXiZ4weMYnwJMqdKygoI3iLOtyWxG9jo7N68XJRneVpJKwMw3GpqB7EUOKHL0vabjUKkFp9R4Jtag==' 'sha512-tX6w/3a9vDq9VhLZ4V7mb4hoy0hmMoBaSoCRpOSAzjZS7EbDBCgV90r+QwUgJ6hMugP2O5n/57RYxWwCrI4XIw=='; style-src 'self' https://cdn.by.wonderpush.com data:; upgrade-insecure-requests; worker-src 'self' *.wonderpush.com blob:",
       "content-type": "text/html; charset=UTF-8",
-      "transfer-encoding": "chunked",
-      "connection": "close",
-      "x-request-id": "b9e40034-5531-4067-b625-2e30970dde86",
-      "vary": "Accept-Encoding, Cookie",
-      "cache-control": "max-age=1728000, public",
-      "x-drupal-dynamic-cache": "HIT",
-      "content-language": "fr",
+      "date": "Thu, 17 Dec 2026 02:24:30 GMT",
+      "expires": "Thu, 17 Dec 2026 02:24:30 GMT",
+      "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+      "server": "envoy",
+      "strict-transport-security": "max-age=31536000; preload",
+      "vary": "Accept-Encoding",
+      "x-content-security-policy": "default-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/; base-uri 'self'; connect-src 'self' https://data.geopf.fr/ *.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ *.sentry.io https://recherche-entreprises.api.gouv.fr/ https://nominatim.openstreetmap.org; font-src 'self' data:; frame-src 'self' https://metabase.agentsenintervention.anct.gouv.fr/ https://cdn.by.wonderpush.com; img-src 'self' https://cdn.by.wonderpush.com https://agents-intervention-prod-uploads.s3.fr-par.scw.cloud/ https://agents-intervention-preprod-uploads.s3.fr-par.scw.cloud https://agents-intervention-dev-uploads.s3.fr-par.scw.cloud/ *.jawg.io data: blob:; media-src 'self'; script-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ https://browser.sentry-cdn.com https://sentry.anct.cloud-ed.fr https://cdn.jsdelivr.net 'unsafe-inline' 'sha512-PCzxJx41FYPbeoSjBNxfsI0z3aCKkJM8hSTc7uq/Eu+CbjVItgz1fu2P/j9cK8RqUWti11F0gvf3n1W2icGUxA==' 'sha512-z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==' 'sha512-eSaY/d7tBOXiZ4weMYnwJMqdKygoI3iLOtyWxG9jo7N68XJRneVpJKwMw3GpqB7EUOKHL0vabjUKkFp9R4Jtag==' 'sha512-tX6w/3a9vDq9VhLZ4V7mb4hoy0hmMoBaSoCRpOSAzjZS7EbDBCgV90r+QwUgJ6hMugP2O5n/57RYxWwCrI4XIw=='; style-src 'self' https://cdn.by.wonderpush.com data:; upgrade-insecure-requests; worker-src 'self' *.wonderpush.com blob:",
       "x-content-type-options": "nosniff",
-      "x-frame-options": "SAMEORIGIN",
-      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "last-modified": "Wed, 02 Sep 2026 13:22:59 GMT",
-      "etag": "W/\"1788355379\"",
-      "x-generator": "Drupal 11 (https://www.drupal.org)",
-      "x-drupal-cache": "HIT",
-      "strict-transport-security": "max-age=31536000"
+      "x-frame-options": "DENY",
+      "x-envoy-upstream-service-time": "191",
+      "connection": "close",
+      "transfer-encoding": "chunked"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
-      "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "pass": true,
+      "result": "csp-implemented-with-unsafe-inline-in-style-src-only",
+      "scoreModifier": 0,
+      "data": {
+        "default-src": [
+          "'self'",
+          "https://cdn.by.wonderpush.com",
+          "https://matomo.incubateur.anct.gouv.fr/"
+        ],
+        "base-uri": [
+          "'self'"
+        ],
+        "connect-src": [
+          "'self'",
+          "*.sentry.io",
+          "*.wonderpush.com",
+          "https://data.geopf.fr/",
+          "https://matomo.incubateur.anct.gouv.fr/",
+          "https://nominatim.openstreetmap.org",
+          "https://recherche-entreprises.api.gouv.fr/"
+        ],
+        "font-src": [
+          "'self'",
+          "data:"
+        ],
+        "frame-src": [
+          "'self'",
+          "https://cdn.by.wonderpush.com",
+          "https://metabase.agentsenintervention.anct.gouv.fr/"
+        ],
+        "img-src": [
+          "'self'",
+          "*.jawg.io",
+          "blob:",
+          "data:",
+          "https://agents-intervention-dev-uploads.s3.fr-par.scw.cloud/",
+          "https://agents-intervention-preprod-uploads.s3.fr-par.scw.cloud",
+          "https://agents-intervention-prod-uploads.s3.fr-par.scw.cloud/",
+          "https://cdn.by.wonderpush.com"
+        ],
+        "media-src": [
+          "'self'"
+        ],
+        "script-src": [
+          "'self'",
+          "'sha512-esay/d7tboxiz4wemynwjmqdkygoi3ilotywxg9jo7n68xjrnevpjkwmw3gpqb7euokhl0vabjukkfp9r4jtag=='",
+          "'sha512-pczxjx41fypbeosjbnxfsi0z3ackkjm8hstc7uq/eu+cbjvitgz1fu2p/j9ck8rquwti11f0gvf3n1w2icguxa=='",
+          "'sha512-tx6w/3a9vdq9vhlz4v7mb4hoy0hmmobasocrposazjzs7ebdbcgv90r+qwugj6hmugp2o5n/57ryxwwcri4xiw=='",
+          "'sha512-z4phnx7vul3xvchq1m2ab9yg5aulvxxcg/spidns6c5h0ne8xyxysp+dgnkhfuwvy7kxvudbeoglodj6+sfapg=='",
+          "https://browser.sentry-cdn.com",
+          "https://cdn.by.wonderpush.com",
+          "https://cdn.jsdelivr.net",
+          "https://matomo.incubateur.anct.gouv.fr/",
+          "https://sentry.anct.cloud-ed.fr"
+        ],
+        "style-src": [
+          "'self'",
+          "data:",
+          "https://cdn.by.wonderpush.com"
+        ],
+        "upgrade-insecure-requests": [
+          "'none'"
+        ],
+        "worker-src": [
+          "'self'",
+          "*.wonderpush.com",
+          "blob:"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": false,
+        "defaultNone": false,
+        "insecureBaseUri": false,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": false,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -60,23 +135,22 @@
       "pass": true,
       "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://anct.gouv.fr/",
+      "destination": "https://agentsenintervention.anct.gouv.fr/",
       "redirects": true,
       "route": [
         "http://outline.incubateur.anct.gouv.fr/",
         "https://outline.incubateur.anct.gouv.fr/",
-        "https://incubateur.anct.gouv.fr/",
-        "https://anct.gouv.fr/"
+        "https://agentsenintervention.anct.gouv.fr/"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "no-referrer, strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
@@ -84,18 +158,23 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=31536000",
+      "data": "max-age=31536000; preload",
       "includeSubDomains": false,
       "maxAge": 31536000,
-      "preload": false,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "result": "sri-implemented-and-external-scripts-loaded-securely",
+      "scoreModifier": 5,
+      "data": {
+        "https://sentry.anct.cloud-ed.fr/js-sdk-loader/96751d8c404824fa5c2b032bc7f75236.min.js": {
+          "crossorigin": "anonymous",
+          "integrity": "sha512-3a7ALcw/A7sti/8S0HIn+YGsru5CNKkXMvGmSeSZMgURId/GNP24sbMDgefGhMIHKrRu9UFwcN+SnQDhLnhdmg=="
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
@@ -109,7 +188,7 @@
       "pass": true,
       "result": "x-frame-options-sameorigin-or-deny",
       "scoreModifier": 0,
-      "data": "SAMEORIGIN"
+      "data": "DENY"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
