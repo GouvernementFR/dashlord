@@ -1,36 +1,36 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D",
+    "grade": "F",
     "error": null,
-    "score": 30,
+    "score": 10,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
       "connection": "close",
       "content-length": "175",
       "server": "GitHub.com",
       "content-type": "text/html; charset=utf-8",
-      "last-modified": "Thu, 03 Sep 2026 13:45:47 GMT",
+      "last-modified": "Mon, 16 Nov 2026 15:09:45 GMT",
       "access-control-allow-origin": "*",
-      "etag": "W/\"6a997a0b-109\"",
-      "expires": "Sat, 05 Sep 2026 02:41:51 GMT",
+      "etag": "W/\"6afb1cb9-109\"",
+      "expires": "Sat, 19 Dec 2026 01:45:24 GMT",
       "cache-control": "max-age=600",
       "x-proxy-cache": "MISS",
-      "x-github-request-id": "1C30:384B50:33003D:3C0CE1:6A9B7F17",
-      "x-github-edge-region": "iad",
+      "x-github-request-id": "B656:178820:22875:305DB:6B25DF5C",
+      "x-github-edge-region": "westus2",
       "accept-ranges": "bytes",
       "age": "0",
-      "date": "Sat, 05 Sep 2026 02:31:51 GMT",
+      "date": "Sat, 19 Dec 2026 02:21:51 GMT",
       "via": "1.1 varnish",
-      "x-served-by": "cache-dfw-kdfw8210086-DFW",
-      "x-cache": "MISS",
+      "x-served-by": "cache-bfi-krnt7300050-BFI",
+      "x-cache": "HIT",
       "x-cache-hits": "0",
-      "x-timer": "S1788575512.841564,VS0,VE53",
+      "x-timer": "S1797646911.362803,VS0,VE91",
       "vary": "Accept-Encoding",
-      "x-fastly-request-id": "1da802f57a01e096cbefd57b2c76e07b19c2e03f"
+      "x-fastly-request-id": "1783bb48410031351219f387257a44349c6784cf"
     }
   },
   "tests": {
@@ -62,14 +62,13 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
-      "destination": "https://openfisca.org/",
-      "redirects": true,
+      "pass": false,
+      "result": "redirection-missing",
+      "scoreModifier": -20,
+      "destination": "http://openfisca.org/",
+      "redirects": false,
       "route": [
-        "http://openfisca.org/",
-        "https://openfisca.org/"
+        "http://openfisca.org/"
       ],
       "statusCode": 200
     },
