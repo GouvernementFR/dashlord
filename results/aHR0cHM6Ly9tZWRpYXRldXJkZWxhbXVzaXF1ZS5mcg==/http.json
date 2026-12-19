@@ -9,23 +9,23 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:31:51 GMT",
-      "content-type": "text/html; charset=UTF-8",
-      "cache-control": "max-age=600, public",
+      "date": "Thu, 17 Dec 2026 14:52:02 GMT",
+      "cache-control": "max-age=31536000, public",
+      "content-language": "fr",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
       "vary": "Cookie,Accept-Encoding",
-      "x-content-type-options": "nosniff",
-      "content-language": "fr",
-      "x-frame-options": "SAMEORIGIN",
-      "last-modified": "Fri, 04 Sep 2026 12:24:29 GMT",
-      "etag": "\"1788524669-gzip\"",
-      "age": "3057",
+      "cache-tags": "config:block_list config:domain.record.mdm_prd_cloud_culture_fr block_content:135 block_content:131 block_content:134 block_content:137 block_content:140 block_content:132 block_content:141 config:configurable_language_list block_content:133 block_content:142 block_content:136 block_content:138 block_content:139 node_view node:167 paragraph_view paragraph:773 config:paragraphs.settings media_view media:71 config:image.style.ds_image_paragraphe file:148 paragraph:867 config:filter.format.ds_html_restreint user:28 config:blockgroup.block_group_content.header_tools config:system.site config:domain.config.mdm_prd_cloud_culture_fr.system.site config:ds_base_configuration.clientsettings rendered http_response config:user.role.anonymous block_content_view config:system.menu.footer node:386 node:334 node:436 local_task config:system.menu.main node:384 node:385 node:311 node:312 node:313 node:314 node:315 node:316 node:317 node:318 node:319 node:320 node:321 node:322 node:323 node:324 node:325 node:326 node:327 node:328 node:329 node:330 node:374 node:99 node:89 node:98 node:97 node:178 node:101 node:93 node:92 node:90 node:100 node:124 node:130 node:237 node:77 node:140 node:141 node:123 node:105 node:142 node:143 node:144 node:106 node:107 node:108 node:145 node:146 node:147 node:109 node:110 node:111 node:149 node:150 node:112 node:114 node:115 node:116 node:151 node:153 node:117 paragraph:567",
+      "last-modified": "Thu, 17 Dec 2026 14:52:01 GMT",
+      "etag": "\"1797519121-gzip\"",
+      "content-type": "text/html; charset=utf-8",
+      "age": "127761",
       "x-cache": "HIT",
-      "x-cache-hits": "1",
+      "x-cache-hits": "87",
       "accept-ranges": "bytes",
-      "strict-transport-security": "max-age=31536000; includeSubDomains",
-      "x-forwarded-for": ";",
-      "x-cp-via": "C3-954e78e1-941c8628",
+      "strict-transport-security": "max-age=31536000",
+      "x-cp-via": "C2-a480946f-4af6e27a",
       "connection": "close",
       "transfer-encoding": "chunked"
     }
@@ -85,8 +85,8 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=31536000; includeSubDomains",
-      "includeSubDomains": true,
+      "data": "max-age=31536000",
+      "includeSubDomains": false,
       "maxAge": 31536000,
       "preload": false,
       "preloaded": false
@@ -97,11 +97,7 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://cdntag.tarteaucitron.io/load.js?domain=mdl.dev.cloud.culture.fr&uuid=cb6c31eaf0d65c6f8768c5734dd1a8df6bfd7780": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://web-dsfr-medias-prd.s3.gra.io.cloud.ovh.net/S3_PUBLIC_FOLDER/languages/fr_Oaxokvt7nmgynAJDUvojdJCoexSLKwZi501PbZRZzbU.js?VersionId=1757434720.058852?tkmnwi": {
+        "https://cdntag.tarteaucitron.io/load.js?domain=mediateurdelamusique.fr&uuid=cb6c31eaf0d65c6f8768c5734dd1a8df6bfd7780": {
           "crossorigin": null,
           "integrity": null
         }
