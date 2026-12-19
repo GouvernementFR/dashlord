@@ -1,29 +1,32 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "B-",
     "error": null,
-    "score": 0,
+    "score": 65,
     "statusCode": 200,
-    "testsFailed": 6,
-    "testsPassed": 4,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:31:51 GMT",
+      "date": "Sat, 19 Dec 2026 02:21:30 GMT",
       "server": "Apache",
       "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
-      "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+      "cache-control": "no-store, no-cache, must-revalidate",
       "pragma": "no-cache",
       "set-cookie": [
-        "PHPSESSID=71nauhk85k2gep5dbvoh8nk064; path=/",
-        "user_key=6a9b7f173d33e; expires=Sat, 05-Sep-2026 03:31:51 GMT",
-        "user_identity=6a9b7f173d3ee; expires=Sun, 10-Aug-2031 02:31:51 GMT",
-        "SERVID=clusterID0; path=/"
+        "PHPSESSID=14027c1fd8032ca4f67d192758dc64fd; path=/; secure; HttpOnly; SameSite=Lax",
+        "user_key=6b25ea2ac3a58; expires=Sat, 19 Dec 2026 03:21:30 GMT; Max-Age=3600",
+        "user_identity=6b25ea2ac3a64; expires=Tue, 18 Jan 2028 02:21:30 GMT; Max-Age=34128000"
       ],
-      "vary": "Accept-Encoding,User-Agent",
-      "content-length": "8869",
-      "connection": "close",
-      "content-type": "text/html"
+      "strict-transport-security": "max-age=16000000",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "content-security-policy": "frame-ancestors 'self' https://admin.oniam.fr",
+      "vary": "X-FORWARDED-PROTO,Accept-Encoding,User-Agent",
+      "content-length": "9705",
+      "content-type": "text/html; charset=UTF-8",
+      "connection": "close"
     }
   },
   "tests": {
@@ -33,14 +36,18 @@
       "result": "csp-implemented-with-unsafe-inline",
       "scoreModifier": -20,
       "data": {
+        "frame-ancestors": [
+          "'self'",
+          "https://admin.oniam.fr"
+        ],
         "upgrade-insecure-requests": [
           "'none'"
         ]
       },
-      "http": false,
+      "http": true,
       "meta": true,
       "policy": {
-        "antiClickjacking": false,
+        "antiClickjacking": true,
         "defaultNone": false,
         "insecureBaseUri": true,
         "insecureFormAction": true,
@@ -52,33 +59,33 @@
         "unsafeInlineStyle": true,
         "unsafeObjects": true
       },
-      "numPolicies": 1
+      "numPolicies": 2
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": false,
-      "result": "cookies-session-without-secure-flag",
-      "scoreModifier": -40,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
-        "SERVID": {
-          "domain": "www.oniam.fr",
-          "path": "/",
-          "port": null
-        },
         "PHPSESSID": {
           "domain": "www.oniam.fr",
+          "httponly": true,
           "path": "/",
-          "port": null
+          "port": null,
+          "samesite": "lax",
+          "secure": true
         },
         "user_key": {
           "domain": "www.oniam.fr",
-          "expires": "2026-09-05T03:31:51.000Z",
+          "expires": "2026-12-19T03:21:30.000Z",
+          "max-age": 3600,
           "path": "/",
           "port": null
         },
         "user_identity": {
           "domain": "www.oniam.fr",
-          "expires": "2031-08-10T02:31:51.000Z",
+          "expires": "2028-01-18T02:21:30.000Z",
+          "max-age": 34128000,
           "path": "/",
           "port": null
         }
@@ -94,14 +101,13 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": true,
-      "result": "redirection-to-https",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
       "destination": "https://www.oniam.fr/",
       "redirects": true,
       "route": [
         "http://oniam.fr/",
-        "https://oniam.fr/",
         "https://www.oniam.fr/"
       ],
       "statusCode": 200
@@ -109,20 +115,20 @@
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=16000000",
       "includeSubDomains": false,
-      "maxAge": null,
+      "maxAge": 16000000,
       "preload": false,
       "preloaded": false
     },
@@ -148,16 +154,16 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
+      "pass": true,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
       "data": null
     },
     "cross-origin-resource-policy": {
