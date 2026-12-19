@@ -9,26 +9,27 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 04 Sep 2026 21:30:42 GMT",
+      "date": "Fri, 18 Dec 2026 22:31:55 GMT",
       "cache-control": "max-age=2764800, public",
       "x-drupal-dynamic-cache": "MISS",
       "content-language": "fr",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
-      "x-drupal-cache-tags": "block_view config:block.block.map_professions config:block.block.office_request_list config:block.block.office_request_types config:block.block.opm_theme_branding config:block.block.opm_theme_breadcrumbs config:block.block.opm_theme_content config:block.block.opm_theme_footer config:block.block.opm_theme_help config:block.block.opm_theme_local_actions config:block.block.opm_theme_local_tasks config:block.block.opm_theme_main_menu config:block.block.opm_theme_messages config:block.block.opm_theme_page_title config:block.block.tabsdocuments config:block.block.user_menu config:block.block.views_block__news_block_1 config:block.block.views_block__news_block_2 config:block_list config:field.storage.node.body config:filter.format.full_html config:system.menu.account config:system.menu.footer config:system.menu.main config:system.site config:user.role.anonymous config:user.settings config:views.view.news http_response local_task node:1 node:2 node:2076114 node:2369905 node:2375576 node:2382964 node:2387289 node:2431997 node:2488361 node:2506781 node:2521354 node:2540249 node:3 node:4 node:5 node:6 node:7 node:8 node_list node_view rendered user:1",
+      "x-drupal-cache-tags": "block_view config:block.block.map_professions config:block.block.office_request_list config:block.block.office_request_types config:block.block.opm_theme_branding config:block.block.opm_theme_breadcrumbs config:block.block.opm_theme_content config:block.block.opm_theme_footer config:block.block.opm_theme_help config:block.block.opm_theme_local_actions config:block.block.opm_theme_local_tasks config:block.block.opm_theme_main_menu config:block.block.opm_theme_messages config:block.block.opm_theme_page_title config:block.block.tabsdocuments config:block.block.user_menu config:block.block.views_block__news_block_1 config:block.block.views_block__news_block_2 config:block_list config:field.storage.node.body config:filter.format.basic_html config:filter.format.full_html config:system.menu.account config:system.menu.footer config:system.menu.main config:system.site config:user.role.anonymous config:user.settings config:views.view.news http_response local_task node:1 node:2 node:2076114 node:2369905 node:2375576 node:2382964 node:2387289 node:2431997 node:2488361 node:2506781 node:2521354 node:2566284 node:3 node:4 node:5 node:6 node:7 node:8 node_list node_view rendered user:1",
       "x-drupal-cache-contexts": "cookies:big_pipe_nojs languages:language_content languages:language_interface route session.exists theme timezone url.path url.query_args:_wrapper_format url.site user.node_grants:view user.permissions user.roles",
       "x-drupal-cache-max-age": "-1 (Permanent)",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
       "vary": "Cookie",
       "content-security-policy": "report-uri /report-csp-violation",
       "x-drupal-cache": "HIT",
-      "content-length": "30491",
+      "content-length": "24558",
       "content-type": "text/html; charset=UTF-8",
-      "connection": "close",
       "set-cookie": [
-        "mj_rsid=!hWtjmfd2ObIYs9YnjcbxOu7xFfIXgWV+f9z0YxOYXA2bi6dXBdgVX3wS0YOz3xreMDWLnYzvN0Nge6U=; path=/; Httponly",
-        "TS01adc431=01a6efdead1a344cbeb6c8c718757cab7c1082f02be68a970ec6b56399cf4540754f7cd0425337d3e0060c36b6e4d7efbb83f89b940a0a4838a52760fe912dec6f24cbb55f; Path=/; Domain=.opm.justice.gouv.fr"
-      ]
+        "ROUTEID=.route2; path=/; Domain=.justice.gouv.fr; max-age=3600",
+        "mj_rsid=!5AjOwhGcvRs+tPCp8qyQnwhQj1hMIPZhnynsvNCi6zmdNZP4ILxfelRlh46m5i511ifQ0Z2JP232C6M=; path=/; Httponly",
+        "TS01adc431=0168d7f161238e2bd7f1f67c0a8b13459183db7f4b604779b5b011e0107fe21126edc3e15a555321770e62d9ebfa441b5e16b61dd084ec5890a9148c0846ddbfbb033d73841d934f16d422c19f2bb5f6ad648da271; Path=/; Domain=.opm.justice.gouv.fr"
+      ],
+      "connection": "close"
     }
   },
   "tests": {
@@ -65,6 +66,12 @@
       "result": "cookies-without-secure-flag",
       "scoreModifier": -20,
       "data": {
+        "ROUTEID": {
+          "domain": "justice.gouv.fr",
+          "max-age": 3600,
+          "path": "/",
+          "port": null
+        },
         "mj_rsid": {
           "domain": "opm.justice.gouv.fr",
           "httponly": true,
