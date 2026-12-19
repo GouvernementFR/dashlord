@@ -1,22 +1,17 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "D",
     "error": null,
-    "score": 0,
-    "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "score": 30,
+    "statusCode": 403,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:32:03 GMT",
-      "set-cookie": [
-        "BWFSESSID_JERQX7SIEVPUAO72SQSTMIDYN4=4NPOEUD3E6TGDHUS7UTSX5O7KJWZGOWA0H4DQZV5BUD2PFKCKOLIAVP5UWVCNLO7CLT7JRC4XDMOFGULHUMFETADSQPICRYATJ6UHERAB66GCW5ZBLNQNBK4UYRZO34WXWJPYTDPHGYHMAQAH5QFSY5AR32ROH67QJ2KNYHON4XFKHNRI7HP7IR5VNFU2AEKGWPR777MY6ECYIRVST575ICXGDY2TBIXG7SQNC5BOGBDQMJRFLZ57QVHWWNZ5HM3CXZ4MBPDWY3ZFHM3CWE3JMCZGKPZ7CEKHUOEXIAYX2LQYGPZAKB6FGSUJJQJ72J2AVMBNSYSR5EKHWTQ=; Secure"
-      ],
+      "date": "Sat, 19 Dec 2026 02:22:55 GMT",
       "content-type": "text/html",
-      "content-length": "968",
-      "cache-control": "private, max-age=0",
-      "pragma": "no-cache",
+      "content-length": "499",
       "connection": "close"
     }
   },
@@ -34,17 +29,10 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": false,
-      "result": "cookies-session-without-httponly-flag",
-      "scoreModifier": -30,
-      "data": {
-        "BWFSESSID_JERQX7SIEVPUAO72SQSTMIDYN4": {
-          "domain": "oceane-organisme.dsac.aviation-civile.gouv.fr",
-          "path": "/",
-          "port": null,
-          "secure": true
-        }
-      },
+      "pass": true,
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
