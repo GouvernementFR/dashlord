@@ -9,16 +9,16 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:33:00 GMT",
+      "date": "Sat, 19 Dec 2026 02:22:31 GMT",
       "server": "MSAWS",
       "set-cookie": [
-        "JSESSIONID_LFP=C6D009514F09AF2698D29DBAC7ABA261.c59slfp23; Path=/; HttpOnly",
+        "JSESSIONID_LFP=5FE0FBA1BA92C6B7855562E66B6767A0.c59slfp23; Path=/; HttpOnly",
         "ORIGINE=71; path=/",
         "SITE_COURANT=021; path=/",
-        "JetonCA=90dfd57d1151f840d7cde1ef2c9652027aad2c22b43cb75166761da5ce130cfa730d1932eca4dbb6f98451665d7b20aa1835bf28490216aa45468d824d60b323421555268e8056809e275d17b4e2be90585a11c3bb928b37d6c8363873f3aa0a01280a4ed94f4a8e892b535a26a9ba6257e73d8364d6c706f1277058502f30a34c886e58bc89fb0b_376041784ba421b8e4a4aaf641000370; Path=/; Secure; HttpOnly",
-        "PERSONNALISATION=\"MDA=\"; Version=1; Path=/; Secure; HttpOnly",
         "ANONYME=Y29kZURlcHQ9MDB8dXJsT3JpZ2luZT1odHRwOi8vbXNhLmZy; Path=/; Secure; HttpOnly",
-        "GUEST_LANGUAGE_ID=fr_FR; Expires=Sun, 05-Sep-2027 02:33:00 GMT; Path=/; HttpOnly"
+        "JetonCA=90dfd57d1151f8408865352fd65327a1fa1bc394aa04f4ed66761da5ce130cfa730d1932eca4dbb6f98451665d7b20aa1835bf28490216aa45468d824d60b323421555268e8056809e275d17b4e2be90585a11c3bb928b37d6c8363873f3aa0aa64510107769ad4b36110589dd36e7adfbc2890e7f9d20357c404b11e78f04797ab4bbbec911c232_cbcb200be56b6b79af103c61c0a65ca3; Path=/; Secure; HttpOnly",
+        "PERSONNALISATION=\"MDA=\"; Version=1; Path=/; Secure; HttpOnly",
+        "GUEST_LANGUAGE_ID=fr_FR; Expires=Sun, 19-Dec-2027 02:22:31 GMT; Path=/; HttpOnly"
       ],
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, no-cache, no-store, must-revalidate",
@@ -68,6 +68,13 @@
           "path": "/",
           "port": null
         },
+        "ANONYME": {
+          "domain": "www.msa.fr",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "secure": true
+        },
         "JetonCA": {
           "domain": "www.msa.fr",
           "httponly": true,
@@ -82,16 +89,9 @@
           "port": null,
           "secure": true
         },
-        "ANONYME": {
-          "domain": "www.msa.fr",
-          "httponly": true,
-          "path": "/",
-          "port": null,
-          "secure": true
-        },
         "GUEST_LANGUAGE_ID": {
           "domain": "www.msa.fr",
-          "expires": "2027-09-05T02:33:00.000Z",
+          "expires": "2027-12-19T02:22:31.000Z",
           "httponly": true,
           "path": "/",
           "port": null
