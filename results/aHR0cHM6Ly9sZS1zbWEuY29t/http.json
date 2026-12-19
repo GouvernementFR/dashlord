@@ -9,25 +9,25 @@
     "testsPassed": 4,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 03 Sep 2026 02:38:29 GMT",
+      "date": "Sat, 19 Dec 2026 02:21:44 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
       "server": "cloudflare",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
       "vary": "Accept-Encoding",
       "expires": "Wed, 17 Aug 2005 00:00:00 GMT",
       "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
       "pragma": "no-cache",
       "set-cookie": [
-        "499d78c1f8f53bc2bddbbb5acef5544b=13de9f9c3950294a84e5efe22e18949a; path=/; domain=le-sma.com; HttpOnly",
-        "celeo_w_id=rBAAC2qY3aUjDR8oBQL2Ag==; path=/"
+        "499d78c1f8f53bc2bddbbb5acef5544b=b78d5252dd0c4d89bb05d4ebfe0e95ce; path=/; domain=le-sma.com; HttpOnly",
+        "celeo_w_id=rBAAC2sl6jilFx7gBS/mAg==; path=/"
       ],
-      "last-modified": "Thu, 03 Sep 2026 02:38:29 GMT",
-      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "last-modified": "Sat, 19 Dec 2026 02:21:44 GMT",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=t7y%2BgSv8gvfTYe8y6kwiTwkZvY4aAcM6Cv6F%2B42yd7vA6QRVm%2F8K67CsDisuJXFbnUwk0MjWvxS77g%2FH4EouNZ7R9%2BSS5w3zNuUvQLSr1OwZGPdV3xPya%2F5ghKuI\"}]}",
       "cf-cache-status": "DYNAMIC",
-      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=877",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=g%2Bq4s4pxajt2zr%2B27Njsa82tqWKBf4iDSjWRzcNjU54m9X%2FO56w764diKW0Tdv%2B5Odu8oPuGUawutO2S3%2B3t1IDSwPCMPByYNSG2r06PA%2FEeFnODv6a3CQYIQGRi\"}]}",
-      "cf-ray": "a35160e719deeb5d-ORD",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=51,cfOrigin;dur=918",
+      "cf-ray": "a6c2ef7bec61acea-MSP",
       "alt-svc": "h3=\":443\"; ma=86400"
     }
   },
@@ -117,9 +117,9 @@
           "crossorigin": null,
           "integrity": null
         },
-        "https://static.cloudflareinsights.com/beacon.min.js/v3d52b47920f24c319d37e2661827c42b1787588026925": {
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
           "crossorigin": "anonymous",
-          "integrity": "sha512-d9sL6GJLXn6fInD1+TVXhTcQOsmxeHfmHAvwGDIxp5TO+uo1fiWW7mHomMj4MLRlCsJDTqXzWLHJFFlPCEIj/A=="
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
         }
       }
     },
