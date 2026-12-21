@@ -1,16 +1,18 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "C",
     "error": null,
-    "score": 10,
+    "score": 50,
     "statusCode": 403,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 07 Sep 2026 02:31:59 GMT",
+      "date": "Mon, 21 Dec 2026 02:26:10 GMT",
       "server": "Apache",
+      "cache-control": "no-cache, no-store, must-revalidate",
+      "content-security-policy": "frame-ancestors 'self' https://acteurs.lagrandeequipe.fr https://anct.gouv.fr;",
       "content-length": "199",
       "connection": "close",
       "content-type": "text/html; charset=iso-8859-1"
@@ -20,13 +22,31 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-inline",
+      "scoreModifier": -20,
+      "data": {
+        "frame-ancestors": [
+          "'self'",
+          "https://acteurs.lagrandeequipe.fr",
+          "https://anct.gouv.fr"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": true,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": true,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": true
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -46,12 +66,14 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": false,
-      "result": "redirection-missing",
-      "scoreModifier": -20,
-      "destination": "http://periurbain.cget.gouv.fr/",
-      "redirects": false,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
+      "destination": "https://anct.gouv.fr/ressources/cartotheque",
+      "redirects": true,
       "route": [
-        "http://periurbain.cget.gouv.fr/"
+        "http://periurbain.cget.gouv.fr/",
+        "https://cartotheque.anct.gouv.fr/",
+        "https://anct.gouv.fr/ressources/cartotheque"
       ],
       "statusCode": 200
     },
@@ -91,9 +113,9 @@
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
+      "pass": true,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
       "data": null
     },
     "cross-origin-resource-policy": {
