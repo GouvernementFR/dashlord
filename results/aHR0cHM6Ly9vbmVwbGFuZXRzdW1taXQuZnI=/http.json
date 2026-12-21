@@ -9,35 +9,32 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:32:05 GMT",
-      "content-type": "text/html; charset=UTF-8",
-      "content-language": "fr",
-      "etag": "W/\"1787786509\"",
-      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "last-modified": "Wed, 26 Aug 2026 23:21:49 GMT",
-      "traceresponse": "00-18cfac9eac1816e4544da1dd7099f877-3275639c1bdf8830-01",
+      "date": "Mon, 21 Dec 2026 02:05:15 GMT",
+      "service-state": "online",
       "x-content-type-options": "nosniff",
-      "x-debug-info": "eyJyZXRyaWVzIjowfQ==",
-      "x-drupal-dynamic-cache": "MISS",
-      "x-frame-options": "SAMEORIGIN",
-      "x-platform-cluster": "xeo3guow7t4hu-main-bvxea6i",
-      "x-platform-processor": "j22p7bgt3pcveupqobbsyr5lli",
-      "x-platform-router": "5xvfsjwccqqwakctyhhwi7ew3m",
-      "accept-ranges": "bytes",
-      "age": "738151",
-      "x-served-by": "cache-par-lfpg1960064-PAR",
-      "x-cache": "HIT",
-      "x-cache-hits": "0",
+      "referrer-policy": "same-origin",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https:; connect-src 'self' https:; object-src 'none'; frame-src 'self' https:; img-src 'self' https: data:; frame-ancestors 'self' https://*.diplomatie.gouv.fr; style-src 'self' 'unsafe-inline' https://*.ttwstatic.com; font-src 'self' data:;",
+      "access-control-allow-methods": "GET, POST, HEAD",
+      "access-control-allow-headers": "DNT,User-Agent, X-Requested-With, If-Modified-Since, Cache-Control, Content-Type, Range",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "x-xss-protection": "1; mode=block",
+      "permissions-policy": "camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+      "cache-control": "max-age=1800, public",
+      "content-language": "fr",
+      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+      "last-modified": "Mon, 21 Dec 2026 02:05:15 GMT",
+      "etag": "\"1797818715-gzip\"",
       "vary": "Cookie,Accept-Encoding",
-      "cache-control": "no-store, no-cache, must-revalidate, max-age=0",
-      "x-dns-prefetch-control": "off",
-      "permissions-policy": "accelerometer=(), ambient-light-sensor=(), attribution-reporting=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), compute-pressure=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), otp-credentials=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), storage-access=(), usb=(), web-share=(), window-management=(), xr-spatial-tracking=(), aria-notify=(), captured-surface-control=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), on-device-speech-recognition=(), summarizer=(), wildcards=(), private-state-token-issuance=(), private-state-token-redemption=(), ch-ua-high-entropy-values=(), gamepad=(), local-network=(), local-network-access=(), loopback-network=(), interest-cohort=()",
-      "referrer-policy": "strict-origin-when-cross-origin",
-      "content-security-policy": "object-src 'none'; form-action 'self'; frame-ancestors 'self';",
-      "alt-svc": "h3=\":443\"; ma=86400",
-      "strict-transport-security": "max-age=63072000",
-      "transfer-encoding": "chunked",
-      "connection": "close"
+      "content-type": "text/html; charset=utf-8",
+      "x-url": "/fr/le-ministere-en-action/contribuer-a-une-mondialisation-durable-et-equilibree/repondre-a-l-urgence-de-la-crise-climatique-et-environnementale/la-lutte-contre-le-changement-climatique/le-mouvement-one-planet",
+      "age": "1228",
+      "accept-ranges": "bytes",
+      "x-frame-options": "SAMEORIGIN",
+      "content-length": "14407",
+      "connection": "close",
+      "set-cookie": [
+        "TS01b99713=01c34d53745f2e7c0aa31a5a53fb38bba44d092f90c05b11421da6bd7a44208214fc5df776fc8aed2a5398773d73c2370f7da20295; Path=/; Domain=.www.diplomatie.gouv.fr"
+      ]
     }
   },
   "tests": {
@@ -47,14 +44,42 @@
       "result": "csp-implemented-with-unsafe-inline",
       "scoreModifier": -20,
       "data": {
+        "default-src": [
+          "'self'"
+        ],
+        "script-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "https:"
+        ],
+        "connect-src": [
+          "'self'",
+          "https:"
+        ],
         "object-src": [
           "'none'"
         ],
-        "form-action": [
-          "'self'"
+        "frame-src": [
+          "'self'",
+          "https:"
+        ],
+        "img-src": [
+          "'self'",
+          "data:",
+          "https:"
         ],
         "frame-ancestors": [
-          "'self'"
+          "'self'",
+          "https://*.diplomatie.gouv.fr"
+        ],
+        "style-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "https://*.ttwstatic.com"
+        ],
+        "font-src": [
+          "'self'",
+          "data:"
         ]
       },
       "http": true,
@@ -63,7 +88,7 @@
         "antiClickjacking": true,
         "defaultNone": false,
         "insecureBaseUri": true,
-        "insecureFormAction": false,
+        "insecureFormAction": true,
         "insecureSchemeActive": false,
         "insecureSchemePassive": false,
         "strictDynamic": false,
@@ -76,10 +101,16 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
+      "data": {
+        "TS01b99713": {
+          "domain": "www.diplomatie.gouv.fr",
+          "path": "/",
+          "port": null
+        }
+      },
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -94,11 +125,12 @@
       "pass": true,
       "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://oneplanetsummit.fr/",
+      "destination": "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/contribuer-a-une-mondialisation-durable-et-equilibree/repondre-a-l-urgence-de-la-crise-climatique-et-environnementale/la-lutte-contre-le-changement-climatique/le-mouvement-one-planet",
       "redirects": true,
       "route": [
         "http://oneplanetsummit.fr/",
-        "https://oneplanetsummit.fr/"
+        "https://oneplanetsummit.fr/",
+        "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/contribuer-a-une-mondialisation-durable-et-equilibree/repondre-a-l-urgence-de-la-crise-climatique-et-environnementale/la-lutte-contre-le-changement-climatique/le-mouvement-one-planet"
       ],
       "statusCode": 200
     },
@@ -107,7 +139,7 @@
       "pass": true,
       "result": "referrer-policy-private",
       "scoreModifier": 5,
-      "data": "strict-origin-when-cross-origin",
+      "data": "same-origin",
       "http": true,
       "meta": false
     },
@@ -116,23 +148,18 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=63072000",
-      "includeSubDomains": false,
-      "maxAge": 63072000,
-      "preload": false,
+      "data": "max-age=31536000; includeSubDomains; preload",
+      "includeSubDomains": true,
+      "maxAge": 31536000,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
-      "scoreModifier": -5,
-      "data": {
-        "https://public.message-business.com/Javascript/jquery-1.12.4.min.js?v=20171012": {
-          "crossorigin": null,
-          "integrity": null
-        }
-      }
+      "pass": true,
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "scoreModifier": 0,
+      "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
