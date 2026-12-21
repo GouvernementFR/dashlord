@@ -1,51 +1,165 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "B-",
     "error": null,
-    "score": 5,
+    "score": 65,
     "statusCode": 200,
     "testsFailed": 3,
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:33:33 GMT",
-      "server": "Apache/2.4.67 (Debian)",
-      "cache-control": "max-age=1800, public",
-      "x-drupal-dynamic-cache": "MISS",
-      "x-ua-compatible": "IE=edge",
-      "content-language": "fr",
+      "cache-control": "no-store, no-cache",
+      "pragma": "no-cache",
+      "content-type": "text/html; charset=utf-8",
+      "expires": "-1",
+      "vary": "Accept-Encoding",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
       "x-content-type-options": "nosniff",
-      "x-frame-options": "SAMEORIGIN",
-      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "last-modified": "Fri, 04 Sep 2026 08:00:04 GMT",
-      "etag": "\"1788508804-gzip\"",
-      "vary": "Cookie,Accept-Encoding",
-      "x-generator": "Drupal 9 (https://www.drupal.org)",
-      "x-drupal-cache": "HIT",
+      "x-frame-options": "DENY",
+      "cross-origin-opener-policy-report-only": "same-origin; report-to=\"coop-endpoint\"",
+      "reporting-endpoints": "coop-endpoint=\"https://coop.msauth.net:443/api/coopReport?client_type=web-none&client_id=4d2884a3-4be5-4038-b673-a49c0cc0b117&correlation_id=9b8205e1-01a7-4b2b-909c-c015d7117d83\"",
+      "link": "<https://aadcdn.msauth.net>; rel=preconnect; crossorigin, <https://aadcdn.msauth.net>; rel=preconnect; crossorigin,<https://aadcdn.msauth.net>; rel=dns-prefetch, <https://aadcdn.msauth.net>; rel=preconnect; crossorigin,<https://aadcdn.msauth.net>; rel=dns-prefetch,<https://aadcdn.msftauth.net>; rel=dns-prefetch",
+      "x-dns-prefetch-control": "on",
+      "p3p": "CP=\"DSP CUR OTPi IND OTRi ONL FIN\"",
+      "x-ms-request-id": "322bbb82-b78c-4353-82d4-09ec7ca50000",
+      "x-ms-ests-server": "2.1.25901.4 - FRC ProdSlices",
+      "x-ms-srs": "1.P",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "content-security-policy": "object-src 'none'; base-uri 'self'; script-src 'self' 'nonce-dOe6HIENVsoUhJ8pzYp4WA' 'unsafe-inline' 'unsafe-eval' https://*.msauth.net https://*.msftauth.net https://*.msftauthimages.net https://*.msauthimages.net https://*.msidentity.com https://*.microsoftonline-p.com https://*.microsoftazuread-sso.com https://*.azureedge.net https://*.outlook.com https://*.office.com https://*.office365.com https://*.microsoft.com https://*.bing.com 'report-sample'; report-uri https://cspv2.core.microsoft/report/7290fd99-e070-4ee6-abdf-b2158190ceff/ESTS-UX-All",
+      "x-xss-protection": "0",
+      "set-cookie": [
+        "buid=1.AXQAuOPzYVKbOkOk68ZzNM5U1aOEKE3lSzhAtnOknAzAsRcAAAB0AA.BgABGgEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzAwAAAAAAG8hcGlM0UMvad4k0ItAjBXsnNsKRU6yMxtKvetmWn0s0KgVbd30rxFNXHOTQxTnlf8F5mJlGXZJYFc75tup73XiyG4XbNF1jUF8xY9wMY-EmQAw9AFgOx_k9SYEfyrhZKTxfYN5Flry9x034s7J478Eiilqvp3Gch-4xoaimkQDzWenzGb4scPPfDJc-mZ1vhnsJzh3B5bS90HPkKtpkWJjpkD3JUQm_ulUbNM9DZVtYLMbADTNfuoHSZfkdz8HxImVSXmQeui_vH3h9luHQrelF7xyFkUGQtabwGdPcjKNfxB-0wczxHy2M3OCGYTQKwcxvvxfQ6pgG6mH89GRBqH5Tnqtb30SAGhg0E_txHqFevDupkzxSh6tytclDEViuz-UkM-nU64zrma-gdghMUQUAzBJ6PEaZuOa4Pa-NmGudK-cmlodRms2neb0zWUDPY-JYrQxaoPPwktsipJg40oJaHzBLHh8KjDK4kIkpbLa2tT0NQfxLEj-7OGNrQN3cpKQGBB7k2T1y9D29wzt7kc5ZbF9sG5pF05fdefHnE6i0jOUM4g_LPveDpPc2iGWLWj7JGLdcBv6-WiJC0RfVgZ2Ne2hzSnH9s-uQWeYt7ypwEpT3RWs24h2e2UOt6q5SRTymeWWyDSSVbNs2Xmz9X6HvK0UpgWdKPU9jodH7W7ggAA; expires=Wed, 20-Jan-2027 02:26:17 GMT; path=/; secure; HttpOnly; SameSite=None",
+        "esctx=PBgABBwEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAAjzJMzoFhwt9usO1A0c3pvps94dbXOvyBq8pfdPAykpnCVzrrvOeDLKiSM87Vshj428n_9egXsB0Nqd_fprR38PPq5TE9sY7qunUcua440sNvBq0g6jx9pUoTKa4JXn_Qkae1CpGk4KpeNtQFVpOFtplieQbzuxQvg5pbXG2cERO37lpJme5r58_1MleP7-oh97HytvQk_BBzWl_pimk_-9AFKNnrCs0Wd2qsLHW35zqnxZYhb3-jUkiEMY8U9EyyW827SEZtcgVC3bADWUr-O2zuDamKSUNkfo84ZokdgEhBKcbVzhD-c5HQxA2RW35Iikmo569nvVmNlJYkdMnt51dzLobNcNNbcQhP1Ang1kYCi1UrW7RqYp0-mEj_l9aqoWByqgpYr6c6qxu1HpaL5-nIW8HP48gN99CucA_fsakgyDME5Nd67rAjk09rWSdOLikCQwba0a-KfaB0553F-Xvm6v7NWN2Oi-EMs6EAKlhJ0WiaBfMZ7QMyIJihN9DwuqUbHt1QCPiqEdWMKBqPz-Q99WRGoimE8yfJ5LmTq3YDRJAp41GmsceHLdH5HW2-_vVcocEH0Kz3NuigmUqVov8ueEZKKiCEdST6d0Ee1E5LXwKzLMYVidaN5uTxeQfHHlUV7dNF5iY6Tahf6pIy6MRE5AvOZri9GG2Nc7op9bnsb_1okdHWatjIslPNjHXz3HopH2WCKrHVkvvwGMtiePcUiSmqVItw7s6FvDsszGogAA; domain=.login.microsoftonline.com; path=/; secure; HttpOnly; SameSite=None",
+        "esctx-GO68vE7Vks0=BgABCQEAAAAzF5YPKPwSTqC8XzWCiRLNRXZvU3RzQXJ0aWZhY3RzDQAAAAAApePv653NsoGuK0mKquXcLzWxqKITII0yUjE6QYseqwSKzpG2Z9Rs1j0FJhy8wiwSU0X40_2aumqV0XLQBAwmiuLtE90N-aUOce4B4JtROBLCpy9P58Ic2Kzoo5rb8ssi4BJq8kIOsJTGKJ6Xp8LuunxGLrLUjaEzN-tSz7JYPzgzgY-7omiMCGemwZNKpgCs26MEBya5pu2PzxFw2xWDZcDyphcMvcqkWHrccaiUJ61ZPjYMA0DSZY-6J2Tkh_XiTBhi0hmhSBSGnxQ__HCIogvExqph3kOVoyWdd5hDXowrXivjr6Yyq3XM_eFUdiYFMcTIzqRwce1UDF19Afl_5Z-MQb95lkXwFfiI94Z5gaK8laXuUhoDtjRb-7pzn6PUeGrkhQbxz1VaYXSMIakzvKZaaGywZjyStGqxEbF-qfeq8_VXXQ9wG8UIKuebwyvWsH_nCSYXGQQf7JJ-zb9OOJW6VXDb5zi3tu-Vmwvmv8Bxk5TvI1ut5z75efkwZ6s5gkNz-LqGeQoUlSR18NoHmk-6dWerC203brqIY7tNYY9F54Hlh0jKiGU3XP8qQPucdi0krOj_i_8EwZX14MLrG4A5OlSSZn05kLIg7fjTOjSkoOsjs1EMQv6QuwkpEyfcuOXIfaKtcqaZOKhlSIrkG2TbcIrLl2pwBUdH6GEwjC1IJH3u301izCpU3UQcr1MPIAA; domain=.login.microsoftonline.com; expires=Mon, 21-Dec-2026 02:51:17 GMT; path=/; secure; HttpOnly; SameSite=None",
+        "fpc=Ar4Sv-4d9TBLoH8mlUMgsfkzPaGgAQAAAEiFuuIOAAAA; expires=Wed, 20-Jan-2027 02:26:17 GMT; path=/; secure; HttpOnly; SameSite=None",
+        "x-ms-gateway-slice=estsfd; path=/; secure; samesite=none; httponly",
+        "stsservicecookie=estsfd; path=/; secure; samesite=none; httponly"
+      ],
+      "date": "Mon, 21 Dec 2026 02:26:16 GMT",
       "connection": "close",
-      "transfer-encoding": "chunked",
-      "content-type": "text/html; charset=UTF-8"
+      "content-length": "21387"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-eval",
+      "scoreModifier": -10,
+      "data": {
+        "object-src": [
+          "'none'"
+        ],
+        "base-uri": [
+          "'self'"
+        ],
+        "script-src": [
+          "'nonce-doe6hienvsouhj8pzyp4wa'",
+          "'report-sample'",
+          "'self'",
+          "'unsafe-eval'",
+          "https://*.azureedge.net",
+          "https://*.bing.com",
+          "https://*.microsoft.com",
+          "https://*.microsoftazuread-sso.com",
+          "https://*.microsoftonline-p.com",
+          "https://*.msauth.net",
+          "https://*.msauthimages.net",
+          "https://*.msftauth.net",
+          "https://*.msftauthimages.net",
+          "https://*.msidentity.com",
+          "https://*.office.com",
+          "https://*.office365.com",
+          "https://*.outlook.com"
+        ],
+        "report-uri": [
+          "https://cspv2.core.microsoft/report/7290fd99-e070-4ee6-abdf-b2158190ceff/ests-ux-all"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": false,
+        "defaultNone": false,
+        "insecureBaseUri": false,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": true,
+        "unsafeInline": false,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
+      "pass": false,
+      "result": "cookies-anticsrf-without-samesite-flag",
+      "scoreModifier": -20,
+      "data": {
+        "_oauth2_proxy_csrf": {
+          "domain": "mycs.centralesupelec.fr",
+          "httponly": true,
+          "max-age": 900,
+          "path": "/",
+          "port": null,
+          "secure": true
+        },
+        "buid": {
+          "domain": "login.microsoftonline.com",
+          "expires": "2027-01-20T02:26:17.000Z",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        },
+        "esctx": {
+          "domain": "login.microsoftonline.com",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        },
+        "esctx-GO68vE7Vks0": {
+          "domain": "login.microsoftonline.com",
+          "expires": "2026-12-21T02:51:17.000Z",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        },
+        "fpc": {
+          "domain": "login.microsoftonline.com",
+          "expires": "2027-01-20T02:26:17.000Z",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        },
+        "x-ms-gateway-slice": {
+          "domain": "login.microsoftonline.com",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        },
+        "stsservicecookie": {
+          "domain": "login.microsoftonline.com",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        }
+      },
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -60,46 +174,47 @@
       "pass": true,
       "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://mycs.centralesupelec.fr/",
+      "destination": "https://login.microsoftonline.com/61f3e3b8-9b52-433a-a4eb-c67334ce54d5/oauth2/v2.0/authorize?approval_prompt=force&client_id=4d2884a3-4be5-4038-b673-a49c0cc0b117&code_challenge=yKiZFk7jiSWRpgCubpBM0U9vjzzklm5A1eWLb-CITUk&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fmycs.centralesupelec.fr%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=eV0hfVN4GAjaqf6tGCmpaRDA4Rpk1ahIrGgEP8ZHzqE%3Ahttps%253A%252F%252Fmycs.centralesupelec.fr%252F",
       "redirects": true,
       "route": [
         "http://mycs.centralesupelec.fr/",
-        "https://mycs.centralesupelec.fr/"
+        "https://mycs.centralesupelec.fr/",
+        "https://login.microsoftonline.com/61f3e3b8-9b52-433a-a4eb-c67334ce54d5/oauth2/v2.0/authorize?approval_prompt=force&client_id=4d2884a3-4be5-4038-b673-a49c0cc0b117&code_challenge=yKiZFk7jiSWRpgCubpBM0U9vjzzklm5A1eWLb-CITUk&code_challenge_method=S256&redirect_uri=https%3A%2F%2Fmycs.centralesupelec.fr%2Foauth2%2Fcallback&response_type=code&scope=openid+email+profile&state=eV0hfVN4GAjaqf6tGCmpaRDA4Rpk1ahIrGgEP8ZHzqE%3Ahttps%253A%252F%252Fmycs.centralesupelec.fr%252F"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=31536000; includeSubDomains",
+      "includeSubDomains": true,
+      "maxAge": 31536000,
       "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": false,
-      "result": "sri-not-implemented-and-external-scripts-not-loaded-securely",
-      "scoreModifier": -50,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
       "data": {
-        "https://www.googletagmanager.com/gtag/js?id=UA-51617378-33": {
-          "crossorigin": null,
-          "integrity": null
+        "https://aadcdn.msauth.net/shared/1.0/content/js/ConvergedLogin_PCore_EaUlbVYPYpzTuiu3EdJwZg2.js": {
+          "crossorigin": "anonymous",
+          "integrity": "sha384-xuBibLeINvjNpbtgjFVoDUsTYtYjpBC2yolvBI85GSbCOd79eqD4z/kYYdLf6DTA"
         },
-        "//openagenda.com/js/embed/oaPreviewWidget.js": {
-          "crossorigin": null,
+        "https://aadcdn.msauth.net/ests/2.1/content/cdnbundles/ux.converged.login.strings-en.min_w-jbnseywcagbdiajp22gq2.js": {
+          "crossorigin": "anonymous",
           "integrity": null
         }
       }
@@ -116,7 +231,7 @@
       "pass": true,
       "result": "x-frame-options-sameorigin-or-deny",
       "scoreModifier": 0,
-      "data": "SAMEORIGIN"
+      "data": "DENY"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
