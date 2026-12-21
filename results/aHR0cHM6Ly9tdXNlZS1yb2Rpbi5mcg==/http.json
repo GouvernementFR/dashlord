@@ -9,20 +9,22 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:33:38 GMT",
+      "date": "Mon, 21 Dec 2026 02:26:32 GMT",
       "server": "Apache",
-      "cache-control": "must-revalidate, no-cache, private",
+      "cache-control": "max-age=21600, public",
       "x-drupal-dynamic-cache": "UNCACHEABLE (poor cacheability)",
       "content-language": "fr",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "x-generator": "Drupal 10 (https://www.drupal.org)",
+      "vary": "Cookie,Accept-Encoding",
+      "x-generator": "Drupal 11 (https://www.drupal.org)",
       "upgrade": "h2,h2c",
       "connection": "Upgrade, close",
-      "vary": "Accept-Encoding",
+      "last-modified": "Mon, 21 Dec 2026 02:26:32 GMT",
+      "etag": "\"1797819992-gzip\"",
       "transfer-encoding": "chunked",
-      "content-type": "text/html; charset=UTF-8"
+      "content-type": "text/html; charset=utf-8"
     }
   },
   "tests": {
@@ -92,15 +94,15 @@
       "result": "sri-not-implemented-and-external-scripts-not-loaded-securely",
       "scoreModifier": -50,
       "data": {
-        "https://static.addtoany.com/menu/page.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
         "//cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js": {
           "crossorigin": null,
           "integrity": null
         },
         "//stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js": {
+          "crossorigin": null,
+          "integrity": null
+        },
+        "https://static.addtoany.com/menu/page.js": {
           "crossorigin": null,
           "integrity": null
         }
