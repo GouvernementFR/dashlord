@@ -9,29 +9,29 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:34:10 GMT",
-      "content-type": "text/html; charset=UTF-8",
+      "date": "Mon, 21 Dec 2026 02:25:56 GMT",
+      "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
       "server": "cloudflare",
-      "cache-control": "max-age=0, must-revalidate, public, s-maxage=69975",
-      "x-drupal-dynamic-cache": "MISS",
+      "cache-control": "max-age=0, must-revalidate, public, s-maxage=74460",
+      "x-drupal-dynamic-cache": "UNCACHEABLE (poor cacheability)",
       "content-language": "fr",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
-      "expires": "Sat, 05 Sep 2026 22:00:00 GMT",
-      "last-modified": "Sat, 05 Sep 2026 02:33:45 GMT",
+      "expires": "Mon, 21 Dec 2026 23:00:00 GMT",
+      "last-modified": "Mon, 21 Dec 2026 02:19:00 GMT",
       "cache-tags": "HIT",
-      "x-generator": "Drupal 10 (https://www.drupal.org)",
-      "content-security-policy": "object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: t.contentsquare.net contentsquare.com; worker-src 'self' blob:; base-uri 'self'; form-action 'self' https://www.mnhn.fr; frame-ancestors 'self' *.mnhn.fr; report-uri https://www.museedelhomme.fr/fr/report-uri/enforce",
+      "x-generator": "Drupal 11 (https://www.drupal.org)",
+      "content-security-policy": "object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: t.contentsquare.net contentsquare.com; worker-src 'self' blob:; base-uri 'self'; form-action 'self' https://www.mnhn.fr; frame-ancestors 'self' *.mnhn.fr",
       "x-drupal-cache": "MISS",
       "x-varnish-cacheable": "YES",
       "vary": "Cookie, Accept-Encoding",
-      "x-varnish": "10843961 13507195",
-      "age": "24",
+      "x-varnish": "557161969 570759519",
+      "age": "415",
       "via": "1.1 varnish (Varnish/7.1)",
       "cf-cache-status": "DYNAMIC",
-      "cf-ray": "a361d554aa17eb3a-SEA"
+      "cf-ray": "a6d3706108d4fef4-PDX"
     }
   },
   "tests": {
@@ -66,9 +66,6 @@
         "frame-ancestors": [
           "'self'",
           "*.mnhn.fr"
-        ],
-        "report-uri": [
-          "https://www.museedelhomme.fr/fr/report-uri/enforce"
         ]
       },
       "http": true,
@@ -96,7 +93,7 @@
       "data": {
         "__cf_bm": {
           "domain": "museedelhomme.fr",
-          "expires": "2026-09-05T03:04:09.000Z",
+          "expires": "2026-12-21T02:55:54.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
