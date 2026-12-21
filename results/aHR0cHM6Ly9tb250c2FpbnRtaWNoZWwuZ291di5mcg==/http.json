@@ -1,27 +1,23 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "D",
     "error": null,
-    "score": 10,
+    "score": 30,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sat, 05 Sep 2026 02:31:50 GMT",
+      "date": "Mon, 21 Dec 2026 02:25:10 GMT",
       "server": "Apache",
-      "x-powered-by": "PHP/7.4.33",
+      "x-powered-by": "PHP/8.4.29",
       "cache-control": "max-age=0, must-revalidate, private",
       "x-content-type-options": "nosniff",
       "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
-      "x-xss-protection": "1; mode=block",
-      "expires": "Sat, 05 Sep 2026 02:31:50 GMT",
-      "set-cookie": [
-        "hl=fr; expires=Sun, 05-Sep-2027 02:31:50 GMT; Max-Age=31536000; path=/; samesite=lax"
-      ],
+      "expires": "Mon, 21 Dec 2026 02:25:10 GMT",
       "vary": "Accept-Encoding",
-      "content-length": "21557",
+      "content-length": "21392",
       "connection": "close",
       "content-type": "text/html; charset=UTF-8"
     }
@@ -40,19 +36,10 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": false,
-      "result": "cookies-without-secure-flag",
-      "scoreModifier": -20,
-      "data": {
-        "hl": {
-          "domain": "montsaintmichel.gouv.fr",
-          "expires": "2027-09-05T02:31:50.000Z",
-          "max-age": 31536000,
-          "path": "/",
-          "port": null,
-          "samesite": "lax"
-        }
-      },
+      "pass": true,
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
