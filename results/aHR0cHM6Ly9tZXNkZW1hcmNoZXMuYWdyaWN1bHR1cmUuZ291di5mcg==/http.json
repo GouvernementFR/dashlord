@@ -1,49 +1,56 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C-",
+    "grade": "B",
     "error": null,
-    "score": 45,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "server": "nginx",
-      "date": "Mon, 07 Sep 2026 02:31:48 GMT",
-      "content-type": "text/html; charset=UTF-8",
-      "content-length": "160097",
+      "date": "Mon, 21 Dec 2026 02:26:12 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "transfer-encoding": "chunked",
       "connection": "close",
-      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "vary": "Cookie",
-      "x-host": "AGRIGOUV-HTTP21",
-      "x-drupal-dynamic-cache": "MISS",
+      "x-request-id": "8b031e68-bdf2-49ba-974f-1816285b0483",
+      "x-frame-options": "SAMEORIGIN",
+      "content-security-policy": "frame-ancestors 'self'",
+      "vary": "Sec-Fetch-Dest, Accept-Language, Cookie",
       "content-language": "fr",
       "x-content-type-options": "nosniff",
-      "last-modified": "Sun, 06 Sep 2026 21:01:52 GMT",
-      "etag": "\"1788728512\"",
-      "cache-tags": "config:block_list config:block.block.agrigouv_local_actions node:111263 config:block.block.agrigouv_local_tasks config:block.block.agrigouv_page_title config:block.block.agrigouv_help config:block.block.agrigouv_content config:block.block.agrigouv_views_block__carrefour_related_items_block_1 config:block.block.portraitministre config:block.block.portaitministredeleguee config:block.block.agrigouv_powered config:block.block.agrigouv_branding config:block.block.agrigouv_account_menu config:block.block.agrigouv_tools config:block.block.agrigouv_messages config:block.block.agrigouv_breadcrumbs config:block.block.formulaireexposerechercher_principalpage_1 config:block.block.alerterouge config:block.block.formulaireexposerechercher_presse_etenduepage_1 config:block.block.blocheaderpourespacepresseetendu config:block.block.agrigouv_formulaireexposetous_les_dossierspage_1 config:block.block.agrigouv_formulaireexposetoutes_les_actualitespage_1 config:block.block.agrigouv_formulaireexposetoutes_les_regionspage_1 config:block.block.agrigouv_footer config:block.block.pieddepagereseau block_content:2 config:block.block.pieddepagepresentation config:block.block.trackinggarealarage config:block.block.trackingplantesendanger config:block.block.trackingpesteporcineafricaine config:block.block.typedecontenu config:block.block.thematique config:block.block.rubrique config:block.block.facetdateblock config:block.block.facetresetblock config:block.block.parthematiquepresse config:block.block.typepresse config:block.block.facetdatepresseblock config:block.block.facetresetpresseblock config:block.block.contactpresse config:block.block.navigationprincipale config:block.block.lastatistiqueagricole config:block.block.dernieresactus config:block.block.toutesnosinfographies config:matomo.settings config:system.menu.reseaux-sociaux block_view node_view node:64686 node:95441 config:toc_api.toc_type.dsfr config:filter.format.full_html user:1024 config:system.site node:109438 config:system.menu.menu-header rendered config:cas.settings http_response config:user.role.anonymous config:system.menu.reseau config:system.menu.footer node:86702 node:86622 node:86621 node:62837 node:87159 config:system.menu.main node:86644 node:109205 node:109208 node:86646 node:86633 node:86643 node:109250 node:86631 node:90331 node:86655 node:86638 node:86637 node:86659 node:100573 node:86650 node:86654 node:108802 node:93847 node:86630 node:86628 node:86685 node:87849 node:107964 node:86674 node:86686 node:109423 node:86684 node:109417 block_content_view config:core.entity_view_display.block_content.basic.default",
-      "from-origin": "same",
-      "surrogate-control": "no-store, content=\"BigPipe/1.0\"",
-      "x-drupal-cache": "UNCACHEABLE (response policy)",
-      "cache-control": "max-age=300",
-      "age": "237",
-      "x-cache": "HIT",
-      "accept-ranges": "bytes",
-      "strict-transport-security": "max-age=2592000;"
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "cross-origin-opener-policy": "same-origin",
+      "strict-transport-security": "max-age=31536000"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-inline",
+      "scoreModifier": -20,
+      "data": {
+        "frame-ancestors": [
+          "'self'"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": true,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": true,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": true
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -65,41 +72,45 @@
       "pass": true,
       "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://agriculture.gouv.fr/mes-demarches",
+      "destination": "https://mesdemarches.agriculture.gouv.fr/",
       "redirects": true,
       "route": [
         "http://mesdemarches.agriculture.gouv.fr/",
-        "https://mesdemarches.agriculture.gouv.fr/",
-        "https://agriculture.gouv.fr/mes-demarches"
+        "https://mesdemarches.agriculture.gouv.fr/"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-implemented-max-age-less-than-six-months",
-      "scoreModifier": -10,
-      "data": "max-age=2592000;",
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=31536000",
       "includeSubDomains": false,
-      "maxAge": 2592000,
+      "maxAge": 31536000,
       "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "pass": false,
+      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
+      "scoreModifier": -5,
+      "data": {
+        "https://stats.sites.beta.gouv.fr/js/pa-u0udKZwFHjXaRjVshd2-I.js": {
+          "crossorigin": null,
+          "integrity": null
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
@@ -110,10 +121,10 @@
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
-      "data": null
+      "pass": true,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
