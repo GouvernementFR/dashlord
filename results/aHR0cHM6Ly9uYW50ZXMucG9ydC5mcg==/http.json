@@ -10,30 +10,29 @@
     "testsQuantity": 10,
     "responseHeaders": {
       "connection": "close",
-      "date": "Mon, 07 Sep 2026 02:31:58 GMT",
+      "date": "Wed, 23 Dec 2026 02:22:02 GMT",
       "server": "Apache",
       "cache-control": "must-revalidate, no-cache, private",
       "content-language": "fr",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "x-generator": "Drupal 10 (https://www.drupal.org)",
+      "x-generator": "Drupal 11 (https://www.drupal.org)",
       "x-drupal-cache": "HIT",
       "vary": "Accept-Encoding",
-      "content-type": "text/html; charset=UTF-8",
+      "content-type": "text/html; charset=utf-8",
       "via": "1.1 alproxy",
       "transfer-encoding": "chunked",
       "strict-transport-security": "max-age=31536000; includeSubDomains",
       "x-cdn": "Imperva",
-      "content-security-policy-report-only": "default-src 'self' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' data: blob: ; form-action 'none' ; frame-ancestors 'self' ; script-src 'unsafe-eval' 'unsafe-hashes' 'report-sample'; report-uri /csp_report",
-      "x-iinfo": "18-110490192-110490193 NNNN CT(91 94 0) RT(1788748318523 3) q(0 0 2 -1) r(3 3) U12"
+      "x-iinfo": "53-19013917-19013925 NNNY CT(79 83 0) RT(1797992522291 9) q(0 0 0 -1) r(1 1) U12"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented-but-reporting-enabled",
+      "result": "csp-not-implemented",
       "scoreModifier": -25,
       "data": null,
       "http": false,
@@ -49,7 +48,7 @@
       "data": {
         "visid_incap_3071635": {
           "domain": "nantes.port.fr",
-          "expires": "2027-09-06T07:17:11.000Z",
+          "expires": "2027-12-22T06:28:04.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
@@ -64,7 +63,7 @@
           "samesite": "none",
           "secure": true
         },
-        "incap_ses_328_3071635": {
+        "incap_ses_1023_3071635": {
           "domain": "nantes.port.fr",
           "path": "/",
           "port": null,
