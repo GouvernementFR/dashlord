@@ -1,30 +1,29 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 07 Sep 2026 02:33:07 GMT",
+      "date": "Wed, 23 Dec 2026 02:21:58 GMT",
       "server": "",
-      "cache-control": "max-age=0",
-      "x-ua-compatible": "IE=100",
-      "content-type": "text/html; charset=utf-8",
+      "last-modified": "Fri, 11 Dec 2026 15:19:18 GMT",
+      "etag": "\"1fb7-6625d37390f86\"",
+      "accept-ranges": "bytes",
+      "content-length": "8119",
       "x-frame-options": "DENY",
-      "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff",
-      "strict-transport-security": "max-age=63072000",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
       "content-security-policy": "default-src 'self' data: 'unsafe-inline' 'unsafe-eval'",
-      "set-cookie": [
-        "sympa_session=23389275822313; path=/; HttpOnly;Secure",
-        "BALANCER_ROUTE_ID_lb-ostic-pr-pe-en=.1; path=/; SameSite=Lax; Secure"
-      ],
+      "content-type": "text/html; charset=UTF-8",
       "connection": "close",
-      "transfer-encoding": "chunked"
+      "set-cookie": [
+        "TSc956c0c5027=08309107dfab2000d7c4220fd7be2eae2a218ad557d92d5385a0c607ba4d014562b209102e47a19e08ca19c7d6113000115474972b4b37aec2289ae0b5a3c0e38dc11b797ba494160eac0eb4f5b8fba4e218848d553c89bef940dce4aa0a9a55; Path=/"
+      ]
     }
   },
   "tests": {
@@ -60,9 +59,9 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
-      "scoreModifier": 0,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
         "BIGipServerqeFF2NlWCLOhB+l9VqZXVA": {
           "domain": "pe-en.syndicat.education.gouv.fr",
@@ -71,19 +70,22 @@
           "port": null,
           "secure": true
         },
-        "sympa_session": {
+        "TS102c4cd6027": {
           "domain": "pe-en.syndicat.education.gouv.fr",
+          "path": "/",
+          "port": null
+        },
+        "BIGipServer5gNlzF4Mcblylg0Pk5mudg": {
+          "domain": "desabonnement.syndicat.education.gouv.fr",
           "httponly": true,
           "path": "/",
           "port": null,
           "secure": true
         },
-        "BALANCER_ROUTE_ID_lb-ostic-pr-pe-en": {
-          "domain": "pe-en.syndicat.education.gouv.fr",
+        "TSc956c0c5027": {
+          "domain": "desabonnement.syndicat.education.gouv.fr",
           "path": "/",
-          "port": null,
-          "samesite": "lax",
-          "secure": true
+          "port": null
         }
       },
       "sameSite": false
@@ -119,10 +121,10 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=63072000",
-      "includeSubDomains": false,
-      "maxAge": 63072000,
-      "preload": false,
+      "data": "max-age=31536000; includeSubDomains; preload",
+      "includeSubDomains": true,
+      "maxAge": 31536000,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
