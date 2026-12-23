@@ -1,43 +1,112 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D",
+    "grade": "A+",
     "error": null,
-    "score": 30,
+    "score": 120,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 0,
+    "testsPassed": 10,
     "testsQuantity": 10,
     "responseHeaders": {
-      "accept-ranges": "bytes",
-      "content-length": "2450",
+      "cache-control": "no-store",
+      "content-length": "10543",
+      "content-security-policy": "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; script-src 'self' 'nonce-6lgdDdwi+7ckg0y75c9hQA=='; style-src 'self' 'nonce-6lgdDdwi+7ckg0y75c9hQA=='",
       "content-type": "text/html; charset=utf-8",
-      "etag": "\"dk4zsijsr7r41w2\"",
-      "last-modified": "Wed, 22 Jul 2026 09:28:52 GMT",
-      "vary": "Accept-Encoding",
-      "date": "Mon, 07 Sep 2026 02:33:28 GMT",
+      "etag": "W/\"acce1b1765ae6dbe5b5069e8ff2bab5e\"",
+      "link": "</assets/dsfr.min-49e93de6.css>; rel=preload; as=style; nopush,</assets/utility/dsfr-utility.min-eec35209.css>; rel=preload; as=style; nopush,</assets/application-a4b0a8f6.css>; rel=preload; as=style; nopush,</assets/proconnect_button-08f76723.css>; rel=preload; as=style; nopush",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "same-origin",
+      "set-cookie": [
+        "_hubee_session=WUyZE5MDwfLsLS1Wp99DszfGT8djXVRp47VGZKUST%2FA0vkixSfeJNhvc7PQf8GhKIDPeM6%2B9ffM8WnieO4rjpOOsuf%2FOsKc%2BPIJux7vkPgEsCFhwS1MbaVaWZYJ2NQlfzcKLqJa6OmJJDdJ5AqwpwC%2FlBsLSDSnGLunP%2Fu3qLTlqsheY318Q1omzcUoy3XFx1MB%2B0HbD10PUJBFJV1U%2F3tVGfj0tDNQG%2FRMpCiSJI%2FNm2WInHRJZliZP2S0cAsS3omCJZWZbxdtcEz6l2NZIbYgIxCr8rQ%3D%3D--39LWN7L0d0XlsKOl--p0KxItqoaBzxWNoBOz1J8Q%3D%3D; path=/; secure; httponly; samesite=lax"
+      ],
+      "strict-transport-security": "max-age=63072000; includeSubDomains",
+      "vary": "Accept, X-Requested-With",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "x-permitted-cross-domain-policies": "none",
+      "x-request-id": "9a9b138a-922a-4caf-af22-11f7f4075a3e",
+      "x-runtime": "0.004242",
+      "x-xss-protection": "0",
+      "date": "Wed, 23 Dec 2026 02:21:49 GMT",
       "connection": "close"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
-      "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "pass": true,
+      "result": "csp-implemented-with-no-unsafe",
+      "scoreModifier": 5,
+      "data": {
+        "default-src": [
+          "'self'"
+        ],
+        "base-uri": [
+          "'self'"
+        ],
+        "form-action": [
+          "'self'"
+        ],
+        "frame-ancestors": [
+          "'none'"
+        ],
+        "object-src": [
+          "'none'"
+        ],
+        "img-src": [
+          "'self'",
+          "data:"
+        ],
+        "font-src": [
+          "'self'",
+          "data:"
+        ],
+        "connect-src": [
+          "'self'"
+        ],
+        "script-src": [
+          "'nonce-6lgdddwi+7ckg0y75c9hqa=='",
+          "'self'"
+        ],
+        "style-src": [
+          "'nonce-6lgdddwi+7ckg0y75c9hqa=='",
+          "'self'"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": true,
+        "defaultNone": false,
+        "insecureBaseUri": false,
+        "insecureFormAction": false,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": false,
+        "unsafeInlineStyle": false,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
-      "sameSite": false
+      "result": "cookies-secure-with-httponly-sessions-and-samesite",
+      "scoreModifier": 5,
+      "data": {
+        "_hubee_session": {
+          "domain": "portail.hubee.data.gouv.fr",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "lax",
+          "secure": true
+        }
+      },
+      "sameSite": true
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
@@ -59,20 +128,20 @@
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "same-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=63072000; includeSubDomains",
+      "includeSubDomains": true,
+      "maxAge": 63072000,
       "preload": false,
       "preloaded": false
     },
@@ -85,17 +154,17 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": false,
-      "result": "x-frame-options-not-implemented",
-      "scoreModifier": -20,
-      "data": null
+      "pass": true,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
+      "data": "DENY"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
