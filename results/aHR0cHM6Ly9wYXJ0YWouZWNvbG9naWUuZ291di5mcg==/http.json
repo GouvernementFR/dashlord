@@ -1,29 +1,19 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "C",
     "error": null,
-    "score": 80,
-    "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "score": 50,
+    "statusCode": 403,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 07 Sep 2026 02:32:49 GMT",
-      "content-type": "text/html; charset=utf-8",
-      "transfer-encoding": "chunked",
+      "date": "Wed, 23 Dec 2026 02:21:47 GMT",
+      "content-type": "text/plain; charset=utf-8",
+      "content-length": "75",
       "connection": "close",
-      "x-request-id": "aac91159-b729-431e-8ede-42301fc57c38",
-      "x-content-type-options": "nosniff",
-      "x-xss-protection": "0",
-      "content-security-policy": "default-src 'self'; connect-src 'self' *.partaj.incubateur.net *.ingest.sentry.io ws: *.crisp.chat; style-src 'self' 'unsafe-inline' *.crisp.chat *.partaj.incubateur.net; img-src 'self' *.din.developpement-durable.gouv.fr *.numerique.gouv.fr *.crisp.chat data:; script-src 'self' 'unsafe-inline' *.crisp.chat *.partaj.incubateur.net cdnjs.cloudflare.com/ajax/libs/pdf.js/2.6.347/pdf.worker.js;font-src 'self' *.crisp.chat; frame-src *.partaj.incubateur.net partaj-metabase-masaf.osc-secnum-fr1.scalingo.io blob:",
-      "x-frame-options": "DENY",
-      "vary": "Cookie",
-      "referrer-policy": "same-origin",
-      "cross-origin-opener-policy": "same-origin",
-      "set-cookie": [
-        "csrftoken=VjarLr41EHtwPga8D78YUfXatlL7TfD1; expires=Mon, 06 Sep 2027 02:32:49 GMT; Max-Age=31449600; Path=/; SameSite=Lax; Secure"
-      ],
+      "x-request-id": "5a0493e0-ef45-4172-9007-aa5b7b919743",
       "strict-transport-security": "max-age=31536000"
     }
   },
@@ -31,83 +21,21 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-implemented-with-unsafe-inline",
-      "scoreModifier": -20,
-      "data": {
-        "default-src": [
-          "'self'"
-        ],
-        "connect-src": [
-          "'self'",
-          "*.crisp.chat",
-          "*.ingest.sentry.io",
-          "*.partaj.incubateur.net",
-          "ws:"
-        ],
-        "style-src": [
-          "'self'",
-          "'unsafe-inline'",
-          "*.crisp.chat",
-          "*.partaj.incubateur.net"
-        ],
-        "img-src": [
-          "'self'",
-          "*.crisp.chat",
-          "*.din.developpement-durable.gouv.fr",
-          "*.numerique.gouv.fr",
-          "data:"
-        ],
-        "script-src": [
-          "'self'",
-          "'unsafe-inline'",
-          "*.crisp.chat",
-          "*.partaj.incubateur.net",
-          "cdnjs.cloudflare.com/ajax/libs/pdf.js/2.6.347/pdf.worker.js"
-        ],
-        "font-src": [
-          "'self'",
-          "*.crisp.chat"
-        ],
-        "frame-src": [
-          "*.partaj.incubateur.net",
-          "blob:",
-          "partaj-metabase-masaf.osc-secnum-fr1.scalingo.io"
-        ]
-      },
-      "http": true,
+      "result": "csp-not-implemented",
+      "scoreModifier": -25,
+      "data": null,
+      "http": false,
       "meta": false,
-      "policy": {
-        "antiClickjacking": false,
-        "defaultNone": false,
-        "insecureBaseUri": true,
-        "insecureFormAction": true,
-        "insecureSchemeActive": false,
-        "insecureSchemePassive": false,
-        "strictDynamic": false,
-        "unsafeEval": false,
-        "unsafeInline": true,
-        "unsafeInlineStyle": true,
-        "unsafeObjects": false
-      },
-      "numPolicies": 1
+      "policy": null,
+      "numPolicies": 0
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-secure-with-httponly-sessions-and-samesite",
-      "scoreModifier": 5,
-      "data": {
-        "csrftoken": {
-          "domain": "partaj.ecologie.gouv.fr",
-          "expires": "2027-09-06T02:32:49.000Z",
-          "max-age": 31449600,
-          "path": "/",
-          "port": null,
-          "samesite": "lax",
-          "secure": true
-        }
-      },
-      "sameSite": true
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
+      "sameSite": false
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
@@ -127,15 +55,15 @@
         "http://partaj.ecologie.gouv.fr/",
         "https://partaj.ecologie.gouv.fr/"
       ],
-      "statusCode": 200
+      "statusCode": 403
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-private",
-      "scoreModifier": 5,
-      "data": "same-origin",
-      "http": true,
+      "result": "referrer-policy-not-implemented",
+      "scoreModifier": 0,
+      "data": null,
+      "http": false,
       "meta": false
     },
     "strict-transport-security": {
@@ -152,23 +80,23 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "result": "sri-not-implemented-response-not-html",
       "scoreModifier": 0,
       "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": true,
-      "result": "x-content-type-options-nosniff",
-      "scoreModifier": 0,
-      "data": "nosniff"
+      "pass": false,
+      "result": "x-content-type-options-not-implemented",
+      "scoreModifier": -5,
+      "data": null
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
-      "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
-      "data": "DENY"
+      "pass": false,
+      "result": "x-frame-options-not-implemented",
+      "scoreModifier": -20,
+      "data": null
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
