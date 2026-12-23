@@ -3,26 +3,27 @@
     "algorithmVersion": 4,
     "grade": "B",
     "error": null,
-    "score": 70,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 3,
-    "testsPassed": 7,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Wed, 09 Sep 2026 02:28:08 GMT",
+      "date": "Wed, 23 Dec 2026 02:23:04 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "cf-ray": "a382c2002f292719-LAX",
+      "cf-ray": "a6e3e6f7ae42d6cb-IAD",
       "cf-cache-status": "DYNAMIC",
-      "age": "48869",
+      "age": "8508",
       "cache-control": "public, max-age=0, must-revalidate",
-      "etag": "W/\"7w4ogn11xvag9r\"",
+      "etag": "W/\"aofjeajlcma12a\"",
+      "link": "<https://partenaire.dossierfacile.logement.gouv.fr/llms.txt>; rel=\"describedby\"",
       "server": "cloudflare",
       "strict-transport-security": "max-age=31536000",
       "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, accept-encoding",
-      "content-security-policy": "default-src 'self' *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; style-src 'self' 'unsafe-inline' blob: *; img-src * 'self' blob: data:; connect-src *; font-src *; frame-src *; object-src 'none'; base-uri 'self' https://static-2v.gitbook.com; form-action 'self' https://static-2v.gitbook.com *; frame-ancestors https: ;",
-      "referrer-policy": "no-referrer-when-downgrade",
+      "content-security-policy": "default-src 'self' *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; style-src 'self' 'unsafe-inline' blob: *; img-src * 'self' blob: data:; connect-src *; font-src *; frame-src *; object-src 'none'; base-uri 'self' https://static-2v.gitbook.com; form-action 'self' https://static-2v.gitbook.com *; frame-ancestors https: ionic: capacitor: ;",
+      "referrer-policy": "strict-origin-when-cross-origin",
       "x-content-type-options": "nosniff",
       "x-gitbook-route-site": "partenaire.dossierfacile.logement.gouv.fr/",
       "x-gitbook-route-type": "static",
@@ -31,7 +32,7 @@
       "x-nextjs-prerender": "1",
       "x-nextjs-stale-time": "300",
       "x-vercel-cache": "HIT",
-      "x-vercel-id": "sfo1::iad1::pmppg-1788920888374-ce6695f548d0",
+      "x-vercel-id": "iad1::cle1::fhj9n-1797992584940-d977ea904bb2",
       "alt-svc": "h3=\":443\"; ma=86400"
     }
   },
@@ -86,7 +87,9 @@
           "https://static-2v.gitbook.com"
         ],
         "frame-ancestors": [
-          "https:"
+          "capacitor:",
+          "https:",
+          "ionic:"
         ]
       },
       "http": true,
@@ -136,10 +139,10 @@
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
-      "pass": false,
-      "result": "referrer-policy-unsafe",
-      "scoreModifier": -5,
-      "data": "no-referrer-when-downgrade",
+      "pass": true,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
       "http": true,
       "meta": false
     },
@@ -160,87 +163,83 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://static-2v.gitbook.com/_next/static/chunks/87c73c54-73ce2ea4103519fc.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/87c73c54-56242a93c11cab20.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/1968-c80ac414cd044010.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/1968-f00941c5cee1b569.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/main-app-91564d502fa56e7b.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/main-app-91564d502fa56e7b.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/app/global-error-444082c3323728b1.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/app/global-error-c2e8c669ce47dddd.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/f5718501-a20130c46e7caef0.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/f5718501-1f7b932643113cea.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9071f66d-65831af376c95d36.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/9633-d01d033489b8ca16.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9246-1df5a88dbb0722cb.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/5843-4859522e65cfaae6.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/6213-fcd8f601a9fdf399.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/8291-27fa92334c29a5d4.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/6811-b5a1327b6b81e44f.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/9935-31b09404aceedb8a.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/8925-6060a99c23e7e616.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/2335-3e572dc07d6cb72a.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9935-80b39f0c55275a9a.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/7248-4595fe82ebafa770.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/2335-75b8b76f99d680e1.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/7250-6f5ba2ba280ad282.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/4825-f35482f8ae1516fc.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/2261-ede57cebce34a1e1.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/9455-b59bca4e068c47af.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/%5BpagePath%5D/page-dfe6ea727e54e3c1.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/3305-5801079a9e4c2dde.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/2316-d97d6443c130d0f2.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/%5BpagePath%5D/page-f89dd730b7a67a19.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/5319-039f49a6c67c0683.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/4936-e1de1c2425608239.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/7947-d7ee85d6edc5dc02.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/2042-f8a3066034ec3f81.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/layout-c1b0e2215b8b4f87.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/app/sites/static/%5Bmode%5D/%5BsiteURL%5D/%5BsiteData%5D/(content)/layout-25910a354221f436.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://static-2v.gitbook.com/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://static-2v.gitbook.com/_next/static/chunks/webpack-d4d167abfe40c0d5.js?dpl=p-625c1081968fa4fd976d2eac867e3a": {
+        "https://static-2v.gitbook.com/_next/static/chunks/webpack-a828b2e1cbb043cf.js?dpl=p-12e4778d67ab2c0246a9f1f0a0f1d6": {
           "crossorigin": null,
           "integrity": null
         }
