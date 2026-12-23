@@ -1,22 +1,22 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B",
+    "grade": "A-",
     "error": null,
-    "score": 75,
+    "score": 85,
     "statusCode": 200,
     "testsFailed": 2,
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Mon, 07 Sep 2026 02:31:40 GMT",
+      "date": "Wed, 23 Dec 2026 02:23:02 GMT",
       "content-type": "text/html; charset=utf-8",
-      "content-length": "41742",
+      "content-length": "49654",
       "connection": "close",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "access-control-allow-origin": "self",
-      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' cdn.jsdelivr.net cdn.datatables.net cdn.matomo.cloud unpkg.com macarte.ign.fr *.enedis.fr *.gouv.fr audience-sites.din.developpement-durable.gouv.fr; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdn.datatables.net unpkg.com; img-src 'self' data: cdn.jsdelivr.net jedonnemonavis.numerique.gouv.fr; font-src 'self' 'unsafe-inline' data: cdn.jsdelivr.net; connect-src 'self' *.gouv.fr; frame-src 'self' blob: macarte.ign.fr *.enedis.fr",
+      "content-security-policy": "default-src 'self' 'nonce-9HD7qT9DHNXAUxbAl6hIxQMPvXsVY5OT376HfjNlWvY'; script-src 'self' 'unsafe-eval' 'nonce-9HD7qT9DHNXAUxbAl6hIxQMPvXsVY5OT376HfjNlWvY' cdn.jsdelivr.net cdn.datatables.net unpkg.com macarte.ign.fr *.enedis.fr *.gouv.fr audience-sites.din.developpement-durable.gouv.fr cdn.matomo.cloud; style-src 'self' 'unsafe-inline' cdn.jsdelivr.net cdn.datatables.net unpkg.com; img-src 'self' data: cdn.jsdelivr.net data.geopf.fr jedonnemonavis.numerique.gouv.fr; font-src 'self' data: cdn.jsdelivr.net; connect-src 'self' *.gouv.fr *.ign.fr; frame-src 'self' blob: macarte.ign.fr *.enedis.fr",
       "vary": "Cookie",
       "strict-transport-security": "max-age=31536000; includeSubDomains"
     }
@@ -25,16 +25,17 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-implemented-with-unsafe-inline",
-      "scoreModifier": -20,
+      "result": "csp-implemented-with-unsafe-eval",
+      "scoreModifier": -10,
       "data": {
         "default-src": [
+          "'nonce-9hd7qt9dhnxauxbal6hixqmpvxsvy5ot376hfjnlwvy'",
           "'self'"
         ],
         "script-src": [
+          "'nonce-9hd7qt9dhnxauxbal6hixqmpvxsvy5ot376hfjnlwvy'",
           "'self'",
           "'unsafe-eval'",
-          "'unsafe-inline'",
           "*.enedis.fr",
           "*.gouv.fr",
           "audience-sites.din.developpement-durable.gouv.fr",
@@ -43,9 +44,6 @@
           "cdn.matomo.cloud",
           "macarte.ign.fr",
           "unpkg.com"
-        ],
-        "script-src-attr": [
-          "'unsafe-inline'"
         ],
         "style-src": [
           "'self'",
@@ -57,18 +55,19 @@
         "img-src": [
           "'self'",
           "cdn.jsdelivr.net",
+          "data.geopf.fr",
           "data:",
           "jedonnemonavis.numerique.gouv.fr"
         ],
         "font-src": [
           "'self'",
-          "'unsafe-inline'",
           "cdn.jsdelivr.net",
           "data:"
         ],
         "connect-src": [
           "'self'",
-          "*.gouv.fr"
+          "*.gouv.fr",
+          "*.ign.fr"
         ],
         "frame-src": [
           "'self'",
@@ -88,7 +87,7 @@
         "insecureSchemePassive": false,
         "strictDynamic": false,
         "unsafeEval": true,
-        "unsafeInline": true,
+        "unsafeInline": false,
         "unsafeInlineStyle": true,
         "unsafeObjects": false
       },
@@ -152,7 +151,7 @@
           "crossorigin": null,
           "integrity": null
         },
-        "https://unpkg.com/htmx.org@2.0.8": {
+        "https://unpkg.com/htmx.org@4.0.0/dist/htmx.min.js": {
           "crossorigin": "anonymous",
           "integrity": null
         },
@@ -168,11 +167,11 @@
           "crossorigin": null,
           "integrity": null
         },
-        "https://cdn.jsdelivr.net/npm/@gouvfr/dsfr@1.14.2/dist/dsfr.module.min.js": {
+        "https://cdn.jsdelivr.net/npm/@gouvfr/dsfr@1.14.3/dist/dsfr.module.min.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cdn.jsdelivr.net/npm/@gouvfr/dsfr@1.14.2/dist/dsfr.nomodule.min.js": {
+        "https://cdn.jsdelivr.net/npm/@gouvfr/dsfr@1.14.3/dist/dsfr.nomodule.min.js": {
           "crossorigin": null,
           "integrity": null
         },
