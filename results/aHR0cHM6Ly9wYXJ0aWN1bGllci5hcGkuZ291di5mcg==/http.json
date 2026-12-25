@@ -3,31 +3,31 @@
     "algorithmVersion": 4,
     "grade": "B",
     "error": null,
-    "score": 70,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 2,
-    "testsPassed": 8,
+    "testsFailed": 1,
+    "testsPassed": 9,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Wed, 09 Sep 2026 02:27:16 GMT",
+      "date": "Fri, 25 Dec 2026 02:29:17 GMT",
       "content-type": "text/html; charset=utf-8",
-      "content-length": "30783",
+      "content-length": "34629",
       "connection": "close",
       "x-frame-options": "SAMEORIGIN",
       "x-xss-protection": "0",
       "x-content-type-options": "nosniff",
       "x-permitted-cross-domain-policies": "none",
       "referrer-policy": "strict-origin-when-cross-origin",
-      "link": "</assets/api_particulier-7ef7d2201e0af6f6df5e3012a0d97814aee06562ab7f5d71ddf1a5947eaed1eb.css>; rel=preload; as=style; nopush,</assets/api_particulier-a3e548846568950e7d5e5328a8d56314a49b1785643202c0b64f2387b9a9ddb9.js>; rel=preload; as=script; nopush,</assets/turbo-ddc44468c3f2a177272c2635e622ef6a909e2fa74c250a9f98a31a94a87d1d29.js>; rel=modulepreload; as=script; nopush",
-      "etag": "W/\"dc9b6bb670ac03dbd42ae6c388b171cb\"",
+      "link": "</assets/api_particulier-a75fa952dce70690721084b03e8ac8401a015b3a9d1a3fb72945c5090e900cf9.css>; rel=preload; as=style; nopush,</assets/api_particulier-efd3e961bf94eb3f35a0bc0b784355f48bde9294b518c113d644fc11d094db0e.js>; rel=preload; as=script; nopush,</assets/turbo-ddc44468c3f2a177272c2635e622ef6a909e2fa74c250a9f98a31a94a87d1d29.js>; rel=modulepreload; as=script; nopush,</assets/dsfr.module.min-93e268e9ff1a7e9da20d3f5bf8f3eec543af1f03f2370cd0215d53d2264aacfc.js>; rel=modulepreload; as=script; nopush",
+      "vary": "Accept, X-Requested-With, Origin",
+      "etag": "W/\"bb11a846d2d4c1fa30f012daa7f91cfe\"",
       "cache-control": "max-age=0, private, must-revalidate",
       "set-cookie": [
-        "_admin_apientreprise_session=5A%2Fe7e50XbITk6c9eHoY%2BbmG7bBfi3Fp41Xv1ZEIMwCSKpmcNd0k7nvH7mQIit6odDpA5Di3uD9mKsszxv4%2B26ok%2F%2FdmWdpxEFXnhEQ3MMyuVFjmfIW2yJtjQDmy546kYPXzFAu0hd%2FW2JHJ8Uh27kjLCK7BHhHvSCopC9RRRn0YU11ZakDXxTxNOVKfOYuaLtmBuq2%2FzLf7r8xxQB49XmbjKNNSNXMeHOgZd6vaCNBQ7otB08pYdpaRd83jRWkL%2FfLA%2FwlZ9arRjWKk2zWevc%2BaZBVW3vKGWLwVHiej%2FOFN4BLK--wMU2pH6avmjAM%2FSL--qT%2BObS3HN8Toyf9czXxIwg%3D%3D; path=/; secure; httponly; samesite=lax"
+        "_admin_apientreprise_session=uYkN5pzK97sF%2BTMxOpkwpt7I2oqo2VG%2BmmQuCjAR20%2FtSZ%2BNkv9HKn8LvM690bhEuZFUpGEWIAl9IWY2Q6%2FZ20kTn%2Fhz2wX6NW9XQ0og3hJXULyuz9ewbvKJM4eDW3AJswEeRmGI5KcDeIuU%2BKik4uRnVGlSy5uGwb34C9Ipkpj5RFKLgDVaHeCSf4GsEbEtyj9RBbBz8VPessC4YVb9cxLxgR8yENs9EbwiXYbQWAksRtUFRWHvC2ShZKRr3fm8Sl2X87HSebSA%2B%2BXyZ42K5H2YtT%2BQdHJpZVzFcpida6eZHIHG--BZuJMBmPEL27%2FNQg--mAKvzrlsU%2FBRaEs0BgYwhg%3D%3D; path=/; secure; httponly; samesite=lax"
       ],
-      "x-request-id": "ce1034f0-4d1d-4828-8c3e-343be556aa03",
-      "x-runtime": "0.055028",
-      "vary": "Origin",
+      "x-request-id": "7fc9da10-a07e-48ba-bec5-99f3e1d7da7b",
+      "x-runtime": "0.084095",
       "strict-transport-security": "max-age=63072000"
     }
   },
@@ -102,17 +102,13 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
-      "scoreModifier": -5,
+      "pass": true,
+      "result": "sri-implemented-and-external-scripts-loaded-securely",
+      "scoreModifier": 5,
       "data": {
         "https://unpkg.com/@popperjs/core@2.11.6/dist/umd/popper.min.js": {
           "crossorigin": "anonymous",
           "integrity": "sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
-        },
-        "https://app.mailjet.com/pas-nc-embedded-v1.js": {
-          "crossorigin": null,
-          "integrity": null
         }
       }
     },
