@@ -9,26 +9,26 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Wed, 09 Sep 2026 02:27:35 GMT",
+      "date": "Fri, 25 Dec 2026 02:28:24 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "close",
       "server": "cloudflare",
       "vary": "Accept-Encoding, Accept-Encoding, Accept-Language, Origin, Access-Control-Request-Headers, Access-Control-Request-Method",
       "cache-control": "max-age=0, must-revalidate, private, s-maxage=60",
-      "expires": "Wed, 09 Sep 2026 02:27:35 GMT",
+      "expires": "Fri, 25 Dec 2026 02:28:24 GMT",
       "permissions-policy": "xr-spatial-tracking=(self), geolocation=(self), midi=(), sync-xhr=(), microphone=(self), camera=(self), magnetometer=(), gyroscope=(), fullscreen=(self), payment=()",
       "referrer-policy": "no-referrer-when-downgrade",
       "x-content-type-options": "nosniff",
       "x-xss-protection": "1; mode=block",
-      "content-security-policy": "default-src * 'unsafe-inline' 'unsafe-eval'; script-src * data: blob: https://* 'unsafe-inline' 'unsafe-eval'; worker-src blob:; connect-src * 'unsafe-inline'; img-src * data: blob: 'unsafe-inline'; frame-src * data: blob: ;frame-ancestors 'self'; style-src * data: https://* 'unsafe-inline';",
-      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=15,cfOrigin;dur=425",
-      "x-varnish": "328402",
+      "content-security-policy": "default-src * 'unsafe-inline' 'unsafe-eval'; script-src * data: blob: https://* 'unsafe-inline' 'unsafe-eval'; worker-src 'self' blob:; connect-src * 'unsafe-inline'; img-src * data: blob: 'unsafe-inline'; frame-src * data: blob: ;frame-ancestors 'self'; style-src * data: https://* 'unsafe-inline';",
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=24,cfOrigin;dur=398",
+      "x-varnish": "6027386",
       "age": "0",
       "strict-transport-security": "max-age=15768000",
       "x-permitted-cross-domain-policies": "none",
       "cf-cache-status": "DYNAMIC",
-      "cf-ray": "a382c1316c3deada-ORD",
+      "cf-ray": "a6f46982ef68ad00-MSP",
       "alt-svc": "h3=\":443\"; ma=86400"
     }
   },
@@ -53,6 +53,7 @@
           "https://*"
         ],
         "worker-src": [
+          "'self'",
           "blob:"
         ],
         "connect-src": [
@@ -159,9 +160,9 @@
           "crossorigin": "anonymous",
           "integrity": "sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd"
         },
-        "https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495": {
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
           "crossorigin": "anonymous",
-          "integrity": "sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg=="
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
         }
       }
     },
