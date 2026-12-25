@@ -9,13 +9,13 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 11 Sep 2026 02:29:44 GMT",
+      "date": "Fri, 25 Dec 2026 02:29:40 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "close",
       "accept-ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
       "cf-mitigated": "challenge",
-      "content-security-policy": "default-src 'none'; script-src 'nonce-WPU3um1nMCoeaFmJvyOCxT' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
+      "content-security-policy": "default-src 'none'; script-src 'nonce-dxQF0n9bjT3eMAtao4QFYV' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
       "server": "cloudflare",
       "critical-ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
       "cross-origin-embedder-policy": "require-corp",
@@ -24,13 +24,13 @@
       "origin-agent-cluster": "?1",
       "permissions-policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
       "referrer-policy": "same-origin",
-      "server-timing": "chlray;desc=\"a3933f162d6d5bc0\"",
+      "server-timing": "chlray;desc=\"a6f46b627c427523\"",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "set-cookie": [
-        "__cf_bm=1jV0AbqHfqEtDUiyL6qKHmf1DYe_UA5WZ4M5V4JWTTc-1789093784.0267859-1.0.1.1-Fedut0.rrq0sujWCm9j5ixetVgzDHD2YYgDKUaOw_Fr1.h5UswwgLl4hRgTLvm_SdCgwkoW3bqVCfTnwDrsxS_yR1.oUzxsQptJWM9k.jCaHPMnM_j99FUIPR00t8RED; HttpOnly; SameSite=None; Secure; Path=/; Domain=permisdeconduire.gouv.fr; Expires=Fri, 11 Sep 2026 02:59:44 GMT"
+        "__cf_bm=eqp_YIKQgNDTjPJvI2_ut6Wx2YxN9PYTx0.LSSkeHjY-1798165780.8733745-1.0.1.1-uNeAxuj3AmzI2avm2BLWSm6qEuuvpxNTgWAx_hsnyKWG.iBM8DGwFTA_RPwTFhcnZLo2XQEu7Zqh7ENZKRq3.twrvqrEwxBh3KIZEbkx9J8TjsbGG0_u6JohJrQX2Htr; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=permisdeconduire.gouv.fr; Expires=Fri, 25 Dec 2026 02:59:40 GMT"
       ],
-      "cf-ray": "a3933f162d6d5bc0-SJC"
+      "cf-ray": "a6f46b627c427523-IAD"
     }
   },
   "tests": {
@@ -44,7 +44,7 @@
           "'none'"
         ],
         "script-src": [
-          "'nonce-wpu3um1nmcoeafmjvyocxt'",
+          "'nonce-dxqf0n9bjt3ematao4qfyv'",
           "'unsafe-eval'",
           "https://challenges.cloudflare.com"
         ],
@@ -108,7 +108,7 @@
       "data": {
         "__cf_bm": {
           "domain": "permisdeconduire.gouv.fr",
-          "expires": "2026-09-11T02:59:44.000Z",
+          "expires": "2026-12-25T02:59:40.000Z",
           "httponly": true,
           "path": "/",
           "port": null,
