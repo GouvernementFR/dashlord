@@ -1,25 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C",
+    "grade": "B+",
     "error": null,
-    "score": 55,
+    "score": 80,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 11 Sep 2026 02:29:43 GMT",
+      "date": "Fri, 25 Dec 2026 02:29:47 GMT",
       "set-cookie": [
-        "YOMe1h3tgHKNQxhV6V7n5g__=v1ivHOgwSDh-z; Expires=Fri, 11-Sep-2026 04:29:43 GMT; Path=/"
+        "bZA_=v1ivHOgw__rqI; Expires=Fri, 25-Dec-2026 04:29:47 GMT; Path=/"
       ],
       "content-type": "text/html; charset=utf-8",
-      "last-modified": "Thu, 03 Sep 2026 12:46:23 GMT",
+      "last-modified": "Mon, 07 Dec 2026 14:13:09 GMT",
       "vary": "Accept-Encoding",
-      "etag": "W/\"6a996c1f-332\"",
+      "etag": "W/\"6b16bef5-332\"",
+      "cache-control": "no-store",
       "content-security-policy": "default-src 'self' *.scalian.com; style-src 'self' 'unsafe-inline'; frame-ancestors 'self' *.scalian.com;connect-src 'self' *.scalian.com *.gouv.fr *.openstreetmap.org *.gstatic.com; img-src 'self' data: *.scalian.com *.openstreetmap.org;script-src 'self' *.scalian.com 'unsafe-eval' 'sha256-13AlQYCI1lUfFpJchf4+6xKpe5l5q35faI2w1NMVAxk=' 'sha256-0zZPgsifJ8h8aM+gmSxkrfNtAGUZb7ItVug6/j1UR5g='; object-src data: ; frame-src data: ; font-src 'self'  *.gstatic.com; media-src 'self' data: *.scalian.com",
       "access-control-allow-methods": "GET, PUT, POST, PATCH, DELETE, OPTIONS",
-      "strict-transport-security": "max-age=2678400",
+      "strict-transport-security": "max-age=31536000",
       "connection": "close",
       "transfer-encoding": "chunked"
     }
@@ -99,12 +100,12 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": false,
-      "result": "cookies-without-secure-flag",
-      "scoreModifier": -20,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
-        "YOMe1h3tgHKNQxhV6V7n5g__": {
+        "bZA_": {
           "domain": "qualification.synergi2.dgscgc.interieur.gouv.fr",
-          "expires": "2026-09-11T04:29:43.000Z",
+          "expires": "2026-12-25T04:29:47.000Z",
           "path": "/",
           "port": null
         }
@@ -139,12 +140,12 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-implemented-max-age-less-than-six-months",
-      "scoreModifier": -10,
-      "data": "max-age=2678400",
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=31536000",
       "includeSubDomains": false,
-      "maxAge": 2678400,
+      "maxAge": 31536000,
       "preload": false,
       "preloaded": false
     },
