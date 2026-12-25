@@ -1,33 +1,40 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "B+",
+    "grade": "B",
     "error": null,
-    "score": 80,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Wed, 09 Sep 2026 02:28:11 GMT",
-      "content-type": "text/html; charset=utf-8",
-      "content-length": "20040",
-      "x-frame-options": "DENY",
-      "x-xss-protection": "1; mode=block",
+      "date": "Fri, 25 Dec 2026 02:10:13 GMT",
+      "service-state": "online",
       "x-content-type-options": "nosniff",
-      "last-modified": "Tue, 08 Sep 2026 05:50:25 GMT",
-      "etag": "\"207b3-65af24fa89ef8-gzip\"",
+      "referrer-policy": "same-origin",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https:; connect-src 'self' https:; object-src 'none'; frame-src 'self' https:; img-src 'self' https: data:; frame-ancestors 'self' https://*.diplomatie.gouv.fr; style-src 'self' 'unsafe-inline' https://*.ttwstatic.com; font-src 'self' data:;",
+      "access-control-allow-methods": "GET, POST, HEAD",
+      "access-control-allow-headers": "DNT,User-Agent, X-Requested-With, If-Modified-Since, Cache-Control, Content-Type, Range",
+      "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+      "x-xss-protection": "1; mode=block",
+      "permissions-policy": "camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+      "cache-control": "max-age=1800, public",
+      "content-language": "fr",
+      "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+      "last-modified": "Fri, 25 Dec 2026 02:10:13 GMT",
+      "etag": "\"1798164613-gzip\"",
+      "vary": "Cookie,Accept-Encoding",
+      "content-type": "text/html; charset=utf-8",
+      "x-url": "/fr/le-ministere-en-action/agir-pour-la-paix-et-le-respect-des-droits-de-l-homme/agir-pour-la-securite-le-desarmement-et-la-non-proliferation/desarmement-et-non-proliferation/lutte-contre-les-armes-chimiques",
+      "age": "1162",
       "accept-ranges": "bytes",
-      "cache-control": "max-age=0",
-      "expires": "Wed, 09 Sep 2026 02:28:11 GMT",
-      "vary": "Accept-Encoding",
-      "content-security-policy": "default-src 'none'; form-action 'none'; script-src 'unsafe-inline' 'self' https://www.google-analytics.com https://ssl.google-analytics.com; base-uri 'self'; img-src 'self' https://www.google-analytics.com ;object-src 'none'; frame-ancestors 'none' ; style-src 'self' 'unsafe-inline'; font-src 'self'; child-src https://www.youtube.com; connect-src: https://www.google-analytics.com;",
-      "referrer-policy": "strict-origin-when-cross-origin",
-      "x-dns-prefetch-control": "off",
-      "permissions-policy": "accelerometer=(), ambient-light-sensor=(), attribution-reporting=(), autoplay=(), bluetooth=(), browsing-topics=(), camera=(), compute-pressure=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), otp-credentials=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), storage-access=(), usb=(), web-share=(), window-management=(), xr-spatial-tracking=(), aria-notify=(), captured-surface-control=(), cross-origin-isolated=(), deferred-fetch=(), deferred-fetch-minimal=(), on-device-speech-recognition=(), summarizer=(), wildcards=(), private-state-token-issuance=(), private-state-token-redemption=(), ch-ua-high-entropy-values=(), gamepad=(), local-network=(), local-network-access=(), loopback-network=(), interest-cohort=()",
-      "alt-svc": "h3=\":443\"; ma=86400",
-      "strict-transport-security": "max-age=63072000",
-      "connection": "close"
+      "x-frame-options": "SAMEORIGIN",
+      "content-length": "17457",
+      "connection": "close",
+      "set-cookie": [
+        "TS01b99713=01c34d53747b548d0a3fbf449ae91645e7118bce43bca80a99061ce7af95970f3cb5d5cd0d9b0cb54011d26300fd9f1221589b5847; Path=/; Domain=.www.diplomatie.gouv.fr"
+      ]
     }
   },
   "tests": {
@@ -38,51 +45,50 @@
       "scoreModifier": -20,
       "data": {
         "default-src": [
-          "'none'"
-        ],
-        "form-action": [
-          "'none'"
+          "'self'"
         ],
         "script-src": [
           "'self'",
           "'unsafe-inline'",
-          "https://ssl.google-analytics.com",
-          "https://www.google-analytics.com"
+          "https:"
         ],
-        "base-uri": [
-          "'self'"
-        ],
-        "img-src": [
+        "connect-src": [
           "'self'",
-          "https://www.google-analytics.com"
+          "https:"
         ],
         "object-src": [
           "'none'"
         ],
+        "frame-src": [
+          "'self'",
+          "https:"
+        ],
+        "img-src": [
+          "'self'",
+          "data:",
+          "https:"
+        ],
         "frame-ancestors": [
-          "'none'"
+          "'self'",
+          "https://*.diplomatie.gouv.fr"
         ],
         "style-src": [
           "'self'",
-          "'unsafe-inline'"
+          "'unsafe-inline'",
+          "https://*.ttwstatic.com"
         ],
         "font-src": [
-          "'self'"
-        ],
-        "child-src": [
-          "https://www.youtube.com"
-        ],
-        "connect-src:": [
-          "https://www.google-analytics.com"
+          "'self'",
+          "data:"
         ]
       },
       "http": true,
       "meta": false,
       "policy": {
         "antiClickjacking": true,
-        "defaultNone": true,
-        "insecureBaseUri": false,
-        "insecureFormAction": false,
+        "defaultNone": false,
+        "insecureBaseUri": true,
+        "insecureFormAction": true,
         "insecureSchemeActive": false,
         "insecureSchemePassive": false,
         "strictDynamic": false,
@@ -95,10 +101,16 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
+      "pass": false,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
+      "data": {
+        "TS01b99713": {
+          "domain": "www.diplomatie.gouv.fr",
+          "path": "/",
+          "port": null
+        }
+      },
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -113,12 +125,12 @@
       "pass": true,
       "result": "redirection-to-https",
       "scoreModifier": 0,
-      "destination": "https://noimpunitychemicalweapons.org/-en-.html",
+      "destination": "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/agir-pour-la-paix-et-le-respect-des-droits-de-l-homme/agir-pour-la-securite-le-desarmement-et-la-non-proliferation/desarmement-et-non-proliferation/lutte-contre-les-armes-chimiques",
       "redirects": true,
       "route": [
         "http://noimpunitychemicalweapons.org/",
         "https://noimpunitychemicalweapons.org/",
-        "https://noimpunitychemicalweapons.org/-en-.html"
+        "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/agir-pour-la-paix-et-le-respect-des-droits-de-l-homme/agir-pour-la-securite-le-desarmement-et-la-non-proliferation/desarmement-et-non-proliferation/lutte-contre-les-armes-chimiques"
       ],
       "statusCode": 200
     },
@@ -127,7 +139,7 @@
       "pass": true,
       "result": "referrer-policy-private",
       "scoreModifier": 5,
-      "data": "strict-origin-when-cross-origin",
+      "data": "same-origin",
       "http": true,
       "meta": false
     },
@@ -136,10 +148,10 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=63072000",
-      "includeSubDomains": false,
-      "maxAge": 63072000,
-      "preload": false,
+      "data": "max-age=31536000; includeSubDomains; preload",
+      "includeSubDomains": true,
+      "maxAge": 31536000,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
@@ -161,7 +173,7 @@
       "pass": true,
       "result": "x-frame-options-implemented-via-csp",
       "scoreModifier": 5,
-      "data": "DENY"
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
