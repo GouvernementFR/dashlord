@@ -1,15 +1,15 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C-",
+    "grade": "B-",
     "error": null,
-    "score": 45,
+    "score": 65,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 08 Sep 2026 11:28:20 GMT",
+      "date": "Thu, 24 Dec 2026 08:04:40 GMT",
       "server": "Apache",
       "cache-control": "must-revalidate, no-cache, private",
       "x-drupal-dynamic-cache": "UNCACHEABLE (poor cacheability)",
@@ -22,8 +22,9 @@
       "content-security-policy": "frame-ancestors 'self';",
       "vary": "Accept-Encoding",
       "x-xss-protection": "0",
-      "content-length": "12427",
+      "content-length": "13873",
       "content-type": "text/html; charset=UTF-8",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload;",
       "connection": "close"
     }
   },
@@ -94,13 +95,13 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
-      "preload": false,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=63072000; includeSubDomains; preload;",
+      "includeSubDomains": true,
+      "maxAge": 63072000,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
