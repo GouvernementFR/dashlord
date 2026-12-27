@@ -11,10 +11,10 @@
     "responseHeaders": {
       "cache-control": "no-cache, no-store, must-revalidate",
       "content-type": "text/html",
-      "cross-origin-resource-policy": "same-site",
-      "date": "Fri, 11 Sep 2026 02:30:55 GMT",
-      "etag": "W/\"6aa313a8-1edb8\"",
-      "last-modified": "Thu, 10 Sep 2026 20:31:36 GMT",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Sun, 27 Dec 2026 02:24:39 GMT",
+      "etag": "W/\"6b305d63-21178\"",
+      "last-modified": "Sun, 27 Dec 2026 00:35:47 GMT",
       "referrer-policy": "strict-origin-when-cross-origin",
       "server": "nginx",
       "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
@@ -110,9 +110,9 @@
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
       "pass": true,
-      "result": "corp-implemented-with-same-site",
-      "scoreModifier": 10,
-      "data": "same-site",
+      "result": "corp-implemented-with-cross-origin",
+      "scoreModifier": 0,
+      "data": "cross-origin",
       "http": true,
       "meta": false
     }
