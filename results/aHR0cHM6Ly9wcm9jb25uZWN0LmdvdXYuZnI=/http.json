@@ -1,23 +1,24 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "C-",
+    "grade": "D",
     "error": null,
-    "score": 45,
+    "score": 35,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 11 Sep 2026 02:30:55 GMT",
+      "date": "Sun, 27 Dec 2026 02:25:21 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "a8f4c16e-c586-432f-9c81-23eb37450572",
+      "x-request-id": "a111a1e5-c0b1-46e9-81f8-1ae77b813775",
       "x-powered-by": "Express",
-      "cache-control": "public, max-age=0",
-      "last-modified": "Wed, 02 Sep 2026 13:05:32 GMT",
-      "etag": "W/\"726-1a062398560\"",
+      "etag": "W/\"4032-ScwMZ+opnGMZBEHJL7JC/EmNZ2w\"",
+      "set-cookie": [
+        "pc_session=s%3AlE1Bm54plMYBzUUC8x8t2psw4h8Bh81T.OSQhHbxRgIkWETI4L20biqyGzSYG8Sro1RQ0A%2BLcXtE; Path=/; HttpOnly"
+      ],
       "strict-transport-security": "max-age=31536000"
     }
   },
@@ -35,10 +36,17 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
+      "pass": false,
+      "result": "cookies-session-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -10,
+      "data": {
+        "pc_session": {
+          "domain": "www.proconnect.gouv.fr",
+          "httponly": true,
+          "path": "/",
+          "port": null
+        }
+      },
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
