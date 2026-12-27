@@ -9,14 +9,14 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 11 Sep 2026 02:32:25 GMT",
-      "content-type": "text/html; charset=utf-8",
+      "date": "Sun, 27 Dec 2026 02:25:39 GMT",
       "vary": "rsc,next-router-state-tree,next-router-prefetch,next-router-segment-prefetch,Accept-Encoding",
+      "link": "</_next/static/media/e61574c42be438a1-s.p.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
       "x-powered-by": "Next.js",
       "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
-      "strict-transport-security": "max-age=31536000; includeSubDomains",
-      "x-forwarded-for": ";",
-      "x-cp-via": "C2-446331b4-6be32857",
+      "content-type": "text/html; charset=utf-8",
+      "strict-transport-security": "max-age=31536000",
+      "x-cp-via": "C2-89c3fe87-e562f977",
       "connection": "close",
       "transfer-encoding": "chunked"
     }
@@ -75,8 +75,8 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=31536000; includeSubDomains",
-      "includeSubDomains": true,
+      "data": "max-age=31536000",
+      "includeSubDomains": false,
       "maxAge": 31536000,
       "preload": false,
       "preloaded": false
