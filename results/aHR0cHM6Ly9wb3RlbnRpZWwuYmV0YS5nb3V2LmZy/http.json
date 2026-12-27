@@ -9,12 +9,12 @@
     "testsPassed": 10,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 11 Sep 2026 02:33:03 GMT",
+      "date": "Sun, 27 Dec 2026 02:25:45 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "2b4acff6-d28e-4995-b848-7bc1ec0bfe6e",
-      "content-security-policy": "default-src 'self' blob: https://metabase.potentiel.beta.gouv.fr; connect-src 'self' https://potentiel.beta.gouv.fr https://*.crisp.chat wss://client.relay.crisp.chat wss://*.relay.crisp.chat wss://*.relay.rescue.crisp.chat https://sentry.incubateur.net https://geo.api.gouv.fr https://recherche-entreprises.api.gouv.fr; media-src   'self' https://*.crisp.chat; font-src 'self' https://*.crisp.chat; frame-src https://metabase.potentiel.beta.gouv.fr https://*.crisp.chat blob:; img-src 'self' data: https://*.crisp.chat; style-src 'self' 'unsafe-inline' data: https://*.crisp.chat; script-src 'self' 'nonce-3gIov9djlg+2zDiCqkS77w==' 'sha256-UEZfoO3SfsYbnIIAoHHUiIGOhT+nhTDv2gd4I5588HQ=' https://metabase.potentiel.beta.gouv.fr https://*.crisp.chat 'sha256-RG6G8sfmsknwGzYCV+Cc56LE1j6++Gv3RE1sevFccm8=' https://cdn.jsdelivr.net/npm/@scalar/api-reference",
+      "x-request-id": "056e48a4-fdef-4488-b1da-efa4d3c7f7c9",
+      "content-security-policy": "default-src 'self' blob: https://metabase.potentiel.beta.gouv.fr; connect-src 'self' https://potentiel.beta.gouv.fr https://*.crisp.chat wss://client.relay.crisp.chat wss://*.relay.crisp.chat wss://*.relay.rescue.crisp.chat https://sentry.incubateur.net https://geo.api.gouv.fr https://recherche-entreprises.api.gouv.fr; media-src   'self' https://*.crisp.chat; font-src 'self' https://*.crisp.chat; frame-src https://metabase.potentiel.beta.gouv.fr https://*.crisp.chat blob: https://www.openstreetmap.org; img-src 'self' data: https://*.crisp.chat; style-src 'self' 'unsafe-inline' data: https://*.crisp.chat; script-src 'self' 'nonce-qnbNjUC9UyU7H7uufQWpMg==' 'sha256-UEZfoO3SfsYbnIIAoHHUiIGOhT+nhTDv2gd4I5588HQ=' https://metabase.potentiel.beta.gouv.fr https://*.crisp.chat 'sha256-zXBQ7QSb8XDUizL7kJKUuq5/FCjKz83VVhR7dK5CANQ=' https://cdn.jsdelivr.net/npm/@scalar/",
       "referrer-policy": "strict-origin",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
@@ -58,7 +58,8 @@
         "frame-src": [
           "blob:",
           "https://*.crisp.chat",
-          "https://metabase.potentiel.beta.gouv.fr"
+          "https://metabase.potentiel.beta.gouv.fr",
+          "https://www.openstreetmap.org"
         ],
         "img-src": [
           "'self'",
@@ -72,12 +73,12 @@
           "https://*.crisp.chat"
         ],
         "script-src": [
-          "'nonce-3giov9djlg+2zdicqks77w=='",
+          "'nonce-qnbnjuc9uyu7h7uufqwpmg=='",
           "'self'",
-          "'sha256-rg6g8sfmsknwgzycv+cc56le1j6++gv3re1sevfccm8='",
           "'sha256-uezfoo3sfsybniiaohhuiigoht+nhtdv2gd4i5588hq='",
+          "'sha256-zxbq7qsb8xduizl7kjkuuq5/fcjkz83vvhr7dk5canq='",
           "https://*.crisp.chat",
-          "https://cdn.jsdelivr.net/npm/@scalar/api-reference",
+          "https://cdn.jsdelivr.net/npm/@scalar/",
           "https://metabase.potentiel.beta.gouv.fr"
         ]
       },
