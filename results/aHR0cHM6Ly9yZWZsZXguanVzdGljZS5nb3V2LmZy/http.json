@@ -9,12 +9,13 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Fri, 11 Sep 2026 02:32:57 GMT",
+      "date": "Sun, 27 Dec 2026 02:25:47 GMT",
+      "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' https: data:; script-src 'nonce-7bkLZ+LDL4gpcF4B2v7EsA==' 'strict-dynamic' 'self' https:; style-src 'self' https: 'unsafe-inline'; connect-src 'self' https:;",
       "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "cache-control": "no-store, no-cache, must-revalidate",
       "pragma": "no-cache",
       "set-cookie": [
-        "session=11dbmnsparofnc6mfog00c3o1m; expires=Fri, 11-Sep-2026 05:32:57 GMT; Max-Age=10800; path=/; secure; HttpOnly"
+        "session=1d630552bf9291d9d94dd4c9f8fb2691; expires=Sun, 27 Dec 2026 05:25:47 GMT; Max-Age=10800; path=/; secure; HttpOnly; SameSite=None"
       ],
       "x-frame-options": "SAMEORIGIN",
       "x-xss-protection": "1; mode=block",
@@ -28,7 +29,7 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
+      "result": "csp-not-implemented-but-reporting-enabled",
       "scoreModifier": -25,
       "data": null,
       "http": false,
@@ -39,20 +40,21 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-secure-with-httponly-sessions",
-      "scoreModifier": 0,
+      "result": "cookies-secure-with-httponly-sessions-and-samesite",
+      "scoreModifier": 5,
       "data": {
         "session": {
           "domain": "reflex.justice.gouv.fr",
-          "expires": "2026-09-11T05:32:57.000Z",
+          "expires": "2026-12-27T05:25:47.000Z",
           "httponly": true,
           "max-age": 10800,
           "path": "/",
           "port": null,
+          "samesite": "none",
           "secure": true
         }
       },
-      "sameSite": false
+      "sameSite": true
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
