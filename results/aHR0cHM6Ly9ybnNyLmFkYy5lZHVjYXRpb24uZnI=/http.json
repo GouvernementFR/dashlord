@@ -9,14 +9,14 @@
     "testsPassed": 4,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 13 Sep 2026 02:29:21 GMT",
+      "date": "Tue, 29 Dec 2026 02:29:57 GMT",
       "server": "Apache/2.4.37 (Red Hat Enterprise Linux)",
-      "x-powered-by": "PHP/7.3.20",
+      "x-powered-by": "PHP/7.4.33",
       "cache-control": "no-cache, private",
       "content-type": "text/html; charset=UTF-8",
       "set-cookie": [
-        "XSRF-TOKEN=eyJpdiI6IlYzZVJ6eFlvMmhSZmFFR1o3SlR3NVE9PSIsInZhbHVlIjoiWFB3NGc3R3FlejZsUXhDSGlWOUNGWlpEZ0traWpWdnFwWlZ2dDh3Z3pUOWdNSnFzV3JURTh3SEY3bkZ4Tjk1SUhRMnpuMURSSDdxZ251NDVROTVyM2lMcTladmdSMGpxdk5RWEgwREpYZGNQcW5SUURNenR6aU94MG1FMHpoTVAiLCJtYWMiOiJmZTQ5MjI4MGFiNDIzNGIxZjYyZTE2YjE5ZDk4YzU3M2Y3ZDNkNTFkMmE3NGFmZDg1NTIwNGMyMmQ2Y2I5Y2Y3IiwidGFnIjoiIn0%3D; expires=Sun, 13-Sep-2026 04:29:21 GMT; Max-Age=7200; path=/; samesite=lax",
-        "rnsr_session=eyJpdiI6IlRIcDVqWklHQ0p3ZDFvcmVnM3p6OUE9PSIsInZhbHVlIjoiU2xYVThpY3RBc0QyclMzNi90NHJlTTU4SHBSNnpmMHFnNkRPRnhMVFVObVh5aUMrTE5NOTlQcFlDRGNrdjZEMEJCWVRvWFlLWlJ5ZW42OVQ5QkVCUkUyUnJINEU2NklyRnBHZlkxUFllaXIwZmp1bGhnS3lMK3Z0UGt0OXVSTkUiLCJtYWMiOiIxYWMxZDFhZTkyMTA3M2I4Zjg0MGZlNjk1NjQ4ZGRiZmNlYjU4NDFjNTVmNDM5ZjBjMWQwYmM2ZjEzZWZmOTljIiwidGFnIjoiIn0%3D; expires=Sun, 13-Sep-2026 04:29:21 GMT; Max-Age=7200; path=/; httponly; samesite=lax"
+        "XSRF-TOKEN=eyJpdiI6IjRidE8rYjk4dUZENG9nY2lVQ2xYNFE9PSIsInZhbHVlIjoiMXdvdkRoQjUzN1cyUUxFaTlqT3JqUk1FcXlJajhSWDhQNGdnUHJxdUt2NUNSd25VcngxSEhmMDBhRGZ0dkJTY1FkV0x6d3hsRENsaGt6Y2hWTGlzTmR4MStqb0wyVWJZRXRUWDhsa0E5S0lJOW9IWVFWMXlmc1diYnpHZ1BvZmUiLCJtYWMiOiIzYmZkMGUzODk5NmRhZTRiNmEwODlkNDEwZTUwNDYwMDFkOTFhMTBjNmNhZTVlMDJiMjYxOTQ0YzQyOTIxNDkwIiwidGFnIjoiIn0%3D; expires=Tue, 29-Dec-2026 04:29:57 GMT; Max-Age=7200; path=/; samesite=lax",
+        "rnsr_session=eyJpdiI6Ikk0YzI2ZDQxWG5VSHh1YXcrcUxQcVE9PSIsInZhbHVlIjoiTXUzQ2o5V21kRS9ZY1hDSGJUZ2t6c1dEMHdsZmRrNnhCWWxhdURlV1dzbENQWFpXMkUvSDJ6OUxrcHVXUDd3UWozd1JlR3NXbFVJTjJ6RFBkeEpjc0xXZmhqMFN5eWRGcUYzK1JKeVptNEFFNi8xQmt2eVAzQm1ZQjM0dWRJS2kiLCJtYWMiOiJjNjg0OGE1Y2FjMTcxZTE3YzcxMTIxNDk2OWE5NTlkMGQ5NjllODc0NzYwOTU4Yjk4Mjg1ZjQzMjI2NzhhYzE2IiwidGFnIjoiIn0%3D; expires=Tue, 29-Dec-2026 04:29:57 GMT; Max-Age=7200; path=/; httponly; samesite=lax"
       ],
       "via": "1.1 rnsr.adc.education.fr (Apache/2.2.15)",
       "x-rproxy-isi": "rp2ngextde",
@@ -44,7 +44,7 @@
       "data": {
         "XSRF-TOKEN": {
           "domain": "rnsr.adc.education.fr",
-          "expires": "2026-09-13T04:29:21.000Z",
+          "expires": "2026-12-29T04:29:57.000Z",
           "max-age": 7200,
           "path": "/",
           "port": null,
@@ -52,7 +52,7 @@
         },
         "rnsr_session": {
           "domain": "rnsr.adc.education.fr",
-          "expires": "2026-09-13T04:29:21.000Z",
+          "expires": "2026-12-29T04:29:57.000Z",
           "httponly": true,
           "max-age": 7200,
           "path": "/",
@@ -72,15 +72,12 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": true,
-      "result": "redirection-to-https",
+      "result": "redirection-not-needed-no-http",
       "scoreModifier": 0,
-      "destination": "https://rnsr.adc.education.fr/",
+      "destination": null,
       "redirects": true,
-      "route": [
-        "http://rnsr.adc.education.fr/",
-        "https://rnsr.adc.education.fr/"
-      ],
-      "statusCode": 200
+      "route": [],
+      "statusCode": null
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
