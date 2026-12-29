@@ -1,31 +1,31 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D+",
+    "grade": "C-",
     "error": null,
-    "score": 40,
+    "score": 45,
     "statusCode": 200,
-    "testsFailed": 5,
-    "testsPassed": 5,
+    "testsFailed": 4,
+    "testsPassed": 6,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 13 Sep 2026 02:29:26 GMT",
+      "date": "Tue, 29 Dec 2026 02:26:01 GMT",
       "server": "Apache/2.4.67 (Debian)",
-      "x-content-type-options": "nosniff, nosniff",
-      "upgrade": "h2",
-      "connection": "Upgrade, close",
       "cache-control": "max-age=3600, public",
       "x-drupal-dynamic-cache": "UNCACHEABLE",
       "x-ua-compatible": "IE=edge",
       "content-language": "fr",
+      "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "last-modified": "Sat, 12 Sep 2026 19:57:56 GMT",
-      "etag": "\"1789243076-gzip\"",
       "vary": "Cookie,Accept-Encoding",
       "x-generator": "Drupal 9 (https://www.drupal.org)",
       "x-drupal-cache": "HIT",
-      "transfer-encoding": "chunked",
+      "upgrade": "h2",
+      "connection": "Upgrade, close",
+      "last-modified": "Tue, 29 Dec 2026 02:25:59 GMT",
+      "etag": "\"1798511159-gzip\"",
+      "content-length": "24063",
       "content-type": "text/html; charset=UTF-8"
     }
   },
@@ -96,10 +96,6 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://mcp.figma.com/mcp/html-to-design/capture.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
         "https://www.googletagmanager.com/gtag/js?id=G-FVLM2TZMGM": {
           "crossorigin": null,
           "integrity": null
@@ -108,10 +104,10 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-header-invalid",
-      "scoreModifier": -5,
-      "data": "nosniff, nosniff"
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
