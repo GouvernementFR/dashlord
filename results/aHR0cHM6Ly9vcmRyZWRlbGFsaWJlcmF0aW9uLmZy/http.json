@@ -1,29 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "C",
     "error": null,
-    "score": 0,
+    "score": 50,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "content-type": "text/html; charset=UTF-8",
-      "content-length": "97739",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "146033",
       "connection": "close",
-      "vary": "Accept-Encoding, Cookie",
-      "cache-control": "max-age=10800, public",
-      "date": "Sat, 12 Sep 2026 22:05:26 GMT",
-      "x-drupal-dynamic-cache": "MISS",
+      "vary": "Accept-Encoding",
+      "cache-control": "must-revalidate, no-cache, private",
+      "date": "Wed, 30 Dec 2026 23:56:57 GMT",
       "content-language": "fr",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-      "last-modified": "Sat, 12 Sep 2026 22:05:26 GMT",
-      "etag": "\"1789250726\"",
-      "x-generator": "Drupal 10 (https://www.drupal.org)",
+      "x-generator": "Drupal 11 (https://www.drupal.org)",
       "x-drupal-cache": "HIT"
     }
   },
@@ -59,12 +56,11 @@
       "pass": false,
       "result": "redirection-off-host-from-http",
       "scoreModifier": -5,
-      "destination": "https://www.ordredelaliberation.fr/fr",
+      "destination": "https://www.ordredelaliberation.fr/",
       "redirects": true,
       "route": [
         "http://ordredelaliberation.fr/",
-        "https://www.ordredelaliberation.fr/",
-        "https://www.ordredelaliberation.fr/fr"
+        "https://www.ordredelaliberation.fr/"
       ],
       "statusCode": 200
     },
@@ -90,23 +86,10 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-and-external-scripts-not-loaded-securely",
-      "scoreModifier": -50,
-      "data": {
-        "https://app.termly.io/resource-blocker/733fb61c-d61a-40d2-86eb-08611ab69f38?autoBlock=on": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "//cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "//stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js": {
-          "crossorigin": null,
-          "integrity": null
-        }
-      }
+      "pass": true,
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "scoreModifier": 0,
+      "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
