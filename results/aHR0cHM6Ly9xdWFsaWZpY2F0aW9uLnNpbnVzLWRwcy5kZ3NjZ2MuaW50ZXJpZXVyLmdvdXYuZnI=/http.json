@@ -9,22 +9,22 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 15 Sep 2026 02:32:04 GMT",
+      "date": "Thu, 31 Dec 2026 02:22:37 GMT",
       "set-cookie": [
-        "YOMe1h3tgHKNQxhV6V7n5g__=v1h5POgwSDXCV; Expires=Tue, 15-Sep-2026 04:32:04 GMT; Path=/"
+        "bZA_=v1h5POgw__37Y; Expires=Thu, 31-Dec-2026 04:22:36 GMT; Path=/"
       ],
-      "last-modified": "Tue, 01 Sep 2026 15:27:45 GMT",
-      "etag": "\"7c1-65a6d8f7527f3-gzip\"",
+      "last-modified": "Fri, 11 Dec 2026 11:17:21 GMT",
+      "etag": "\"7c2-66259d5edb81a-gzip\"",
       "accept-ranges": "bytes",
       "vary": "Accept-Encoding",
       "content-security-policy": "default-src 'none'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; font-src data: 'self' *.gstatic.com; img-src 'self' data:; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline' *.googleapis.com; frame-ancestors 'none';",
       "x-frame-options": "DENY",
       "x-xss-protection": "1",
       "x-content-type-options": "nosniff",
-      "strict-transport-security": "max-age=31536000; includeSubDomains",
       "referrer-policy": "strict-origin-when-cross-origin",
       "content-length": "668",
       "content-type": "text/html",
+      "strict-transport-security": "max-age=31536000",
       "connection": "close"
     }
   },
@@ -92,9 +92,9 @@
       "result": "cookies-without-secure-flag-but-protected-by-hsts",
       "scoreModifier": -5,
       "data": {
-        "YOMe1h3tgHKNQxhV6V7n5g__": {
+        "bZA_": {
           "domain": "qualification.sinus-dps.dgscgc.interieur.gouv.fr",
-          "expires": "2026-09-15T04:32:04.000Z",
+          "expires": "2026-12-31T04:22:36.000Z",
           "path": "/",
           "port": null
         }
@@ -111,15 +111,12 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": true,
-      "result": "redirection-to-https",
+      "result": "redirection-not-needed-no-http",
       "scoreModifier": 0,
-      "destination": "https://qualification.sinus-dps.dgscgc.interieur.gouv.fr/",
+      "destination": null,
       "redirects": true,
-      "route": [
-        "http://qualification.sinus-dps.dgscgc.interieur.gouv.fr/",
-        "https://qualification.sinus-dps.dgscgc.interieur.gouv.fr/"
-      ],
-      "statusCode": 200
+      "route": [],
+      "statusCode": null
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
@@ -135,8 +132,8 @@
       "pass": true,
       "result": "hsts-implemented-max-age-at-least-six-months",
       "scoreModifier": 0,
-      "data": "max-age=31536000; includeSubDomains",
-      "includeSubDomains": true,
+      "data": "max-age=31536000",
+      "includeSubDomains": false,
       "maxAge": 31536000,
       "preload": false,
       "preloaded": false
