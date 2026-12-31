@@ -9,20 +9,20 @@
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 15 Sep 2026 02:32:44 GMT",
+      "date": "Thu, 31 Dec 2026 02:22:34 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
       "set-cookie": [
-        "PHPSESSID=84f841743631391856d76076cad97b15; expires=Thu, 24 Dec 2026 02:32:43 GMT; Max-Age=8640000; path=/; domain=.rapidd.developpement-durable.gouv.fr; HttpOnly",
-        "PHPSESSID=84f841743631391856d76076cad97b15; expires=Thu, 24 Dec 2026 02:32:44 GMT; Max-Age=8640000; path=/; domain=.rapidd.developpement-durable.gouv.fr; httponly"
+        "PHPSESSID=d48712856f6c0a281103a7f52fdfdcdb; expires=Sat, 10 Apr 2027 02:22:34 GMT; Max-Age=8640000; path=/; domain=.rapidd.developpement-durable.gouv.fr; HttpOnly"
       ],
-      "pragma": "no-cache, no-cache",
+      "cache-control": "no-cache, no-store, private",
+      "pragma": "no-cache",
       "strict-transport-security": "max-age=15724800; includeSubDomains",
-      "x-frame-options": "SAMEORIGIN;, SAMEORIGIN;",
-      "content-security-policy": "frame-ancestors 'self';, frame-ancestors 'self';",
-      "cache-control": "no-cache, no-store, no-cache, no-store, private",
-      "expires": "2026-09-15 04:32:43",
+      "x-frame-options": "SAMEORIGIN",
+      "content-security-policy": "frame-ancestors 'self'",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "expires": "2026-12-31 03:22:34",
       "x-robots-tag": "noindex"
     }
   },
@@ -35,10 +35,6 @@
       "data": {
         "frame-ancestors": [
           "'self'"
-        ],
-        ",": [
-          "'self'",
-          "frame-ancestors"
         ]
       },
       "http": true,
@@ -66,7 +62,7 @@
       "data": {
         "PHPSESSID": {
           "domain": "rapidd.developpement-durable.gouv.fr",
-          "expires": "2026-12-24T02:32:44.000Z",
+          "expires": "2027-04-10T02:22:34.000Z",
           "httponly": true,
           "max-age": 8640000,
           "path": "/",
@@ -98,10 +94,10 @@
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
@@ -134,7 +130,7 @@
       "pass": true,
       "result": "x-frame-options-implemented-via-csp",
       "scoreModifier": 5,
-      "data": "SAMEORIGIN;, SAMEORIGIN;"
+      "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
