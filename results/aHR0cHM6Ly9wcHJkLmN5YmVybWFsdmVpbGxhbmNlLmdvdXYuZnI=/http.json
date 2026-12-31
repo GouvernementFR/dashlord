@@ -9,22 +9,23 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
+      "etag": "\"7a9056da\"",
       "content-type": "text/html; charset=UTF-8",
-      "cache-control": "max-age=7106, public",
-      "expires": "Tue, 15 Sep 2026 04:30:00 GMT",
-      "date": "Tue, 15 Sep 2026 02:31:34 GMT",
+      "cache-control": "max-age=1483, public",
+      "expires": "Thu, 31 Dec 2026 02:47:18 GMT",
+      "date": "Thu, 31 Dec 2026 02:22:35 GMT",
       "strict-transport-security": "max-age=31536000; includeSubDomains; preload;",
       "x-xss-protection": "1; mode=block",
       "x-content-type-options": "nosniff",
       "x-frame-options": "SAMEORIGIN",
       "vary": "Accept-Encoding",
       "set-cookie": [
-        "visid_incap_3172060=uGvToMbHSEe9UZC8PpguXQWuqGoAAAAAQUIPAAAAAABfjyNuPeepaQDB5bWEJhe7; expires=Tue, 14 Sep 2027 06:52:04 GMT; HttpOnly; path=/; Domain=.cybermalveillance.gouv.fr",
-        "incap_ses_1018_3172060=UC92cXE7dm5Z7MIRrKkgDgWuqGoAAAAAJ43JZ6JYcj7H7Xf+lglOQA==; path=/; Domain=.cybermalveillance.gouv.fr"
+        "visid_incap_3172060=e0V60QgGQmKSuYMvjbMC7Wu8NWsAAAAAQUIPAAAAAADRjIpItsO4yeyZrh0nNZyL; expires=Thu, 30 Dec 2027 07:07:13 GMT; HttpOnly; path=/; Domain=.cybermalveillance.gouv.fr",
+        "incap_ses_1014_3172060=lcyENQW5Ol6LHNJZ3XMSDmu8NWsAAAAA9M+Zo1fh6Cc7HNKGmeXoEQ==; path=/; Domain=.cybermalveillance.gouv.fr"
       ],
       "x-cdn": "Imperva",
       "transfer-encoding": "chunked",
-      "x-iinfo": "50-264607564-264598821 2CNN RT(1789439494688 17) q(0 1 1 23) r(1 1)"
+      "x-iinfo": "45-48225116-48212637 2CNN RT(1798683755884 9) q(0 0 0 0) r(0 0)"
     }
   },
   "tests": {
@@ -47,12 +48,12 @@
       "data": {
         "visid_incap_3172060": {
           "domain": "cybermalveillance.gouv.fr",
-          "expires": "2027-09-14T06:52:04.000Z",
+          "expires": "2027-12-30T07:07:13.000Z",
           "httponly": true,
           "path": "/",
           "port": null
         },
-        "incap_ses_1018_3172060": {
+        "incap_ses_1014_3172060": {
           "domain": "cybermalveillance.gouv.fr",
           "path": "/",
           "port": null
