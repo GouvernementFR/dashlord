@@ -1,24 +1,24 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "B",
     "error": null,
-    "score": 15,
+    "score": 70,
     "statusCode": 200,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "testsFailed": 2,
+    "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 15 Sep 2026 02:32:00 GMT",
+      "date": "Thu, 31 Dec 2026 02:22:24 GMT",
       "cache-control": "max-age=0, must-revalidate, private, s-maxage=600",
-      "expires": "Tue, 15 Sep 2026 02:32:00 GMT",
+      "expires": "Thu, 31 Dec 2026 02:22:24 GMT",
       "content-type": "text/html; charset=UTF-8",
       "connection": "close",
       "set-cookie": [
-        "PHPSESSID=b6fada3f71761e1029d0e924aac5178b; path=/; secure; httponly; samesite=lax; SameSite=Strict;",
-        "TS018c0432=0169b64a1835a0eee18efb4ce19989836622233bcd7f007ce10d4cb11b3a214a058a298c8211df7cb423f189601e259ca51b481df12df4903c229a144f0b1fa46052f658fd; Path=/; Domain=.redevancephyto.developpement-durable.gouv.fr",
-        "TS018c0432028=011161eb9d5a02327ab939790cc947cc92867f740156671cc15be14281e4e1f1eaf5123bf267b983579a13ca06feebdf30a80e7a1b; Path=/; Domain=.redevancephyto.developpement-durable.gouv.fr;",
-        "TS4c1f6840027=08d4373573ab200044cf5df73dd86d00e34d4d32861d54f62eba36e8bed529b075e46ca7e28b2a560852a7c9aa1130002f1436fd68591d73522ad8dcac3affa52f3aae759e9ed2c70371ebbde5a4f43c306de3ff3c133e8820330917d9861edc; Path=/"
+        "PHPSESSID=2d80aa518061ae05a4d8769a156e0893; path=/; secure; httponly; samesite=lax; SameSite=Strict;",
+        "TS018c0432=0169b64a18acc120c1ea228885006ceb87efa2929058c862cbf65127d7fe2882200b07c32b274522b2d6dab452614641f4d6fc619eb2bef700b141f21ecf44bcdce93b1a78; Path=/; Domain=.redevancephyto.developpement-durable.gouv.fr",
+        "TS018c0432028=011161eb9d67a5989c67be96cfb4f729a1953c6ebbdb39ec4171bd18b8aa63afa94fed76cb452958ba0017e37d92d6c5ec44145b7f; Path=/; Domain=.redevancephyto.developpement-durable.gouv.fr;",
+        "TS4c1f6840027=08d4373573ab2000da02ecb78ce9f3b0bd8d9d14fdc0390b51fd1d6f83a1a597450d55afea06c69d0878a9a0d911300081d2c264f3b672ed6457860c951af6e6a27425fdb31e5c6f219a17d4095a2aa47434330f63b6a5be28fa321b3b650d54; Path=/"
       ],
       "x-frame-options": "DENY",
       "x-xss-protection": "1; mode=block",
@@ -43,8 +43,8 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": false,
-      "result": "cookies-without-secure-flag",
-      "scoreModifier": -20,
+      "result": "cookies-without-secure-flag-but-protected-by-hsts",
+      "scoreModifier": -5,
       "data": {
         "PHPSESSID": {
           "domain": "redevancephyto.developpement-durable.gouv.fr",
@@ -81,12 +81,15 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": false,
-      "result": "redirection-invalid-cert",
-      "scoreModifier": -20,
+      "pass": true,
+      "result": "redirection-to-https",
+      "scoreModifier": 0,
       "destination": "https://redevancephyto.developpement-durable.gouv.fr/",
       "redirects": true,
-      "route": [],
+      "route": [
+        "http://redevancephyto.developpement-durable.gouv.fr/",
+        "https://redevancephyto.developpement-durable.gouv.fr/"
+      ],
       "statusCode": 200
     },
     "referrer-policy": {
@@ -100,13 +103,13 @@
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-invalid-cert",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
-      "preload": false,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=16070400; includeSubdomains; preload",
+      "includeSubDomains": true,
+      "maxAge": 16070400,
+      "preload": true,
       "preloaded": false
     },
     "subresource-integrity": {
