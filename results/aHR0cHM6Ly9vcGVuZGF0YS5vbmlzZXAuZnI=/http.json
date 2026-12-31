@@ -1,34 +1,26 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "C",
     "error": null,
-    "score": 20,
+    "score": 55,
     "statusCode": 200,
     "testsFailed": 3,
     "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 13 Sep 2026 02:29:40 GMT",
-      "server": "Apache/2.4.10 (Debian)",
-      "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
-      "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "pragma": "no-cache",
-      "content-script-type": "text/javascript",
-      "content-style-type": "text/css",
-      "x-frame-options": "sameorigin",
-      "x-content-type-options": "nosniff",
-      "x-xss-protection": "1; mode=block",
-      "content-language": "fr",
+      "date": "Thu, 31 Dec 2026 02:21:22 GMT",
+      "server": "Apache",
+      "last-modified": "Wed, 04 Nov 2026 10:51:14 GMT",
+      "etag": "\"28d92-65f7128668138-gzip\"",
+      "accept-ranges": "bytes",
       "vary": "Accept-Encoding",
-      "content-length": "7146",
-      "content-type": "text/html; charset=utf-8",
-      "set-cookie": [
-        "PHPSESSID=n7fhsvvf86i44fili5a8b5arj7; path=/; HttpOnly"
-      ],
+      "x-frame-options": "sameorigin",
       "content-security-policy": "frame-ancestors 'self' 217.128.240.124;",
       "access-control-allow-origin": "api.gouv.fr",
-      "connection": "close"
+      "content-length": "28948",
+      "connection": "close",
+      "content-type": "text/html"
     }
   },
   "tests": {
@@ -62,17 +54,10 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": false,
-      "result": "cookies-session-without-secure-flag",
-      "scoreModifier": -40,
-      "data": {
-        "PHPSESSID": {
-          "domain": "opendata.onisep.fr",
-          "httponly": true,
-          "path": "/",
-          "port": null
-        }
-      },
+      "pass": true,
+      "result": "cookies-not-found",
+      "scoreModifier": 0,
+      "data": null,
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -118,16 +103,16 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "result": "sri-not-implemented-but-no-scripts-loaded",
       "scoreModifier": 0,
       "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": true,
-      "result": "x-content-type-options-nosniff",
-      "scoreModifier": 0,
-      "data": "nosniff"
+      "pass": false,
+      "result": "x-content-type-options-not-implemented",
+      "scoreModifier": -5,
+      "data": null
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
