@@ -10,21 +10,21 @@
     "testsQuantity": 10,
     "responseHeaders": {
       "server": "nginx",
-      "date": "Tue, 15 Sep 2026 02:31:37 GMT",
+      "date": "Thu, 31 Dec 2026 02:21:23 GMT",
       "content-type": "text/html",
-      "last-modified": "Tue, 21 Jul 2026 10:31:31 GMT",
+      "last-modified": "Tue, 01 Dec 2026 13:19:25 GMT",
       "transfer-encoding": "chunked",
-      "etag": "W/\"6a5f4a83-39e\"",
+      "etag": "W/\"6b0ec95d-3d1\"",
       "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
       "cache-control": "no-cache",
       "x-frame-options": "DENY",
       "x-xss-protection": "0",
       "x-content-type-options": "nosniff",
       "expect-ct": "enforce, max-age=3600",
-      "content-security-policy": "default-src 'self'; img-src https://* 'self' data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://audience-sites.din.developpement-durable.gouv.fr/piwik.js; frame-src https://audience-sites.din.developpement-durable.gouv.fr/optinout.php",
+      "content-security-policy": "default-src 'self'; img-src 'self' data: https://voxusagers.numerique.gouv.fr https://audience-sites.din.developpement-durable.gouv.fr; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://audience-sites.din.developpement-durable.gouv.fr; connect-src 'self' https://audience-sites.din.developpement-durable.gouv.fr; frame-src https://audience-sites.din.developpement-durable.gouv.fr",
       "strict-transport-security": "max-age=63072000;includeSubDomains;preload",
       "set-cookie": [
-        "a8c873e79a119eab33becdd2fef07e17=fa81e61759a1760b6445067e596c828d; path=/; HttpOnly"
+        "a8c873e79a119eab33becdd2fef07e17=8d1ad18e203e3660349f2f6dca73cd70; path=/; HttpOnly"
       ],
       "connection": "close"
     }
@@ -42,7 +42,8 @@
         "img-src": [
           "'self'",
           "data:",
-          "https://*"
+          "https://audience-sites.din.developpement-durable.gouv.fr",
+          "https://voxusagers.numerique.gouv.fr"
         ],
         "font-src": [
           "'self'",
@@ -54,10 +55,14 @@
         ],
         "script-src": [
           "'self'",
-          "https://audience-sites.din.developpement-durable.gouv.fr/piwik.js"
+          "https://audience-sites.din.developpement-durable.gouv.fr"
+        ],
+        "connect-src": [
+          "'self'",
+          "https://audience-sites.din.developpement-durable.gouv.fr"
         ],
         "frame-src": [
-          "https://audience-sites.din.developpement-durable.gouv.fr/optinout.php"
+          "https://audience-sites.din.developpement-durable.gouv.fr"
         ]
       },
       "http": true,
