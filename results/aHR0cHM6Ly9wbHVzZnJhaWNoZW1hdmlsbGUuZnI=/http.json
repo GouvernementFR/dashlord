@@ -3,24 +3,35 @@
     "algorithmVersion": 4,
     "grade": "A+",
     "error": null,
-    "score": 105,
+    "score": 115,
     "statusCode": 200,
     "testsFailed": 0,
     "testsPassed": 10,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 15 Sep 2026 02:31:30 GMT",
+      "date": "Thu, 31 Dec 2026 02:22:21 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "dfcca9af-9fc9-4926-9787-8baad1a8a92d",
+      "x-request-id": "17e719de-f005-4b96-a1f3-0fd30d4dca4d",
       "x-frame-options": "DENY",
       "x-content-type-options": "nosniff",
-      "content-security-policy": "default-src 'self'; script-src 'self' https://stats.beta.gouv.fr https://tally.so 'nonce-OGIyNTViYzMtNzRmYi00MWE2LWEzM2QtMzIxYTNiMTc1ZmFj' 'strict-dynamic' ; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://cdn.plusfraichemaville.fr/ https://pfmv-cms-prod.s3.fr-par.scw.cloud/ https://cartagene.cerema.fr https://tile.openstreetmap.org https://data.geopf.fr; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://stats.plusfraichemaville.fr https://cloud.contact.ademe.fr/ https://tally.so/; frame-ancestors 'none'; upgrade-insecure-requests; connect-src 'self' https://sentry.incubateur.net/ https://stats.beta.gouv.fr/matomo.php https://api-adresse.data.gouv.fr/search/ https://cartagene.cerema.fr https://data.geopf.fr https://openmaptiles.github.io https://openmaptiles.geo.data.gouv.fr https://openmaptiles.data.gouv.fr https://eu.i.posthog.com https://eu-assets.i.posthog.com;",
+      "content-security-policy": "default-src 'self'; script-src 'self' https://stats.beta.gouv.fr https://tally.so 'nonce-NjBhZjNlZWQtYThhYS00NDBiLWFiODYtNDY1YzQ0Y2NhYmNm' 'strict-dynamic' ; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://cdn.plusfraichemaville.fr/ https://pfmv-cms-prod.s3.fr-par.scw.cloud/ https://cartagene.cerema.fr https://tile.openstreetmap.org https://data.geopf.fr; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://stats.plusfraichemaville.fr https://cloud.contact.ademe.fr/ https://tally.so/; frame-ancestors 'none'; upgrade-insecure-requests; connect-src 'self' https://sentry.incubateur.net/ https://stats.beta.gouv.fr/matomo.php https://api-adresse.data.gouv.fr/search/ https://cartagene.cerema.fr https://data.geopf.fr https://openmaptiles.github.io https://openmaptiles.geo.data.gouv.fr https://openmaptiles.data.gouv.fr https://eu.i.posthog.com https://eu-assets.i.posthog.com;",
       "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/Marianne-Regular.1f77_3g02sf42.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Medium.03c8d_fq3c1s5.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Bold.1-xnhmbmwq9d7.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\"",
       "x-powered-by": "Next.js",
       "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
-      "strict-transport-security": "max-age=31536000"
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Hlp984thr93hEVdFT%2B1tG2r42kvLEM38CRh%2BOwmqqldHpVbVyI0ECje7yuqd9tRQftGxovUjVkpvaD%2BFSlrWaKBziVaBZSQ61Ova8CE9AhASyTxWQqVsoXDFXIdQP6uNE0%2B9sKZg8oQ%3D\"}]}",
+      "strict-transport-security": "max-age=31536000",
+      "cf-cache-status": "DYNAMIC",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "set-cookie": [
+        "__cf_bm=.md.oWQqPdLr2jj9nyrAvqBBZsallcWy23Du0q_beig-1798683740.6480815-1.0.1.1-zId_IuN3jTBCiP_kKnbPiS022hfSsgB5WwbaZ.pv7cXLKejQsIIYP74FpxFvfW3k2RHnwEPpTFZ5gpYphnz6YeeMOFls4GVt.9CY_LWQhh.n32j3EAR7wnb3moKDcS7G; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=plusfraichemaville.fr; Expires=Thu, 31 Dec 2026 02:52:21 GMT"
+      ],
+      "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=23,cfOrigin;dur=405",
+      "server": "cloudflare",
+      "cf-ray": "a725d0e309f4f598-IAD",
+      "alt-svc": "h3=\":443\"; ma=86400"
     }
   },
   "tests": {
@@ -34,7 +45,7 @@
           "'self'"
         ],
         "script-src": [
-          "'nonce-ogiyntviyzmtnzrmyi00mwe2lwezm2qtmzixytnimtc1zmfj'",
+          "'nonce-njbhzjnlzwqtythhys00ndbilwfiodytndy1yzq0y2nhymnm'",
           "'strict-dynamic'"
         ],
         "style-src": [
@@ -108,10 +119,20 @@
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
       "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
-      "sameSite": false
+      "result": "cookies-secure-with-httponly-sessions-and-samesite",
+      "scoreModifier": 5,
+      "data": {
+        "__cf_bm": {
+          "domain": "plusfraichemaville.fr",
+          "expires": "2026-12-31T02:52:21.000Z",
+          "httponly": true,
+          "path": "/",
+          "port": null,
+          "samesite": "none",
+          "secure": true
+        }
+      },
+      "sameSite": true
     },
     "cross-origin-resource-sharing": {
       "expectation": "cross-origin-resource-sharing-not-implemented",
@@ -156,9 +177,14 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
-      "scoreModifier": 0,
-      "data": {}
+      "result": "sri-implemented-and-external-scripts-loaded-securely",
+      "scoreModifier": 5,
+      "data": {
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092": {
+          "crossorigin": "anonymous",
+          "integrity": "sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw=="
+        }
+      }
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
