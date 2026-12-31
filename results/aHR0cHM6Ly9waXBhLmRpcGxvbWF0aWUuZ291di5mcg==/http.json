@@ -3,21 +3,22 @@
     "algorithmVersion": 4,
     "grade": "B",
     "error": null,
-    "score": 70,
+    "score": 75,
     "statusCode": 200,
-    "testsFailed": 2,
-    "testsPassed": 8,
+    "testsFailed": 1,
+    "testsPassed": 9,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 15 Sep 2026 02:32:39 GMT",
+      "date": "Thu, 31 Dec 2026 02:22:29 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
       "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "cache-control": "no-store, no-cache, must-revalidate",
       "pragma": "no-cache",
       "set-cookie": [
         "sessver=0; path=/; secure; HttpOnly; SameSite=Lax",
-        "AFLang=en; expires=Wed, 15-Sep-2027 02:32:39 GMT; Max-Age=31536000; path=/; secure; HttpOnly; SameSite=Lax"
+        "AFLang=en; expires=Fri, 31-Dec-2027 02:22:29 GMT; Max-Age=31536000; path=/; secure; HttpOnly; SameSite=Lax"
       ],
       "x-frame-options": "SAMEORIGIN",
       "x-content-type-options": "nosniff",
@@ -46,7 +47,7 @@
       "data": {
         "AFSESSID": {
           "domain": "pipa.diplomatie.gouv.fr",
-          "expires": "2026-10-06T02:32:38.000Z",
+          "expires": "2027-01-21T02:22:29.000Z",
           "httponly": true,
           "max-age": 1814400,
           "path": "/",
@@ -64,7 +65,7 @@
         },
         "sdid": {
           "domain": "pipa.diplomatie.gouv.fr",
-          "expires": "2036-09-12T02:32:38.000Z",
+          "expires": "2036-12-28T02:22:29.000Z",
           "httponly": true,
           "max-age": 315360000,
           "path": "/",
@@ -74,7 +75,7 @@
         },
         "AFLang": {
           "domain": "pipa.diplomatie.gouv.fr",
-          "expires": "2027-09-15T02:32:39.000Z",
+          "expires": "2027-12-31T02:22:29.000Z",
           "httponly": true,
           "max-age": 31536000,
           "path": "/",
@@ -128,23 +129,10 @@
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
-      "pass": false,
-      "result": "sri-not-implemented-but-external-scripts-loaded-securely",
-      "scoreModifier": -5,
-      "data": {
-        "https://www.gstatic.com/charts/loader.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://maps.googleapis.com/maps/api/js?key=AIzaSyDm9AjQcg4wO_NutcMz79EYcuYuGLmvnOc&libraries=places&callback=initAutocomplete&loading=async": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://cdn.embedly.com/widgets/platform.js": {
-          "crossorigin": null,
-          "integrity": null
-        }
-      }
+      "pass": true,
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
+      "scoreModifier": 0,
+      "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
