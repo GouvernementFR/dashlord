@@ -1,40 +1,119 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D",
+    "grade": "A+",
     "error": null,
-    "score": 30,
-    "statusCode": 403,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "score": 125,
+    "statusCode": 200,
+    "testsFailed": 1,
+    "testsPassed": 9,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 17 Sep 2026 02:33:12 GMT",
-      "content-type": "text/html; charset=UTF-8",
+      "date": "Fri, 01 Jan 2027 02:29:18 GMT",
+      "content-type": "text/html;charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
-      "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
-      "referrer-policy": "same-origin",
+      "vary": "Accept-Encoding",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "strict-transport-security": "max-age=31536000; includeSubDomains",
+      "x-content-type-options": "nosniff",
+      "x-download-options": "noopen",
       "x-frame-options": "SAMEORIGIN",
+      "x-permitted-cross-domain-policies": "none",
+      "x-xss-protection": "0",
+      "access-control-allow-origin": "*",
       "set-cookie": [
-        "__cf_bm=ekw6TbLe3hwF7pLgfQ6xJByLINdqhBYpmMoSRfeZ2Xo-1789612392.815631-1.0.1.1-dRMsv34NwTXNZ1LYI4vLSVG7W3spQhv24kU3LF6PpGvdhwk2vxgp0PROnMVVB2umjlRqsdweGTkyfv2hcBHt2H6Z5Tydx.DYpr.c189PhzJ6.apNN6hq2B7kBLojQxje; HttpOnly; SameSite=None; Secure; Path=/; Domain=sinoe.org; Expires=Thu, 17 Sep 2026 03:03:12 GMT"
+        "i18n_lang=fr; Path=/; Expires=Sat, 01 Jan 2028 02:29:18 GMT; Secure; SameSite=Lax"
       ],
-      "server": "cloudflare",
-      "cf-ray": "a3c4b46f1bff0ed2-ORD"
+      "cross-origin-resource-policy": "same-origin",
+      "cross-origin-opener-policy": "same-origin",
+      "content-security-policy": "base-uri 'self'; font-src 'self'; form-action 'self'; frame-ancestors 'self' https://ademe.fr; img-src 'self' data: blob: https:; object-src 'none'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; script-src 'nonce-Kr5aPJzYamI3fVsM2twUW57a' 'strict-dynamic'; upgrade-insecure-requests; default-src 'nonce-Kr5aPJzYamI3fVsM2twUW57a'; frame-src 'self' https://ademe.fr; worker-src 'self' blob:; child-src 'self' blob:; connect-src 'self' https://koumoul.com https://data.geopf.fr;",
+      "origin-agent-cluster": "?1",
+      "x-dns-prefetch-control": "off",
+      "permissions-policy": "camera=(), display-capture=(), fullscreen=*, geolocation=(), microphone=()",
+      "x-cache-status": "MISS"
     }
   },
   "tests": {
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
-      "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "pass": true,
+      "result": "csp-implemented-with-unsafe-inline-in-style-src-only",
+      "scoreModifier": 0,
+      "data": {
+        "base-uri": [
+          "'self'"
+        ],
+        "font-src": [
+          "'self'"
+        ],
+        "form-action": [
+          "'self'"
+        ],
+        "frame-ancestors": [
+          "'self'",
+          "https://ademe.fr"
+        ],
+        "img-src": [
+          "'self'",
+          "blob:",
+          "data:",
+          "https:"
+        ],
+        "object-src": [
+          "'none'"
+        ],
+        "script-src-attr": [
+          "'none'"
+        ],
+        "style-src": [
+          "'self'",
+          "'unsafe-inline'"
+        ],
+        "script-src": [
+          "'nonce-kr5apjzyami3fvsm2twuw57a'",
+          "'strict-dynamic'"
+        ],
+        "upgrade-insecure-requests": [
+          "'none'"
+        ],
+        "default-src": [
+          "'nonce-kr5apjzyami3fvsm2twuw57a'"
+        ],
+        "frame-src": [
+          "'self'",
+          "https://ademe.fr"
+        ],
+        "worker-src": [
+          "'self'",
+          "blob:"
+        ],
+        "child-src": [
+          "'self'",
+          "blob:"
+        ],
+        "connect-src": [
+          "'self'",
+          "https://data.geopf.fr",
+          "https://koumoul.com"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": true,
+        "defaultNone": false,
+        "insecureBaseUri": false,
+        "insecureFormAction": false,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": true,
+        "unsafeEval": false,
+        "unsafeInline": false,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -42,13 +121,12 @@
       "result": "cookies-secure-with-httponly-sessions-and-samesite",
       "scoreModifier": 5,
       "data": {
-        "__cf_bm": {
-          "domain": "sinoe.org",
-          "expires": "2026-09-17T03:03:12.000Z",
-          "httponly": true,
+        "i18n_lang": {
+          "domain": "data.sinoe-dechets.ademe.fr",
+          "expires": "2028-01-01T02:29:18.000Z",
           "path": "/",
           "port": null,
-          "samesite": "none",
+          "samesite": "lax",
           "secure": true
         }
       },
@@ -64,63 +142,64 @@
     "redirection": {
       "expectation": "redirection-to-https",
       "pass": false,
-      "result": "redirection-missing",
-      "scoreModifier": -20,
-      "destination": "http://sinoe.org/",
-      "redirects": false,
+      "result": "redirection-off-host-from-http",
+      "scoreModifier": -5,
+      "destination": "https://data.sinoe-dechets.ademe.fr/",
+      "redirects": true,
       "route": [
-        "http://sinoe.org/"
+        "http://sinoe.org/",
+        "https://data.sinoe-dechets.ademe.fr/"
       ],
-      "statusCode": 403
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
       "result": "referrer-policy-private",
       "scoreModifier": 5,
-      "data": "same-origin",
+      "data": "strict-origin-when-cross-origin",
       "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
-      "includeSubDomains": false,
-      "maxAge": null,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=31536000; includeSubDomains",
+      "includeSubDomains": true,
+      "maxAge": 31536000,
       "preload": false,
       "preloaded": false
     },
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-no-scripts-loaded",
-      "scoreModifier": 0,
+      "result": "sri-implemented-and-all-scripts-loaded-securely",
+      "scoreModifier": 5,
       "data": {}
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
       "pass": true,
-      "result": "x-frame-options-sameorigin-or-deny",
-      "scoreModifier": 0,
+      "result": "x-frame-options-implemented-via-csp",
+      "scoreModifier": 5,
       "data": "SAMEORIGIN"
     },
     "cross-origin-resource-policy": {
       "expectation": "corp-implemented-with-same-site",
       "pass": true,
-      "result": "corp-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "corp-implemented-with-same-origin",
+      "scoreModifier": 10,
+      "data": "same-origin",
+      "http": true,
       "meta": false
     }
   }
