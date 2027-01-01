@@ -9,21 +9,22 @@
     "testsPassed": 8,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 15 Sep 2026 02:32:47 GMT",
+      "date": "Fri, 01 Jan 2027 02:28:16 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "36af4c5d-9cc8-480d-b9cc-e1d841965f44",
-      "vary": "Accept-Encoding, logged-in, iframe, sec-fetch-dest, Accept-Language, Sec-Fetch-Dest, Cookie, origin",
+      "x-request-id": "a5917bce-6fb1-4258-a9c3-7983f807f375",
       "cache-control": "max-age=900",
       "content-language": "fr",
-      "x-frame-options": "ALLOWALL",
-      "x-content-type-options": "nosniff",
-      "referrer-policy": "strict-origin-when-cross-origin",
       "cross-origin-opener-policy": "same-origin",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "vary": "Accept-Encoding,logged-in, iframe, sec-fetch-dest, Accept-Language, origin",
       "x-cache-status": "HIT",
+      "x-content-type-options": "nosniff",
+      "x-envoy-upstream-service-time": "13",
+      "x-frame-options": "ALLOWALL",
       "set-cookie": [
-        "sc-sticky-session=GUuXo59VAgsJH94/1tTMcwbRTdX8fTAoTZkdQyq60uQnF5/hJM1+xs5MBFxGlfxNoV4+S+7n1RuDM9LTA0Lk9A==; Expires=Wed, 16-Sep-26 02:32:47 GMT; Max-Age=86400; Path=/; Secure; HttpOnly; SameSite=None"
+        "sc-sticky-session=Wf3b13+324p0VJ6tiS/l4BHAAWg4qadrkTEBVkTnzoZyQzNULvUR11HJTSVOkpPRs65b3go2iO7cRzgISc5k/g==; Expires=Sat, 02-Jan-27 02:28:16 GMT; Max-Age=86400; Path=/; Secure; HttpOnly; SameSite=None"
       ],
       "strict-transport-security": "max-age=31536000"
     }
@@ -48,7 +49,7 @@
       "data": {
         "sc-sticky-session": {
           "domain": "quefairedemesdechets.ademe.fr",
-          "expires": "2026-09-16T02:32:47.000Z",
+          "expires": "2027-01-02T02:28:16.000Z",
           "httponly": true,
           "max-age": 86400,
           "path": "/",
