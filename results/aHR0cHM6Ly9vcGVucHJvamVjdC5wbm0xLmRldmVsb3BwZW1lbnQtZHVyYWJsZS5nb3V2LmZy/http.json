@@ -3,33 +3,33 @@
     "algorithmVersion": 4,
     "grade": "A+",
     "error": null,
-    "score": 105,
+    "score": 115,
     "statusCode": 200,
-    "testsFailed": 1,
-    "testsPassed": 9,
+    "testsFailed": 0,
+    "testsPassed": 10,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Tue, 15 Sep 2026 02:33:25 GMT",
+      "date": "Fri, 01 Jan 2027 02:28:56 GMT",
       "server": "Apache",
       "content-type": "text/html; charset=utf-8",
-      "cache-control": "max-age=0, private, must-revalidate",
-      "etag": "W/\"27c2840b67d3607362e2538354fd6425\"",
-      "vary": "Accept-Encoding,User-Agent",
       "x-frame-options": "SAMEORIGIN",
       "x-content-type-options": "nosniff",
-      "x-xss-protection": "1; mode=block",
       "x-download-options": "noopen",
       "x-permitted-cross-domain-policies": "none",
-      "referrer-policy": "origin-when-cross-origin",
-      "content-security-policy": "default-src 'self'; base-uri 'self'; connect-src 'self' https://start.openproject.com; font-src 'self' data:; form-action 'self'; frame-ancestors 'self'; frame-src 'self' https://player.vimeo.com https://releases.openproject.com/v1/check.svg; img-src * data: blob:; media-src 'self'; object-src https://releases.openproject.com/v1/check.svg; script-src 'self' 'nonce-Qz99SDyG7moOR5904uyL7oPucmBSkWZVpQpeWdbxJX4='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'",
-      "x-request-id": "41d366bd-8814-4001-99ac-d8be631b24e6",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "link": "</assets/frontend/polyfills-QLDC6LD3.js>; rel=modulepreload; as=script; nopush,</assets/frontend/main-ZX2T43NZ.js>; rel=modulepreload; as=script; nopush,</assets/frontend/styles-2U7XZCM6.css>; rel=preload; as=style; nopush,</highlighting/styles/dca41a0fb8334d792f73be37b857cbea18305c47dd90e3869e849794fe5bbe11.css>; rel=preload; as=style; nopush",
+      "vary": "Accept,X-Requested-With,Accept-Encoding,User-Agent",
+      "cache-control": "max-age=0, private, must-revalidate",
+      "etag": "W/\"a415c74da2739accec33e15341336fd7\"",
+      "content-security-policy": "default-src 'self' https://*.chargebee.com https://openproject-docs.s3.eu-central-1.amazonaws.com; base-uri 'self'; font-src 'self' https://*.chargebee.com data:; form-action 'self' https://*.chargebee.com https://openproject-docs.s3.eu-central-1.amazonaws.com; frame-src https://releases.openproject.com/v1/check.svg https://*.chargebee.com 'self'; frame-ancestors 'self'; img-src 'self' * data: blob:; script-src 'self' https://*.chargebee.com js.chargebee.com 'nonce-+IlQbhMENwPmBnITKe+fbg=='; script-src-attr 'none'; style-src 'self' https://*.chargebee.com 'unsafe-inline'; object-src https://releases.openproject.com/v1/check.svg; connect-src 'self' https://*.chargebee.com https://start.openproject.com; media-src 'self' https://*.chargebee.com https://openproject-docs.s3.eu-central-1.amazonaws.com",
+      "x-request-id": "051dd17e-1fda-461a-a2fd-5d649a7d4a9a",
       "strict-transport-security": "max-age=63072000; includeSubDomains",
       "set-cookie": [
-        "_open_project_session=049b56bc24f51892cd24f177e2544ee1; path=/; secure; HttpOnly; SameSite=Lax"
+        "_open_project_session=d42e61c8b2389899e95e8c04084314e8; path=/; secure; HttpOnly; SameSite=Lax"
       ],
       "via": "1.1 openproject.pnm1.developpement-durable.gouv.fr",
-      "content-length": "10747",
-      "connection": "close"
+      "connection": "close",
+      "transfer-encoding": "chunked"
     }
   },
   "tests": {
@@ -40,51 +40,63 @@
       "scoreModifier": 0,
       "data": {
         "default-src": [
-          "'self'"
+          "'self'",
+          "https://*.chargebee.com",
+          "https://openproject-docs.s3.eu-central-1.amazonaws.com"
         ],
         "base-uri": [
           "'self'"
         ],
-        "connect-src": [
-          "'self'",
-          "https://start.openproject.com"
-        ],
         "font-src": [
           "'self'",
-          "data:"
+          "data:",
+          "https://*.chargebee.com"
         ],
         "form-action": [
-          "'self'"
+          "'self'",
+          "https://*.chargebee.com",
+          "https://openproject-docs.s3.eu-central-1.amazonaws.com"
+        ],
+        "frame-src": [
+          "'self'",
+          "https://*.chargebee.com",
+          "https://releases.openproject.com/v1/check.svg"
         ],
         "frame-ancestors": [
           "'self'"
         ],
-        "frame-src": [
-          "'self'",
-          "https://player.vimeo.com",
-          "https://releases.openproject.com/v1/check.svg"
-        ],
         "img-src": [
+          "'self'",
           "*",
           "blob:",
           "data:"
         ],
-        "media-src": [
-          "'self'"
-        ],
-        "object-src": [
-          "https://releases.openproject.com/v1/check.svg"
-        ],
         "script-src": [
-          "'nonce-qz99sdyg7moor5904uyl7opucmbskwzvpqpewdbxjx4='",
-          "'self'"
+          "'nonce-+ilqbhmenwpmbnitke+fbg=='",
+          "'self'",
+          "https://*.chargebee.com",
+          "js.chargebee.com"
         ],
         "script-src-attr": [
           "'none'"
         ],
         "style-src": [
           "'self'",
-          "'unsafe-inline'"
+          "'unsafe-inline'",
+          "https://*.chargebee.com"
+        ],
+        "object-src": [
+          "https://releases.openproject.com/v1/check.svg"
+        ],
+        "connect-src": [
+          "'self'",
+          "https://*.chargebee.com",
+          "https://start.openproject.com"
+        ],
+        "media-src": [
+          "'self'",
+          "https://*.chargebee.com",
+          "https://openproject-docs.s3.eu-central-1.amazonaws.com"
         ]
       },
       "http": true,
@@ -143,10 +155,10 @@
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
-      "pass": false,
-      "result": "referrer-policy-unsafe",
-      "scoreModifier": -5,
-      "data": "origin-when-cross-origin",
+      "pass": true,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
       "http": true,
       "meta": false
     },
