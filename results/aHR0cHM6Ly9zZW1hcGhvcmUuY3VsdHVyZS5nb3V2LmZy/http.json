@@ -1,20 +1,24 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "D",
+    "grade": "F",
     "error": null,
-    "score": 30,
-    "statusCode": 403,
-    "testsFailed": 4,
-    "testsPassed": 6,
+    "score": 10,
+    "statusCode": 200,
+    "testsFailed": 5,
+    "testsPassed": 5,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Thu, 17 Sep 2026 02:33:26 GMT",
-      "accept-ranges": "bytes",
+      "date": "Fri, 01 Jan 2027 02:29:11 GMT",
+      "set-cookie": [
+        "bot_mitigation_cookie=2KR3F6BMTJPZAM7CQIT3VESAJY3HX3J5777IWZMGS4TIRL4CREA5GZ36UBABUEXVJGJGLGLY3VPWPVAM27HW2DGEUDPXPOHJJ4F44O5OE4L5JAMY6SIA====; Path=/; SameSite=lax"
+      ],
       "content-type": "text/html",
+      "cache-control": "no-store",
+      "x-robots-tag": "noindex",
       "vary": "Accept-Encoding",
-      "content-length": "321",
-      "x-cp-via": "C2-06331ada-2bb78437",
+      "content-length": "202",
+      "x-cp-via": "C3-b27c6734-a0d17458",
       "connection": "close"
     }
   },
@@ -32,10 +36,17 @@
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
-      "pass": true,
-      "result": "cookies-not-found",
-      "scoreModifier": 0,
-      "data": null,
+      "pass": false,
+      "result": "cookies-without-secure-flag",
+      "scoreModifier": -20,
+      "data": {
+        "bot_mitigation_cookie": {
+          "domain": "semaphore.culture.gouv.fr",
+          "path": "/",
+          "port": null,
+          "samesite": "lax"
+        }
+      },
       "sameSite": false
     },
     "cross-origin-resource-sharing": {
@@ -56,7 +67,7 @@
         "http://semaphore.culture.gouv.fr/",
         "https://semaphore.culture.gouv.fr/"
       ],
-      "statusCode": 403
+      "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
@@ -81,7 +92,7 @@
     "subresource-integrity": {
       "expectation": "sri-implemented-and-external-scripts-loaded-securely",
       "pass": true,
-      "result": "sri-not-implemented-but-no-scripts-loaded",
+      "result": "sri-not-implemented-but-all-scripts-loaded-from-secure-origin",
       "scoreModifier": 0,
       "data": {}
     },
